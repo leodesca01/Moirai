@@ -194,6 +194,8 @@ if (!soloSala) {
   scrivi('glossario.html', P.glossarioPagina(ctx));
   scrivi('fonti.html', P.fontiPagina(ctx));
   scrivi('metodo.html', P.metodo(ctx));
+  scrivi('cerca.html', P.cercaPagina(ctx));
+  scrivi('assets/js/indice.js', '/* Indice della ricerca: generato da build.mjs, non si modifica a mano. */\nwindow.MoireIndice = ' + JSON.stringify(P.indice(ctx)).replace(/</g, '\\u003c') + ';\n');
 }
 
 // ---------- 7. risorse ----------

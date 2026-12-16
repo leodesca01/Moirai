@@ -52,6 +52,17 @@
     applica();
     return el;
   }
+  // la pagina si può aprire già filtrata: cronologia.html?filo=calc&livello=1
+  const par = new URLSearchParams(location.search);
+  const filoChiesto = (par.get('filo') || '').split(',').filter((f) => ['mol', 'calc', 'mis'].includes(f));
+  if (filoChiesto.length) {
+    stato.fili = new Set(filoChiesto);
+    for (const x of $$('.chip[data-filo]')) x.setAttribute('aria-pressed', String(stato.fili.has(x.dataset.filo)));
+  }
+  if (['1', '2', '3'].includes(par.get('livello'))) {
+    stato.tier = Number(par.get('livello'));
+    for (const x of $$('.chip[data-tier]')) x.setAttribute('aria-pressed', String(Number(x.dataset.tier) === stato.tier));
+  }
   const iniziale = mostra(location.hash.slice(1));
   if (!iniziale) applica();
   else iniziale.scrollIntoView();

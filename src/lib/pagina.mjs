@@ -63,6 +63,7 @@ export function pagina({ titolo, descrizione, base = '', classe = '', corpo, scr
       ${link('glossario.html', 'Glossario', 'glossario')}
       ${link('fonti.html', 'Fonti', 'fonti')}
       ${link('metodo.html', 'Metodo', 'metodo')}
+      ${link('cerca.html', 'Cerca', 'cerca')}
     </ul>
     <div class="leve">
       <button type="button" class="leva" id="levaEsperti" aria-pressed="false" title="Apre in ogni sala gli approfondimenti con formule e dettagli tecnici">Livello esperto</button>
@@ -90,6 +91,7 @@ ${corpo}
       <li><a href="${base}glossario.html">Glossario</a></li>
       <li><a href="${base}fonti.html">Fonti</a></li>
       <li><a href="${base}metodo.html">Metodo e limiti</a></li>
+      <li><a href="${base}cerca.html">Cerca</a></li>
     </ul>
   </div>
 </footer>

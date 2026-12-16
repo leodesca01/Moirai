@@ -35,7 +35,8 @@ for (const p of pagine) {
   for (const m of h.matchAll(/\s(?:href|src)="([^"]+)"/g)) {
     const u = m[1];
     if (/^(https?:|mailto:|data:|#$)/.test(u)) continue;
-    const [file, ancora] = u.split('#');
+    const [percorso, ancora] = u.split('#');
+    const file = percorso.split('?')[0]; // la parte dopo ? la legge la pagina di arrivo
     const bersaglio = file ? path.posix.normalize(path.posix.join(path.posix.dirname(p), file)) : p;
     if (file && !fs.existsSync(path.join(ROOT, bersaglio))) { segnala(p, `collegamento rotto: ${u}`); continue; }
     if (ancora && bersaglio.endsWith('.html') && idDi.has(bersaglio) && !idDi.get(bersaglio).has(decodeURIComponent(ancora))) segnala(p, `ancora inesistente: ${u}`);

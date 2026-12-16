@@ -4,6 +4,7 @@ import { pagina, esc, glifi, anni } from './pagina.mjs';
 import { formattaRif, chiaveOrdine, TIPI } from './fonti.mjs';
 import { trasforma } from './trasforma.mjs';
 export { ingresso } from './ingresso.mjs';
+export { cercaPagina, indice } from './cerca.mjs';
 
 const MESI = ['gennaio', 'febbraio', 'marzo', 'aprile', 'maggio', 'giugno', 'luglio', 'agosto', 'settembre', 'ottobre', 'novembre', 'dicembre'];
 const MESI3 = ['gen', 'feb', 'mar', 'apr', 'mag', 'giu', 'lug', 'ago', 'set', 'ott', 'nov', 'dic'];

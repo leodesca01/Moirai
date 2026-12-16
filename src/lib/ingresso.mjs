@@ -114,6 +114,7 @@ export function ingresso(ctx) {
         <p class="filo-dove"><span class="et">Passa per ${dove.length} sale${ne ? ` · ${num(ne)} ${ne === 1 ? 'evento' : 'eventi'}` : ''}</span>${dove
           .map((s) => `<a class="sw-mini sala-${s.n}" href="${base}${fileSala(s)}" title="${esc(s.titolo)}">${romano(s.n)}</a>`)
           .join('')}</p>
+        <a class="filo-segui" href="${base}cronologia.html?filo=${k}">Segui questo filo nella cronologia <span aria-hidden="true">→</span></a>
       </article>`;
         })
         .join('\n      ')}
@@ -205,6 +206,7 @@ export function ingresso(ctx) {
       <li><a href="${base}persone.html"><b>Persone</b><span class="attr-n">${N(persone.size, 'scheda', 'schede')}</span><span>Chi ha fatto che cosa, compreso chi il nome sull’articolo non l’ha avuto.</span></a></li>
       <li><a href="${base}glossario.html"><b>Glossario</b><span class="attr-n">${N(glossario.size, 'voce', 'voci')}</span><span>Le parole dei tre mestieri, con il termine inglese e la sala in cui compaiono.</span></a></li>
       <li><a href="${base}fonti.html"><b>Fonti</b><span class="attr-n">${N(tutteRif.length, 'riferimento', 'riferimenti')}</span><span>La bibliografia completa. ${num(nDoiOk)} DOI sono stati controllati uno per uno su Crossref.</span></a></li>
+      <li><a href="${base}cerca.html"><b>Cerca</b><span class="attr-n">in tutte le sale</span><span>Una parola, un nome o un anno: la ricerca guarda nel testo delle stazioni, nella cronologia, nelle persone e nel glossario.</span></a></li>
       <li><a href="${base}metodo.html"><b>Metodo e limiti</b><span class="attr-n">come è fatta</span><span>Che cosa è verificato e come, che cosa è una simulazione, dove la storia è contesa, che cosa manca.</span></a></li>
     </ul>
     <p class="piccolo attr-conto">In tutto ${N(scritte.length, 'sala', 'sale')}, ${N(nStazioni, 'stazione', 'stazioni')}, ${N(nVetrine, 'vetrina interattiva', 'vetrine interattive')} e circa ${num(Math.round(nParole / 1000) * 1000)} parole. La mostra è un sito statico: funziona anche aperta da disco, senza rete.</p>
