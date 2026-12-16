@@ -1,0 +1,15 @@
+{
+  "name": "moirai",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Moire. Storia della biologia molecolare, della bioinformatica e della biostatistica: una mostra in diciassette sale.",
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "controlli": "node tools/controlli.mjs",
+    "doi": "node tools/verifica-doi.mjs"
+  },
+  "devDependencies": {
+    "temml": "0.14.1"
+  }
+}

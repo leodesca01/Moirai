@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Glossario · Moire</title>
+<meta name="description" content="Una mostra in diciassette sale sulla nascita della biologia molecolare, della bioinformatica e della biostatistica, dal 1865 a oggi.">
+<meta name="color-scheme" content="light">
+<meta property="og:title" content="Glossario · Moire">
+<meta property="og:description" content="Una mostra in diciassette sale sulla nascita della biologia molecolare, della bioinformatica e della biostatistica, dal 1865 a oggi.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230E1012'/%3E%3Ccircle cx='9' cy='16' r='4' fill='%23E5486B'/%3E%3Crect x='14' y='12' width='8' height='8' fill='%235B8DEF' transform='translate(-2 0)'/%3E%3Cpath d='M26 12l4 8h-8z' fill='%23E2A91C' transform='translate(-2 0)'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/fonts/fonts.css">
+<link rel="stylesheet" href="assets/css/moire.css">
+<link rel="stylesheet" href="assets/css/sale.css">
+</head>
+<body class="trasversale glossario">
+<a class="salta" href="#contenuto">Salta al contenuto</a>
+<header class="testata">
+  <nav class="nav" aria-label="Navigazione della mostra">
+    <a class="brand" href="index.html" aria-label="Moire, ingresso della mostra">Moire</a>
+    <ul class="voci">
+      <li><a href="index.html#pianta">Pianta</a></li>
+      <li><a href="cronologia.html">Cronologia</a></li>
+      <li><a href="persone.html">Persone</a></li>
+      <li><a href="glossario.html" aria-current="page">Glossario</a></li>
+      <li><a href="fonti.html">Fonti</a></li>
+      <li><a href="metodo.html">Metodo</a></li>
+    </ul>
+    <div class="leve">
+      <button type="button" class="leva" id="levaEsperti" aria-pressed="false" title="Apre in ogni sala gli approfondimenti con formule e dettagli tecnici">Livello esperto</button>
+      <button type="button" class="leva" id="levaGuida" aria-pressed="false" title="Mostra i suggerimenti per chi accompagna un gruppo; le frecce ← → cambiano sala">Per chi guida</button>
+    </div>
+  </nav>
+  <ol class="striscia" aria-label="Le sale della mostra"><li><a href="sale/01-eredita.html" class="sw sala-1" title="Sala I. Il carattere e il nucleo, 1865–1927"><span class="sw-n">I</span><span class="sw-t">Eredità</span></a></li><li><a href="sale/02-misura.html" class="sw sala-2" title="Sala II. La misura del vivente, 1869–1935"><span class="sw-n">II</span><span class="sw-t">Misura</span></a></li><li><a href="sale/03-gene.html" class="sw sala-3" title="Sala III. Di che cosa è fatto un gene, 1928–1952"><span class="sw-n">III</span><span class="sw-t">Gene</span></a></li><li><a href="sale/04-doppia-elica.html" class="sw sala-4" title="Sala IV. La doppia elica, 1951–1958"><span class="sw-n">IV</span><span class="sw-t">Doppia elica</span></a></li><li><a href="sale/05-codice.html" class="sw sala-5" title="Sala V. Il codice, 1954–1966"><span class="sw-n">V</span><span class="sw-t">Codice</span></a></li><li><a href="sale/06-prova.html" class="sw sala-6" title="Sala VI. La prova, 1946–1979"><span class="sw-n">VI</span><span class="sw-t">Prova</span></a></li><li><a href="sale/07-calcolatore.html" class="sw sala-7" title="Sala VII. Il calcolatore in laboratorio, 1962–1990"><span class="sw-n">VII</span><span class="sw-t">Calcolatore</span></a></li><li><a href="sale/08-tagliare-copiare-leggere.html" class="sw sala-8" title="Sala VIII. Tagliare, copiare, leggere, 1968–1990"><span class="sw-n">VIII</span><span class="sw-t">Tagliare e leggere</span></a></li><li><a href="sale/09-genoma.html" class="sw sala-9" title="Sala IX. Il genoma umano, 1985–2004"><span class="sw-n">IX</span><span class="sw-t">Genoma</span></a></li><li><a href="sale/10-omiche.html" class="sw sala-10" title="Sala X. Tutto insieme, 1995–2008"><span class="sw-n">X</span><span class="sw-t">Omiche</span></a></li><li><a href="sale/11-diluvio.html" class="sw sala-11" title="Sala XI. Il diluvio, 2005–2015"><span class="sw-n">XI</span><span class="sw-t">Diluvio</span></a></li><li><a href="sale/12-popolazioni.html" class="sw sala-12" title="Sala XII. Varianti e popolazioni, 2002–oggi"><span class="sw-n">XII</span><span class="sw-t">Popolazioni</span></a></li><li><a href="sale/13-riscrivere.html" class="sw sala-13" title="Sala XIII. Riscrivere, 1987–oggi"><span class="sw-n">XIII</span><span class="sw-t">Riscrivere</span></a></li><li><a href="sale/14-cellula.html" class="sw sala-14" title="Sala XIV. Una cellula alla volta, 2009–oggi"><span class="sw-n">XIV</span><span class="sw-t">Cellula</span></a></li><li><a href="sale/15-forma.html" class="sw sala-15" title="Sala XV. La forma e la macchina, 1958–oggi"><span class="sw-n">XV</span><span class="sw-t">Forma</span></a></li><li><a href="sale/16-prova-oggi.html" class="sw sala-16" title="Sala XVI. La prova, oggi, 1983–oggi"><span class="sw-n">XVI</span><span class="sw-t">Prova, oggi</span></a></li><li><a href="sale/17-adesso.html" class="sw sala-17" title="Sala XVII. Adesso, 2022–oggi"><span class="sw-n">XVII</span><span class="sw-t">Adesso</span></a></li></ol>
+</header>
+<main id="contenuto">
+
+<header class="band muro pagina-testa">
+  <div class="wrap">
+    <p class="occhiello"><span>Glossario</span><span>12 voci</span></p>
+    <h1>Le parole del mestiere</h1>
+    <p class="abstract">Definizioni brevi dei termini che nelle sale compaiono sottolineati. Dove serve, una riga in più per chi vuole il dettaglio tecnico.</p>
+  </div>
+</header>
+<section class="band carta2 cr-filtri">
+  <div class="wrap">
+    <div class="filtri">
+      <div class="f-gr f-lettere"><a class="chip" href="#l-A">A</a><a class="chip" href="#l-B">B</a><a class="chip" href="#l-C">C</a><a class="chip" href="#l-D">D</a><a class="chip" href="#l-I">I</a><a class="chip" href="#l-L">L</a><a class="chip" href="#l-N">N</a><a class="chip" href="#l-R">R</a><a class="chip" href="#l-T">T</a></div>
+      <div class="f-gr f-cerca"><label class="et" for="glCerca">Cerca</label><input type="search" id="glCerca" placeholder="codone, p-value, contig…" autocomplete="off"></div>
+    </div>
+  </div>
+</section>
+<section class="band carta"><div class="wrap"><dl class="gloss" id="glossL"><div class="gv" id="g-angstrom" data-l="A"><span class="gv-l" id="l-A" aria-hidden="true">A</span><dt>Ångström (Å)</dt><dd>Un decimilionesimo di millimetro, cioè 0,1 nanometri: l’ordine di grandezza della distanza tra due atomi legati. <a class="sw-mini sala-4" href="sale/04-doppia-elica.html">IV</a></dd></div><div class="gv" id="g-antiparallelo"><dt>Antiparallelo</dt><dd>Detto dei due filamenti del DNA, che corrono in direzioni opposte: dove uno va dall’estremità 5′ alla 3′, l’altro va dalla 3′ alla 5′. <a class="sw-mini sala-4" href="sale/04-doppia-elica.html">IV</a></dd></div><div class="gv" id="g-appaiamento"><dt>Appaiamento delle basi <span class="gv-en">base pairing</span></dt><dd>La regola per cui nel DNA l’adenina sta sempre di fronte alla timina e la guanina alla citosina, tenute insieme da legami a idrogeno. Per questo ciascun filamento determina l’altro. <a class="sw-mini sala-4" href="sale/04-doppia-elica.html">IV</a></dd></div><div class="gv" id="g-base-azotata" data-l="B"><span class="gv-l" id="l-B" aria-hidden="true">B</span><dt>Base azotata <span class="gv-en">nucleobase</span></dt><dd>La parte variabile di un nucleotide. Nel DNA sono quattro: adenina (A), guanina (G), citosina (C) e timina (T). Nell’RNA l’uracile (U) prende il posto della timina. <span class="gv-piu">A e G hanno due anelli e si chiamano purine; C, T e U ne hanno uno e si chiamano pirimidine.</span> <a class="sw-mini sala-4" href="sale/04-doppia-elica.html">IV</a></dd></div><div class="gv" id="g-gradiente-densita" data-l="C"><span class="gv-l" id="l-C" aria-hidden="true">C</span><dt>Centrifugazione in gradiente di densità</dt><dd>Tecnica che separa le molecole in base alla densità. In una soluzione di cloruro di cesio centrifugata per molte ore il sale si concentra verso il fondo, e ogni molecola si ferma nel punto in cui la soluzione ha la sua stessa densità. <a class="sw-mini sala-4" href="sale/04-doppia-elica.html">IV</a></dd></div><div class="gv" id="g-diffrazione" data-l="D"><span class="gv-l" id="l-D" aria-hidden="true">D</span><dt>Diffrazione dei raggi X <span class="gv-en">X-ray diffraction</span></dt><dd>Quando un fascio di raggi X attraversa una struttura ordinata, le onde deviate dagli atomi si sommano in alcune direzioni e si cancellano in altre. Le macchie che ne risultano su una lastra permettono di risalire alle distanze che si ripetono nella struttura. <span class="gv-piu">Regola pratica: ciò che nella molecola è lontano, sulla lastra è vicino al centro, e viceversa.</span> <a class="sw-mini sala-4" href="sale/04-doppia-elica.html">IV</a></dd></div><div class="gv" id="g-dna-polimerasi"><dt>DNA polimerasi</dt><dd>Enzima che costruisce un filamento di DNA aggiungendo un nucleotide alla volta, scelto in base al filamento stampo che ha di fronte. <a class="sw-mini sala-4" href="sale/04-doppia-elica.html">IV</a></dd></div><div class="gv" id="g-isotopo" data-l="I"><span class="gv-l" id="l-I" aria-hidden="true">I</span><dt>Isotopo</dt><dd>Variante di un elemento chimico con un numero diverso di neutroni, quindi con massa diversa. L’azoto 15 pesa un quattordicesimo in più dell’azoto 14 comune ma si comporta chimicamente allo stesso modo: serve da etichetta. <a class="sw-mini sala-4" href="sale/04-doppia-elica.html">IV</a></dd></div><div class="gv" id="g-legame-idrogeno" data-l="L"><span class="gv-l" id="l-L" aria-hidden="true">L</span><dt>Legame a idrogeno</dt><dd>Attrazione debole tra un atomo di idrogeno legato a un azoto o a un ossigeno e un altro azoto o ossigeno vicino. Uno solo si rompe facilmente; molti in fila tengono insieme i due filamenti del DNA. <a class="sw-mini sala-4" href="sale/04-doppia-elica.html">IV</a></dd></div><div class="gv" id="g-nucleotide" data-l="N"><span class="gv-l" id="l-N" aria-hidden="true">N</span><dt>Nucleotide</dt><dd>Il mattone degli acidi nucleici: uno zucchero, un gruppo fosfato e una base azotata. I nucleotidi si legano in catena attraverso zucchero e fosfato. <a class="sw-mini sala-4" href="sale/04-doppia-elica.html">IV</a></dd></div><div class="gv" id="g-semiconservativa" data-l="R"><span class="gv-l" id="l-R" aria-hidden="true">R</span><dt>Replicazione semiconservativa</dt><dd>Il modo in cui il DNA si copia: i due filamenti si separano e ciascuno fa da stampo a un filamento nuovo. Ogni molecola figlia è fatta per metà di materiale vecchio. <a class="sw-mini sala-4" href="sale/04-doppia-elica.html">IV</a></dd></div><div class="gv" id="g-tautomero" data-l="T"><span class="gv-l" id="l-T" aria-hidden="true">T</span><dt>Tautomero</dt><dd>Una delle forme che una stessa molecola può assumere spostando un atomo di idrogeno e un doppio legame. Le basi del DNA esistono quasi sempre in una sola delle forme possibili, ed è quella che permette l’appaiamento. <a class="sw-mini sala-4" href="sale/04-doppia-elica.html">IV</a></dd></div></dl></div></section>
+</main>
+<footer class="piede">
+  <div class="wrap piede-in">
+    <div>
+      <p class="piede-brand">Moire</p>
+      <p>Storia del filo della vita: la molecola, il calcolo, la misura.</p>
+      <p class="piede-nota">Mostra divulgativa. Ogni affermazione rimanda alla sua fonte; le simulazioni sono dichiarate come tali. Aggiornata al 16 dicembre 2026.</p>
+    </div>
+    <ul class="piede-voci">
+      <li><a href="index.html">Ingresso</a></li>
+      <li><a href="cronologia.html">Cronologia</a></li>
+      <li><a href="persone.html">Persone</a></li>
+      <li><a href="glossario.html">Glossario</a></li>
+      <li><a href="fonti.html">Fonti</a></li>
+      <li><a href="metodo.html">Metodo e limiti</a></li>
+    </ul>
+  </div>
+</footer>
+<div class="scheda-volante" id="schedaVolante" role="dialog" aria-live="polite" hidden></div>
+
+<script src="assets/js/moire.js"></script>
+<script src="assets/js/elenchi.js"></script>
+</body>
+</html>

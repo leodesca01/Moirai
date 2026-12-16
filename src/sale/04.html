@@ -1,0 +1,153 @@
+<parte id="due-laboratori" titolo="Due laboratori, una molecola" intro="A Londra c’è chi sa fare le lastre. A Cambridge c’è chi sa costruire modelli. Per due anni i due gruppi si parlano poco e male, e la soluzione nasce proprio da quello che passa, o filtra, dall’uno all’altro.">
+
+<stazione id="fibra" quando="1950–1951" fili="mol" titolo="Una fibra che dà macchie nitide">
+<p>Dopo gli esperimenti della {s:3|sala precedente} quasi tutti accettano che i geni siano fatti di DNA. Nessuno però sa come una molecola possa contenere istruzioni, né come faccia a copiarsi a ogni divisione cellulare. Per capirlo bisogna vederne la forma, e l’unico modo per vedere qualcosa di così piccolo è la {g:diffrazione|diffrazione dei raggi X}.</p>
+<p>Il materiale giusto arriva nel maggio 1950. A un convegno a Londra il chimico svizzero Rudolf Signer regala campioni di DNA di timo di vitello preparati con una delicatezza insolita: le molecole sono rimaste lunghissime. {p:wilkins|Maurice Wilkins}, fisico del King’s College, scopre che toccando il gel con una bacchetta di vetro si tirano fili sottili e regolari come quelli di una ragnatela. Insieme al dottorando {p:gosling|Raymond Gosling} li mette davanti a un fascio di raggi X e ottiene macchie nitide: quelle molecole sono allineate in modo ordinato, quasi come in un cristallo.[[olby1974]]</p>
+<p>Nel maggio 1951 Wilkins mostra una di queste lastre a un convegno alla Stazione Zoologica di Napoli. In sala c’è un americano di ventitré anni, {p:watson|James Watson}, che di cristallografia non sa nulla. Decide lì che il gene va affrontato come un problema di struttura, e in autunno si trasferisce a Cambridge.[[judson1979]]</p>
+</stazione>
+
+<stazione id="franklin" quando="Gennaio–novembre 1951" fili="mol" titolo="Rosalind Franklin e le due forme">
+<p>{p:franklin|Rosalind Franklin} arriva al King’s College nel gennaio 1951, dopo quattro anni a Parigi passati a studiare con i raggi X carboni e grafiti: materiali disordinati, il banco di prova più difficile per un cristallografo. Il direttore le affida il DNA di Signer e Gosling come dottorando. Wilkins, che in quel momento è assente, al ritorno è convinto che lei sia venuta ad aiutarlo. Nessuno dei due ha torto, perché il direttore ha detto cose diverse a ciascuno; da quel malinteso i due smettono in pratica di collaborare.[[maddox2002]]</p>
+<p>Franklin monta un tubo a raggi X a fuoco sottile, una microcamera e un sistema per regolare l’umidità intorno alla fibra. In pochi mesi scopre perché le lastre precedenti erano confuse: il DNA esiste in due forme. Con un’umidità intorno al 75% la fibra è corta e cristallina: la chiama <strong>forma A</strong>. Aggiungendo acqua la fibra si allunga di circa un quarto e passa alla <strong>forma B</strong>, meno ordinata ma più semplice da leggere. Le vecchie lastre erano un miscuglio delle due.[[franklin1953b]]</p>
+<p>Il 21 novembre 1951 presenta i risultati a un colloquio interno. Dal fatto che la molecola assorbe e cede acqua così facilmente deduce che i gruppi fosfato, avidi d’acqua, stanno all’esterno. In platea, venuto da Cambridge, c’è Watson. Non prende appunti.</p>
+</stazione>
+
+<stazione id="teoria" quando="1951–1952" fili="calc mol" titolo="Che aspetto ha un’elica ai raggi X">
+<p>Nella primavera del 1951 {p:pauling|Linus Pauling} pubblica l’alfa elica, una delle forme fondamentali delle proteine. Non l’ha ricavata da una lastra: l’ha costruita con modelli in scala, rispettando le distanze e gli angoli noti dei legami chimici, e solo dopo l’ha confrontata con i dati.[[pauling1951]] Il metodo colpisce tutti. E pone una domanda pratica: se una molecola è un’elica, che cosa si deve vedere sulla lastra?</p>
+<p>La risposta arriva da due parti. A Cambridge la calcolano William Cochran, {p:crick|Francis Crick} e Vladimir Vand; a Londra, per conto suo, {p:stokes|Alexander Stokes}, che ci lavora durante un viaggio in treno.[[cochran1952]] Il risultato è lo stesso: un’elica produce una croce. Le macchie si dispongono su righe orizzontali equidistanti e disegnano una X, mentre la zona sopra e sotto il centro resta vuota. Più l’elica è stretta e allungata, più la croce si apre.</p>
+<esperti titolo="La trasformata di un’elica, in tre righe">
+<p>Per atomi puntiformi disposti su un’elica di raggio \(r\) e passo \(P\), con \(u\) unità ogni \(t\) giri, l’ampiezza diffusa sulla riga di strato \(l\) è una somma di funzioni di Bessel:</p>
+\[ F\!\left(R,\psi,\tfrac{l}{c}\right)=\sum_{n} J_n(2\pi R r)\,\exp\!\left[\,i\,n\left(\psi+\tfrac{\pi}{2}\right)\right], \qquad l = t\,n + u\,m \]
+<p>dove \(R\) è la distanza dal meridiano nello spazio reciproco, \(c\) il periodo lungo l’asse e \(m\) un intero qualsiasi. La condizione a destra è la regola di selezione: su ogni riga compaiono solo gli ordini \(n\) che la soddisfano. Per dieci unità per giro diventa \(l = n + 10m\).</p>
+<p>Tre conseguenze si leggono a occhio. Poiché \(J_n\) ha il primo massimo a un argomento che cresce con \(n\), le macchie si allontanano dal meridiano riga dopo riga: è la croce. Le righe distano \(1/P\) l’una dall’altra. E una macchia sul meridiano compare solo dove è ammesso \(n=0\), cioè sulla riga \(l=u\): la sua posizione misura la distanza tra un’unità e la successiva. In una fibra le molecole sono ruotate a caso intorno all’asse, quindi si osserva la media cilindrica, \(I_l(R)\propto\sum_n J_n^2(2\pi R r)\).[[cochran1952]]</p>
+</esperti>
+</stazione>
+
+<stazione id="primo-modello" quando="Dicembre 1951" fili="mol" titolo="Tre catene, e un divieto">
+<p>Tornato a Cambridge dal colloquio di Londra, Watson riferisce a Crick quello che ricorda, e ricorda male la quantità d’acqua. In una settimana i due montano un modello a tre catene, con gli scheletri di zucchero e fosfato intrecciati al centro e le basi rivolte verso l’esterno. Invitano il gruppo del King’s a vederlo.</p>
+<p>Franklin lo smonta in pochi minuti. I fosfati al centro si respingerebbero, e in quella struttura non c’è posto per l’acqua che lei ha misurato: almeno dieci volte quella che Watson aveva capito. Il direttore del laboratorio, Lawrence Bragg, vieta ai due di occuparsi ancora di DNA, che resta affare di Londra. I pezzi di ricambio dei modelli vengono spediti al King’s, dove nessuno li usa.[[judson1979]]</p>
+</stazione>
+
+<stazione id="foto51" quando="2–6 maggio 1952" fili="mol" titolo="La lastra numero 51">
+<p>Venerdì 2 maggio 1952 Gosling monta una fibra di DNA in forma B, larga quanto un capello, e la lascia nel fascio di raggi X per 62 ore. La lastra viene sviluppata il martedì successivo. È la cinquantunesima della serie, e la più bella immagine della forma B mai ottenuta: una croce netta di macchie scure, due archi neri in alto e in basso.[[franklin1953a]]</p>
+<p>Franklin ne capisce il significato, perché sul quaderno annota che la forma B è un’elica. Poi la mette da parte. Ha deciso di concentrarsi sulla forma A, che dà molte più macchie e quindi, in linea di principio, molta più informazione: vuole arrivare alla struttura con il calcolo, senza tirare a indovinare con i modelli. È la scelta più rigorosa. Si rivelerà anche la strada più lunga.[[klug1968]]</p>
+<cue>Prima di spiegare la lastra, chiedete al pubblico che cosa vede. Quasi tutti dicono una X. È esattamente ciò che serve: la X è l’elica.</cue>
+</stazione>
+</parte>
+
+<vetrina id="lastra" titolo="La Foto 51, calcolata" dati="calcolati">
+<p>Questa non è la lastra originale. È quello che la teoria prevede per due eliche di atomi di fosforo con le misure del DNA, calcolato in questo momento dal tuo browser. Muovi i comandi uno alla volta e guarda che cosa cambia: chi sapeva leggere la lastra faceva il percorso inverso, dalle macchie alle misure.</p>
+<widget nome="04-diffrazione"></widget>
+<ul>
+<li><strong>La croce</strong> dice che la molecola è un’elica. La sua apertura dipende dal rapporto tra passo e raggio.</li>
+<li><strong>La distanza tra le righe</strong> dà il passo: 34 ångström per un giro completo.</li>
+<li><strong>Gli archi neri sul meridiano</strong> dicono che un’unità si ripete ogni 3,4 ångström. Dieci unità per giro, quindi.</li>
+<li><strong>La quarta riga manca</strong>. Succede se le catene sono due e non stanno a metà strada l’una dall’altra, ma sfasate di tre ottavi del passo. Prova a togliere una catena, o a metterle a metà passo.</li>
+</ul>
+<esperti titolo="Perché la seconda catena spegne una riga">
+<p>Due eliche identiche sullo stesso asse, spostate di \(\Delta z\) l’una rispetto all’altra, diffondono onde che sulla riga \(l\) hanno una differenza di fase \(2\pi l\,\Delta z/P\). L’intensità si moltiplica per</p>
+\[ \left|1+e^{\,2\pi i\,l\,\Delta z/P}\right|^2 = 4\cos^2\!\left(\pi\,l\,\frac{\Delta z}{P}\right) \]
+<p>Con \(\Delta z/P = 3/8\) il fattore vale 0,59 sulla prima riga, 2 sulla seconda, 3,4 sulla terza e sulla quinta, e zero sulla quarta. Con \(\Delta z/P = 1/2\) si spengono tutte le righe dispari, e la lastra sembrerebbe quella di un’elica di passo dimezzato. Franklin e Gosling usarono proprio questo argomento nell’articolo del 25 aprile 1953 per sostenere che le catene sono due e non equidistanti.[[franklin1953a]] Lo sfasamento disuguale è la ragione per cui la doppia elica ha un solco largo e uno stretto.</p>
+<p>Il modello della vetrina trascura zuccheri, basi (trattate come un contributo vicino all’asse), fattori di forma atomici e impacchettamento laterale delle molecole. Riproduce la geometria della figura, non le intensità misurate. Per una lettura guidata della lastra vera si veda Lucas e colleghi.[[lucas1999]]</p>
+</esperti>
+</vetrina>
+
+<parte id="modello" titolo="Sei settimane a Cambridge" intro="Tra la fine di gennaio e i primi di marzo del 1953 tutto quello che serviva converge in una stanza del laboratorio Cavendish. Una parte arriva per vie che ancora oggi si discutono.">
+
+<stazione id="pauling" quando="Gennaio 1953" fili="mol" titolo="L’errore di Pauling">
+<p>A fine gennaio arriva a Cambridge il manoscritto di un articolo di Pauling: una struttura del DNA a tre catene, con i fosfati al centro.[[pauling1953]] È lo stesso errore fatto da Watson e Crick un anno prima, con un’aggravante: perché i fosfati stiano così vicini Pauling li ha lasciati senza carica elettrica. Ma allora il DNA non sarebbe un acido. Il più grande chimico vivente ha sbagliato una cosa da primo anno.</p>
+<p>Watson e Crick capiscono due cose. Pauling non ha dati buoni, altrimenti non avrebbe proposto quella struttura. E appena qualcuno glielo farà notare tornerà sul problema con tutte le sue forze. Bragg, che con Pauling ha già perso la gara dell’alfa elica, toglie il divieto.</p>
+</stazione>
+
+<stazione id="dati-altrui" quando="30 gennaio – metà febbraio 1953" fili="mol" titolo="I dati degli altri">
+<p>Il 30 gennaio Watson porta il manoscritto di Pauling a Londra. Wilkins, in corridoio, gli mostra la Foto 51. Franklin sta per lasciare il King’s per il Birkbeck College e Gosling ha consegnato la lastra a Wilkins, suo nuovo relatore; lei non sa che viene mostrata a un concorrente. Watson non è in grado di interpretarla a fondo, ma la croce la riconosce chiunque: elica, senza dubbio. E si ricorda il numero che conta, 34 ångström.[[watson1968]]</p>
+<p>Più importante della lastra è un documento. A dicembre Franklin ha riassunto i suoi risultati in un rapporto per il Medical Research Council, che finanzia sia il King’s sia il Cavendish. Max Perutz, che ne ha una copia in quanto membro del comitato, la passa a Crick. Dentro ci sono le misure della forma B e la simmetria del cristallo della forma A. Crick, che ha fatto la tesi su una proteina con la stessa simmetria, ne trae subito una conseguenza che a Londra era sfuggita: le catene sono due e corrono in direzioni opposte.[[judson1979]]</p>
+<esperti titolo="Dalla simmetria del cristallo alle catene antiparallele">
+<p>Franklin e Gosling avevano stabilito che la forma A cristallizza in una cella monoclina a facce centrate, gruppo spaziale \(C2\), con lati di circa 22, 40 e 28 Å. In questo gruppo c’è un asse di simmetria binario <em>perpendicolare</em> all’asse della fibra: ruotando la struttura di 180° intorno a esso, cioè capovolgendola, la si ritrova identica.</p>
+<p>Una catena di DNA però ha un verso, perché lo zucchero è asimmetrico: un’estremità è 5′, l’altra 3′. Capovolta, non coincide con se stessa. Perché la molecola intera resti uguale dopo il capovolgimento le catene devono essere in numero pari e, a coppie, orientate in senso opposto. Con la densità misurata, due catene {g:antiparallelo|antiparallele} per molecola.[[franklin1953c; klug1968]]</p>
+</esperti>
+<nota tipo="contesa" titolo="Furto, scorrettezza o normale circolazione dei dati?">
+<p>Il rapporto non era riservato e circolava tra laboratori finanziati dallo stesso ente. Ma nessuno chiese a Franklin se i suoi dati potevano servire a costruire un modello, e l’articolo di Watson e Crick li riconosce soltanto con una frase generica: gli autori dicono di essere stati «stimolati» dalla conoscenza dei risultati non pubblicati del King’s. Gli storici Matthew Cobb e Nathaniel Comfort, riesaminando le carte nel 2023, concludono che Franklin sapeva che a Cambridge si conoscevano i suoi risultati e non se ne risentì; altri restano più severi.[[cobb2023]] Questa mostra riporta i fatti accertati: i dati erano suoi, il permesso non fu chiesto, il riconoscimento fu inadeguato.</p>
+</nota>
+</stazione>
+
+<stazione id="coppie" quando="Sabato 28 febbraio 1953" fili="mol" titolo="Sagome di cartone">
+<p>Con i fosfati finalmente all’esterno, resta da capire come stanno le {g:base-azotata|basi} al centro. Sono quattro, di due taglie diverse: come si fa a impilarle in una colonna regolare? Watson prova ad accoppiare ogni base con una uguale e ottiene una molecola tutta gobbe.</p>
+<p>La svolta viene da un vicino di scrivania. {p:donohue|Jerry Donohue}, chimico americano, gli fa notare che i manuali disegnano guanina e timina in una forma, detta enolica, che in realtà è rarissima: gli atomi di idrogeno stanno altrove. Watson ritaglia nel cartone le sagome corrette e la mattina di sabato 28 febbraio le sposta sul tavolo. Adenina con timina e guanina con citosina, unite da {g:legame-idrogeno|legami a idrogeno}, formano due coppie di forma identica. Qualunque sequenza di coppie può entrare nella stessa elica.[[watson1953a]]</p>
+<p>La regola spiega di colpo un fatto rimasto senza ragione: nel DNA di ogni specie, aveva misurato Erwin Chargaff, c’è tanta adenina quanta timina e tanta guanina quanta citosina. E suggerisce subito come la molecola si copia, perché ogni filamento determina l’altro. Il modello in lamiera e ottone è finito sabato 7 marzo.</p>
+<fig src="04-coppie" alt="Le due coppie di basi disegnate una sopra l’altra: adenina con timina, unite da due legami a idrogeno, e guanina con citosina, unite da tre. In entrambe la distanza tra i due attacchi allo zucchero è la stessa.">Le due coppie hanno la stessa larghezza e gli attacchi allo zucchero nella stessa posizione. Nel 1953 Watson e Crick disegnarono due legami a idrogeno anche tra guanina e citosina; il terzo lo aggiunse Pauling nel 1956.[[pauling1956]]</fig>
+<esperti titolo="Tautomeri: perché un idrogeno fuori posto bloccava tutto">
+<p>Guanina e timina possono esistere in forma chetonica (un gruppo C=O accanto a un N–H) o enolica (C–OH accanto a un N). Le due forme sono {g:tautomero|tautomeri}: differiscono solo per la posizione di un idrogeno, ma scambiano un accettore di legami a idrogeno con un donatore. In condizioni fisiologiche prevale di gran lunga la forma chetonica; nei testi degli anni Quaranta era disegnata spesso quella enolica.</p>
+<p>Con le forme giuste, la coppia A·T ha due legami (N6–H···O4 e N1···H–N3) e la coppia G·C tre (O6···H–N4, N1–H···N3 e N2–H···O2). In entrambe la distanza tra i carboni C1′ dei due zuccheri è di circa 10,5 Å e i legami con lo zucchero formano gli stessi angoli: le coppie sono isosteriche, e lo scheletro non si accorge di quale delle quattro combinazioni (A·T, T·A, G·C, C·G) ha davanti.</p>
+</esperti>
+</stazione>
+
+<stazione id="nature" quando="25 aprile 1953" fili="mol" titolo="Novecento parole">
+<p>Il 25 aprile 1953 <em>Nature</em> pubblica tre articoli uno di seguito all’altro. Il primo, di Watson e Crick, propone la struttura: occupa poco più di una pagina, circa novecento parole, con un solo disegno fatto da Odile Crick, pittrice e moglie di Francis.[[watson1953a]] Il secondo, di Wilkins, Stokes e Herbert Wilson, e il terzo, di Franklin e Gosling con la Foto 51, portano i dati sperimentali che la sostengono.[[wilkins1953; franklin1953a]] Watson e Crick non avevano fatto un solo esperimento.</p>
+<citazione di="Watson e Crick, 1953" fonte="watson1953a">Non ci è sfuggito che l’appaiamento specifico che abbiamo postulato suggerisce immediatamente un possibile meccanismo di copia del materiale genetico.</citazione>
+<p>La frase è la penultima dell’articolo, ed è tutto quello che dice sulla biologia. Cinque settimane dopo un secondo articolo la sviluppa: i due filamenti si separano e ciascuno fa da stampo; e la sequenza delle basi, scrivono, è il codice che porta l’informazione genetica. È la prima volta che la parola compare in questo senso.[[watson1953b]]</p>
+<numeri>
+<numero v="20" u="ångström">Il diametro dell’elica: due milionesimi di millimetro.</numero>
+<numero v="34" u="ångström">La lunghezza di un giro completo.</numero>
+<numero v="3,4" u="ångström">La distanza tra una coppia di basi e la successiva.</numero>
+<numero v="10" u="coppie per giro">Nel modello del 1953. In soluzione sono circa 10,5.[[wang1979]]</numero>
+</numeri>
+<fig src="04-elica" alt="La doppia elica vista di lato, con le misure: diametro 20 ångström, 34 ångström per giro, 3,4 tra una coppia di basi e l’altra. I due filamenti corrono in versi opposti e lasciano tra loro un solco largo e uno stretto." larga>La doppia elica destrorsa nella forma B. I filamenti sono {g:antiparallelo|antiparalleli} e sfasati: per questo i solchi sono due, uno maggiore e uno minore. È nel solco maggiore che le proteine riconoscono le basi senza aprire l’elica.</fig>
+</stazione>
+
+<stazione id="conti" quando="1951–1953" fili="calc" titolo="I conti, a mano e a macchina">
+<p>Dietro ogni lastra c’è una montagna di aritmetica. Per passare dalle macchie alle distanze tra gli atomi bisogna sommare migliaia di funzioni seno e coseno: una sintesi di Fourier. Franklin lo fa a mano per la forma A, con le strisce di cartoncino prestampate che i cristallografi usavano come tavole, e ci passa buona parte del 1952.</p>
+<p>A Cambridge, nello stesso edificio di Watson e Crick, {p:kendrew|John Kendrew} sta provando un’altra via. Con il matematico John Bennett programma l’EDSAC, uno dei primi calcolatori elettronici a programma memorizzato, per fare le sintesi di Fourier della mioglobina.[[bennett1952]] È il 1952, e un calcolatore viene usato per un problema di biologia. Sei anni dopo, senza quelle macchine, la prima struttura di una proteina non sarebbe stata possibile. Il filo del calcolo, che la {s:7|sala VII} segue fino a BLAST, comincia qui, tra i cristallografi.</p>
+</stazione>
+
+<stazione id="merito" quando="1953–2023" fili="mol" titolo="Franklin, settant’anni di racconti">
+<p>Il 17 marzo 1953, prima di aver visto il modello di Cambridge, Franklin aveva scritto la bozza di un articolo sulla forma B: due catene elicoidali, fosfati all’esterno. Le mancavano l’appaiamento delle basi e l’orientamento opposto delle catene.[[klug1974]] Era a due passi, per la strada che aveva scelto.</p>
+<p>Muore di tumore ovarico il 16 aprile 1958, a 37 anni, dopo cinque anni di lavoro brillante sulla struttura dei virus. Nel 1962 il Nobel va a Watson, Crick e Wilkins.[[nobel1962]] Il premio non si assegna a chi è morto, e in ogni caso a non più di tre persone.</p>
+<nota tipo="merito" titolo="Né vittima né comparsa">
+<p>Nel 1968 Watson pubblica <em>La doppia elica</em>, dove Franklin è «Rosy», scontrosa e incapace di capire i propri dati.[[watson1968]] Il ritratto è falso, e la reazione che suscita produce per decenni l’immagine opposta: la scienziata derubata. Le carte raccontano una storia meno comoda per entrambe le versioni. Franklin aveva capito che la forma B è un’elica, aveva messo i fosfati all’esterno prima di chiunque e aveva prodotto le misure su cui il modello fu costruito. Fu un contributo alla pari, non un aiuto involontario. Con i Crick, negli anni successivi, diventò amica.[[cobb2023; maddox2002]]</p>
+<p>Fuori dalla fotografia restano anche Raymond Gosling, che la Foto 51 la scattò, e Stokes e Wilson, che firmarono il secondo articolo.</p>
+</nota>
+</stazione>
+</parte>
+
+<parte id="copia" titolo="Dimostrare la copia" intro="Il modello suggerisce come il DNA si duplica. Un suggerimento non è una prova, e c’è un’obiezione seria.">
+
+<stazione id="copia-ipotesi" quando="1953–1957" fili="mol" titolo="Tre modi di copiare">
+<p>Se i filamenti si separano e ciascuno fa da stampo, ogni molecola figlia sarà fatta di un filamento vecchio e di uno nuovo. {p:delbruck|Max Delbrück}, il fisico attorno a cui era cresciuta la genetica dei batteriofagi, non ci crede. Due filamenti avvolti l’uno sull’altro centinaia di migliaia di volte, obietta, non si separano senza annodarsi, a meno di far ruotare l’intera molecola a velocità assurde. Propone che la catena si spezzi a ogni mezzo giro e si ricomponga, mescolando pezzi vecchi e nuovi.[[delbruck1954]]</p>
+<p>Nel 1957 le possibilità hanno un nome. <strong>Semiconservativa</strong>: un filamento vecchio e uno nuovo in ogni molecola. <strong>Conservativa</strong>: la molecola originale resta intatta e la copia è tutta nuova. <strong>Dispersiva</strong>: vecchio e nuovo si mescolano a pezzi in ogni filamento. Le tre ipotesi fanno previsioni diverse. Serve solo un modo per distinguere il DNA vecchio da quello nuovo.[[holmes2001]]</p>
+</stazione>
+
+<stazione id="meselson-stahl" quando="1957–1958" fili="mol" titolo="Azoto pesante">
+<p>{p:meselson|Matthew Meselson} e {p:stahl|Franklin Stahl}, due giovani ricercatori del California Institute of Technology, trovano il modo: distinguere il DNA per il peso. Coltivano batteri <em>Escherichia coli</em> per quattordici generazioni in un terreno dove l’unico azoto disponibile è l’{g:isotopo|isotopo} pesante, l’azoto 15, finché tutto il loro DNA è più denso del normale. Poi li trasferiscono di colpo in un terreno con azoto comune e prelevano campioni a ogni generazione.</p>
+<p>Per pesare le molecole inventano, con Jerome Vinograd, una tecnica nuova. Il DNA viene sciolto in una soluzione concentrata di cloruro di cesio e centrifugato per venti ore a quasi 45.000 giri al minuto. Il sale si addensa verso il fondo e crea un {g:gradiente-densita|gradiente di densità}; ogni molecola migra fino al punto in cui galleggia, e lì si ferma, formando una banda che si fotografa in luce ultravioletta.[[meselson1957]]</p>
+<p>Il risultato si legge senza statistica. Dopo una generazione c’è una sola banda, a metà strada tra pesante e leggero. Dopo due, le bande sono due e uguali: una a metà, una leggera. Nessuna molecola resta interamente pesante, e la banda intermedia non scivola. Scaldando il DNA ibrido, infine, lo si separa in due metà, una pesante e una leggera.[[meselson1958]] La replicazione è {g:semiconservativa|semiconservativa}. Nello stesso periodo Herbert Taylor arriva alla stessa conclusione per i cromosomi interi di una pianta, marcandoli con timidina radioattiva.[[taylor1957]]</p>
+<esperti titolo="Le frazioni attese in una coltura che cresce">
+<p>I batteri non si dividono tutti insieme, quindi le bande cambiano con continuità. Dopo \(t\) generazioni la massa di DNA è cresciuta di un fattore \(2^t\). Se la replicazione è semiconservativa, tutto il DNA nuovo, pari a \(2^t-1\), si accoppia a un’uguale quantità di DNA vecchio. Finché \(t\le 1\) le frazioni di DNA pesante e ibrido sono</p>
+\[ f_{\mathrm{PP}} = 2^{\,1-t}-1, \qquad f_{\mathrm{PL}} = 2-2^{\,1-t} \]
+<p>e per \(t\ge 1\), quando i filamenti pesanti sono ormai tutti in molecole ibride,</p>
+\[ f_{\mathrm{PL}} = 2^{\,1-t}, \qquad f_{\mathrm{LL}} = 1-2^{\,1-t} \]
+<p>A 1,9 generazioni ci si aspetta il 54% di ibrido e il 46% di leggero, che è quanto mostra la lastra. La larghezza delle bande porta un’altra informazione. All’equilibrio il profilo è gaussiano, con varianza</p>
+\[ \sigma^2 = \frac{RT}{M\,\bar v\,\left(\mathrm{d}\rho/\mathrm{d}r\right)\,\omega^2 r_0} \]
+<p>dove \(M\) è la massa molecolare, \(\bar v\) il volume specifico parziale, \(\omega\) la velocità angolare e \(r_0\) la posizione della banda: molecole più grandi danno bande più strette. La differenza di densità tra DNA con azoto 15 e DNA con azoto 14 è di appena 0,014 g/cm³ su 1,71.[[meselson1957; meselson1958]]</p>
+</esperti>
+</stazione>
+</parte>
+
+<vetrina id="centrifuga" titolo="Tre ipotesi, una centrifuga" dati="storici">
+<p>Scegli un’ipotesi e fai passare le generazioni. In alto vedi le bande che l’ipotesi prevede, sotto quelle che Meselson e Stahl fotografarono nel 1958. Due delle tre ipotesi cadono, e cadono in momenti diversi: una dopo la prima generazione, l’altra dopo la seconda.</p>
+<widget nome="04-meselson-stahl"></widget>
+<cue>Fate votare il pubblico prima di muovere il cursore. L’ipotesi dispersiva supera la prima generazione: fermatevi lì e chiedete se basta. Serve la seconda per escluderla.</cue>
+</vetrina>
+
+<parte id="dopo" titolo="Dopo il modello">
+
+<stazione id="polimerasi" quando="1956–1958" fili="mol" titolo="L’enzima che copia">
+<p>Mentre a Pasadena si centrifuga, a St. Louis {p:kornberg|Arthur Kornberg} cerca la macchina che esegue la copia. Parte da estratti di <em>Escherichia coli</em> e purifica, passaggio dopo passaggio, una proteina capace di allungare una catena di DNA: la {g:dna-polimerasi|DNA polimerasi}.[[kornberg1956]] In provetta funziona solo se ha i quattro {g:nucleotide|nucleotidi}, magnesio e un pezzo di DNA da copiare. E il DNA che produce ha le stesse proporzioni di basi dello stampo, non quelle dei nucleotidi forniti: l’enzima non inventa, trascrive.[[lehman1958]]</p>
+<p>È la conferma chimica del modello, e vale a Kornberg il Nobel nel 1959. Con una coda istruttiva: dieci anni dopo si scoprirà un batterio mutante che cresce benissimo quasi senza quell’enzima. La polimerasi di Kornberg ripara e rifinisce; a replicare il cromosoma è un’altra, trovata nel 1971. Fra gli scopritori c’è Thomas Kornberg, figlio di Arthur.</p>
+</stazione>
+
+<stazione id="correzioni" quando="1956–1980" fili="mol" titolo="Che cosa restava da sistemare">
+<p>Il modello del 1953 era giusto nell’architettura e approssimato nei dettagli. La coppia guanina-citosina ha tre legami a idrogeno, non due. In soluzione l’elica compie un giro ogni 10,5 coppie circa, non ogni 10.[[wang1979]] E la prova che la doppia elica esiste atomo per atomo, e non solo come media su milioni di molecole in una fibra, arriva soltanto quando si impara a sintetizzare frammenti di DNA di sequenza definita e a farli cristallizzare: nel 1980, ventisette anni dopo.[[wing1980]]</p>
+<p>Nel frattempo era saltata fuori anche una doppia elica sinistrorsa, a zig-zag, chiamata Z.[[wang-z1979]] La forma B resta quella di gran lunga più comune nelle cellule, ma il DNA è più flessibile di quanto il modello in ottone lasciasse pensare.</p>
+</stazione>
+</parte>

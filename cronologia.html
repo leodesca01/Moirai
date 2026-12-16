@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cronologia · Moire</title>
+<meta name="description" content="Tutti gli eventi della mostra in ordine di tempo: 19 tappe dal 1865 a oggi.">
+<meta name="color-scheme" content="light">
+<meta property="og:title" content="Cronologia · Moire">
+<meta property="og:description" content="Tutti gli eventi della mostra in ordine di tempo: 19 tappe dal 1865 a oggi.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230E1012'/%3E%3Ccircle cx='9' cy='16' r='4' fill='%23E5486B'/%3E%3Crect x='14' y='12' width='8' height='8' fill='%235B8DEF' transform='translate(-2 0)'/%3E%3Cpath d='M26 12l4 8h-8z' fill='%23E2A91C' transform='translate(-2 0)'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/fonts/fonts.css">
+<link rel="stylesheet" href="assets/css/moire.css">
+<link rel="stylesheet" href="assets/css/sale.css">
+</head>
+<body class="trasversale cronologia">
+<a class="salta" href="#contenuto">Salta al contenuto</a>
+<header class="testata">
+  <nav class="nav" aria-label="Navigazione della mostra">
+    <a class="brand" href="index.html" aria-label="Moire, ingresso della mostra">Moire</a>
+    <ul class="voci">
+      <li><a href="index.html#pianta">Pianta</a></li>
+      <li><a href="cronologia.html" aria-current="page">Cronologia</a></li>
+      <li><a href="persone.html">Persone</a></li>
+      <li><a href="glossario.html">Glossario</a></li>
+      <li><a href="fonti.html">Fonti</a></li>
+      <li><a href="metodo.html">Metodo</a></li>
+    </ul>
+    <div class="leve">
+      <button type="button" class="leva" id="levaEsperti" aria-pressed="false" title="Apre in ogni sala gli approfondimenti con formule e dettagli tecnici">Livello esperto</button>
+      <button type="button" class="leva" id="levaGuida" aria-pressed="false" title="Mostra i suggerimenti per chi accompagna un gruppo; le frecce ← → cambiano sala">Per chi guida</button>
+    </div>
+  </nav>
+  <ol class="striscia" aria-label="Le sale della mostra"><li><a href="sale/01-eredita.html" class="sw sala-1" title="Sala I. Il carattere e il nucleo, 1865–1927"><span class="sw-n">I</span><span class="sw-t">Eredità</span></a></li><li><a href="sale/02-misura.html" class="sw sala-2" title="Sala II. La misura del vivente, 1869–1935"><span class="sw-n">II</span><span class="sw-t">Misura</span></a></li><li><a href="sale/03-gene.html" class="sw sala-3" title="Sala III. Di che cosa è fatto un gene, 1928–1952"><span class="sw-n">III</span><span class="sw-t">Gene</span></a></li><li><a href="sale/04-doppia-elica.html" class="sw sala-4" title="Sala IV. La doppia elica, 1951–1958"><span class="sw-n">IV</span><span class="sw-t">Doppia elica</span></a></li><li><a href="sale/05-codice.html" class="sw sala-5" title="Sala V. Il codice, 1954–1966"><span class="sw-n">V</span><span class="sw-t">Codice</span></a></li><li><a href="sale/06-prova.html" class="sw sala-6" title="Sala VI. La prova, 1946–1979"><span class="sw-n">VI</span><span class="sw-t">Prova</span></a></li><li><a href="sale/07-calcolatore.html" class="sw sala-7" title="Sala VII. Il calcolatore in laboratorio, 1962–1990"><span class="sw-n">VII</span><span class="sw-t">Calcolatore</span></a></li><li><a href="sale/08-tagliare-copiare-leggere.html" class="sw sala-8" title="Sala VIII. Tagliare, copiare, leggere, 1968–1990"><span class="sw-n">VIII</span><span class="sw-t">Tagliare e leggere</span></a></li><li><a href="sale/09-genoma.html" class="sw sala-9" title="Sala IX. Il genoma umano, 1985–2004"><span class="sw-n">IX</span><span class="sw-t">Genoma</span></a></li><li><a href="sale/10-omiche.html" class="sw sala-10" title="Sala X. Tutto insieme, 1995–2008"><span class="sw-n">X</span><span class="sw-t">Omiche</span></a></li><li><a href="sale/11-diluvio.html" class="sw sala-11" title="Sala XI. Il diluvio, 2005–2015"><span class="sw-n">XI</span><span class="sw-t">Diluvio</span></a></li><li><a href="sale/12-popolazioni.html" class="sw sala-12" title="Sala XII. Varianti e popolazioni, 2002–oggi"><span class="sw-n">XII</span><span class="sw-t">Popolazioni</span></a></li><li><a href="sale/13-riscrivere.html" class="sw sala-13" title="Sala XIII. Riscrivere, 1987–oggi"><span class="sw-n">XIII</span><span class="sw-t">Riscrivere</span></a></li><li><a href="sale/14-cellula.html" class="sw sala-14" title="Sala XIV. Una cellula alla volta, 2009–oggi"><span class="sw-n">XIV</span><span class="sw-t">Cellula</span></a></li><li><a href="sale/15-forma.html" class="sw sala-15" title="Sala XV. La forma e la macchina, 1958–oggi"><span class="sw-n">XV</span><span class="sw-t">Forma</span></a></li><li><a href="sale/16-prova-oggi.html" class="sw sala-16" title="Sala XVI. La prova, oggi, 1983–oggi"><span class="sw-n">XVI</span><span class="sw-t">Prova, oggi</span></a></li><li><a href="sale/17-adesso.html" class="sw sala-17" title="Sala XVII. Adesso, 2022–oggi"><span class="sw-n">XVII</span><span class="sw-t">Adesso</span></a></li></ol>
+</header>
+<main id="contenuto">
+
+<header class="band muro pagina-testa">
+  <div class="wrap">
+    <p class="occhiello"><span>Cronologia generale</span><span>1950–1962</span></p>
+    <h1>Un secolo e mezzo, in ordine</h1>
+    <p class="abstract">Tutti gli eventi della mostra su un’unica linea: 19 tappe, ciascuna con il suo filo, la sua sala e le sue fonti. Usa i filtri per seguire un solo filo o per vedere soltanto l’essenziale.</p>
+  </div>
+</header>
+<section class="band carta2 cr-filtri" id="filtri">
+  <div class="wrap">
+    <div class="filtri" role="group" aria-label="Filtra la cronologia">
+      <div class="f-gr"><span class="et">Fili</span>
+        <button type="button" class="chip filo-mol" data-filo="mol" aria-pressed="true"><i aria-hidden="true">●</i> La molecola</button><button type="button" class="chip filo-calc" data-filo="calc" aria-pressed="true"><i aria-hidden="true">■</i> Il calcolo</button><button type="button" class="chip filo-mis" data-filo="mis" aria-pressed="true"><i aria-hidden="true">▲</i> La misura</button>
+      </div>
+      <div class="f-gr"><span class="et">Dettaglio</span>
+        <button type="button" class="chip" data-tier="1" aria-pressed="false">Solo le svolte</button>
+        <button type="button" class="chip" data-tier="2" aria-pressed="true">Le tappe principali</button>
+        <button type="button" class="chip" data-tier="3" aria-pressed="false">Tutto</button>
+      </div>
+      <div class="f-gr f-cerca"><label class="et" for="crCerca">Cerca</label><input type="search" id="crCerca" placeholder="PCR, Fisher, 1977…" autocomplete="off"></div>
+    </div>
+    <p class="piccolo" id="crConta" aria-live="polite"></p>
+  </div>
+</section>
+<section class="band carta cr">
+  <div class="wrap">
+    <section class="cr-dec" id="d-1950"><h2><span>Anni 1950</span></h2><ol class="cr-l"><li class="cr-e t3 f-mol" id="e-signer-dna" data-fili="mol" data-tier="3" data-sala="4">
+      <time datetime="1950-05">maggio 1950</time>
+      <div class="cr-c">
+        <h3>Il DNA di Signer arriva a Londra<span class="fili"><span class="filo filo-mol" title="La molecola: biologia molecolare"><i aria-hidden="true">●</i><span class="vh">molecola</span></span></span></h3>
+        <p>Il chimico svizzero Rudolf Signer distribuisce a un convegno campioni di DNA di timo di vitello dalle fibre lunghissime. Maurice Wilkins ne porta uno al King’s College: sarà il materiale di tutte le lastre migliori.</p>
+        <p class="cr-m"><span>Maurice Wilkins</span><a class="sw-mini sala-4" href="sale/04-doppia-elica.html#fibra">Sala IV · Doppia elica</a></p>
+        <details class="cr-f"><summary>Fonti</summary><ul><li><span class="rf-a">Olby R.</span> (1974). <em>The Path to the Double Helix.</em> Macmillan.</li></ul></details>
+      </div>
+    </li><li class="cr-e t2 f-mol" id="e-franklin-kings" data-fili="mol" data-tier="2" data-sala="4">
+      <time datetime="1951-01">gennaio 1951</time>
+      <div class="cr-c">
+        <h3>Rosalind Franklin entra al King’s College<span class="fili"><span class="filo filo-mol" title="La molecola: biologia molecolare"><i aria-hidden="true">●</i><span class="vh">molecola</span></span></span></h3>
+        <p>Arriva da Parigi, esperta di diffrazione dei raggi X su materiali poco ordinati. Le vengono affidati il DNA di Signer e il dottorando Raymond Gosling.</p>
+        <p class="cr-m"><span>Rosalind Franklin, Raymond Gosling</span><a class="sw-mini sala-4" href="sale/04-doppia-elica.html#franklin">Sala IV · Doppia elica</a></p>
+        <details class="cr-f"><summary>Fonti</summary><ul><li><span class="rf-a">Maddox B.</span> (2002). <em>Rosalind Franklin: The Dark Lady of DNA.</em> HarperCollins.</li></ul></details>
+      </div>
+    </li><li class="cr-e t2 f-mol" id="e-alfa-elica" data-fili="mol" data-tier="2" data-sala="4">
+      <time datetime="1951-04">aprile 1951</time>
+      <div class="cr-c">
+        <h3>Pauling propone l’alfa elica<span class="fili"><span class="filo filo-mol" title="La molecola: biologia molecolare"><i aria-hidden="true">●</i><span class="vh">molecola</span></span></span></h3>
+        <p>Linus Pauling, Robert Corey e Herman Branson deducono con modelli in scala una delle forme base delle proteine. Il metodo, costruire prima e verificare poi, farà scuola.</p>
+        <p class="cr-m"><span>Linus Pauling</span><a class="sw-mini sala-4" href="sale/04-doppia-elica.html#teoria">Sala IV · Doppia elica</a></p>
+        <details class="cr-f"><summary>Fonti</summary><ul><li><span class="rf-a">Pauling L., Corey R.B., Branson H.R.</span> (1951). The structure of proteins: two hydrogen-bonded helical configurations of the polypeptide chain. <em>Proceedings of the National Academy of Sciences</em> 37(4), 205–211. <a class="rf-doi" href="https://doi.org/10.1073/pnas.37.4.205" rel="noopener">doi:10.1073/pnas.37.4.205</a> <span class="rf-ok" title="DOI controllato su Crossref il 2026-12-16: titolo e anno coincidono">✓</span></li></ul></details>
+      </div>
+    </li><li class="cr-e t3 f-mol" id="e-napoli-1951" data-fili="mol" data-tier="3" data-sala="4">
+      <time datetime="1951-05">maggio 1951</time>
+      <div class="cr-c">
+        <h3>Watson vede una lastra di Wilkins a Napoli<span class="fili"><span class="filo filo-mol" title="La molecola: biologia molecolare"><i aria-hidden="true">●</i><span class="vh">molecola</span></span></span></h3>
+        <p>A un convegno alla Stazione Zoologica Wilkins mostra una figura di diffrazione del DNA. James Watson, in sala, decide di occuparsi di struttura.</p>
+        <p class="cr-m"><span>Maurice Wilkins, James D. Watson</span><a class="sw-mini sala-4" href="sale/04-doppia-elica.html#fibra">Sala IV · Doppia elica</a></p>
+        <details class="cr-f"><summary>Fonti</summary><ul><li><span class="rf-a">Judson H.F.</span> (1979). <em>The Eighth Day of Creation: Makers of the Revolution in Biology.</em> Simon &amp; Schuster.</li></ul></details>
+      </div>
+    </li><li class="cr-e t2 f-mol" id="e-forme-a-b" data-fili="mol" data-tier="2" data-sala="4">
+      <time datetime="1951-11-21">21 novembre 1951</time>
+      <div class="cr-c">
+        <h3>Franklin distingue le forme A e B<span class="fili"><span class="filo filo-mol" title="La molecola: biologia molecolare"><i aria-hidden="true">●</i><span class="vh">molecola</span></span></span></h3>
+        <p>Al colloquio del King’s College presenta due forme del DNA che dipendono dall’umidità, e colloca i fosfati all’esterno della molecola.</p>
+        <p class="cr-m"><span>Rosalind Franklin, Raymond Gosling</span><a class="sw-mini sala-4" href="sale/04-doppia-elica.html#franklin">Sala IV · Doppia elica</a></p>
+        <details class="cr-f"><summary>Fonti</summary><ul><li><span class="rf-a">Franklin R.E., Gosling R.G.</span> (1953). The structure of sodium thymonucleate fibres. I. The influence of water content. <em>Acta Crystallographica</em> 6, 673–677. <a class="rf-doi" href="https://doi.org/10.1107/S0365110X53001939" rel="noopener">doi:10.1107/S0365110X53001939</a> <span class="rf-ok" title="DOI controllato su Crossref il 2026-12-16: titolo e anno coincidono">✓</span></li></ul></details>
+      </div>
+    </li><li class="cr-e t3 f-mol" id="e-modello-tre-catene" data-fili="mol" data-tier="3" data-sala="4">
+      <time datetime="1951-12">dicembre 1951</time>
+      <div class="cr-c">
+        <h3>Il primo modello di Watson e Crick è sbagliato<span class="fili"><span class="filo filo-mol" title="La molecola: biologia molecolare"><i aria-hidden="true">●</i><span class="vh">molecola</span></span></span></h3>
+        <p>Tre catene con i fosfati al centro. Il gruppo di Londra lo smonta in un pomeriggio e Lawrence Bragg vieta ai due di lavorare ancora sul DNA.</p>
+        <p class="cr-m"><span>James D. Watson, Francis Crick, Rosalind Franklin</span><a class="sw-mini sala-4" href="sale/04-doppia-elica.html#primo-modello">Sala IV · Doppia elica</a></p>
+        <details class="cr-f"><summary>Fonti</summary><ul><li><span class="rf-a">Judson H.F.</span> (1979). <em>The Eighth Day of Creation: Makers of the Revolution in Biology.</em> Simon &amp; Schuster.</li></ul></details>
+      </div>
+    </li><li class="cr-e t2 f-calc f-mol" id="e-ccv" data-fili="calc mol" data-tier="2" data-sala="4">
+      <time datetime="1952">1952</time>
+      <div class="cr-c">
+        <h3>La teoria della diffrazione di un’elica<span class="fili"><span class="filo filo-calc" title="Il calcolo: bioinformatica"><i aria-hidden="true">■</i><span class="vh">calcolo</span></span><span class="filo filo-mol" title="La molecola: biologia molecolare"><i aria-hidden="true">●</i><span class="vh">molecola</span></span></span></h3>
+        <p>Cochran, Crick e Vand calcolano che cosa deve apparire sulla lastra se la molecola è un’elica. Alec Stokes, al King’s, arriva allo stesso risultato per conto suo.</p>
+        <p class="cr-m"><span>Francis Crick, Alexander Stokes</span><a class="sw-mini sala-4" href="sale/04-doppia-elica.html#teoria">Sala IV · Doppia elica</a></p>
+        <details class="cr-f"><summary>Fonti</summary><ul><li><span class="rf-a">Cochran W., Crick F.H.C., Vand V.</span> (1952). The structure of synthetic polypeptides. I. The transform of atoms on a helix. <em>Acta Crystallographica</em> 5, 581–586. <a class="rf-doi" href="https://doi.org/10.1107/S0365110X52001635" rel="noopener">doi:10.1107/S0365110X52001635</a> <span class="rf-ok" title="DOI controllato su Crossref il 2026-12-16: titolo e anno coincidono">✓</span></li></ul></details>
+      </div>
+    </li><li class="cr-e t2 f-calc" id="e-edsac-fourier" data-fili="calc" data-tier="2" data-sala="4">
+      <time datetime="1952">1952</time>
+      <div class="cr-c">
+        <h3>Un calcolatore per i cristallografi<span class="fili"><span class="filo filo-calc" title="Il calcolo: bioinformatica"><i aria-hidden="true">■</i><span class="vh">calcolo</span></span></span></h3>
+        <p>A Cambridge John Bennett e John Kendrew usano l’EDSAC per le sintesi di Fourier della mioglobina: è uno dei primi impieghi di un calcolatore elettronico in biologia.</p>
+        <p class="cr-m"><span>John Kendrew</span><a class="sw-mini sala-4" href="sale/04-doppia-elica.html#conti">Sala IV · Doppia elica</a></p>
+        <details class="cr-f"><summary>Fonti</summary><ul><li><span class="rf-a">Bennett J.M., Kendrew J.C.</span> (1952). The computation of Fourier synthesis with a digital electronic calculating machine. <em>Acta Crystallographica</em> 5, 109–116. <a class="rf-doi" href="https://doi.org/10.1107/S0365110X52000228" rel="noopener">doi:10.1107/S0365110X52000228</a> <span class="rf-ok" title="DOI controllato su Crossref il 2026-12-16: titolo e anno coincidono">✓</span></li></ul></details>
+      </div>
+    </li><li class="cr-e t1 f-mol" id="e-foto-51" data-fili="mol" data-tier="1" data-sala="4">
+      <time datetime="1952-05">maggio 1952</time>
+      <div class="cr-c">
+        <h3>La Foto 51<span class="fili"><span class="filo filo-mol" title="La molecola: biologia molecolare"><i aria-hidden="true">●</i><span class="vh">molecola</span></span></span></h3>
+        <p>Gosling, sotto la guida di Franklin, espone per 62 ore una fibra di DNA in forma B. La croce al centro della lastra è la firma di un’elica.</p>
+        <p class="cr-m"><span>Rosalind Franklin, Raymond Gosling</span><a class="sw-mini sala-4" href="sale/04-doppia-elica.html#foto51">Sala IV · Doppia elica</a></p>
+        <details class="cr-f"><summary>Fonti</summary><ul><li><span class="rf-a">Franklin R.E., Gosling R.G.</span> (1953). Molecular configuration in sodium thymonucleate. <em>Nature</em> 171, 740–741. <a class="rf-doi" href="https://doi.org/10.1038/171740a0" rel="noopener">doi:10.1038/171740a0</a> <span class="rf-ok" title="DOI controllato su Crossref il 2026-12-16: titolo e anno coincidono">✓</span></li></ul></details>
+      </div>
+    </li><li class="cr-e t3 f-mol" id="e-pauling-tripla" data-fili="mol" data-tier="3" data-sala="4">
+      <time datetime="1953-02">febbraio 1953</time>
+      <div class="cr-c">
+        <h3>La tripla elica di Pauling<span class="fili"><span class="filo filo-mol" title="La molecola: biologia molecolare"><i aria-hidden="true">●</i><span class="vh">molecola</span></span></span></h3>
+        <p>Pauling e Corey pubblicano una struttura a tre catene con i fosfati al centro. È chimicamente impossibile, ma a Cambridge mette fretta a tutti.</p>
+        <p class="cr-m"><span>Linus Pauling</span><a class="sw-mini sala-4" href="sale/04-doppia-elica.html#pauling">Sala IV · Doppia elica</a></p>
+        <details class="cr-f"><summary>Fonti</summary><ul><li><span class="rf-a">Pauling L., Corey R.B.</span> (1953). A proposed structure for the nucleic acids. <em>Proceedings of the National Academy of Sciences</em> 39(2), 84–97. <a class="rf-doi" href="https://doi.org/10.1073/pnas.39.2.84" rel="noopener">doi:10.1073/pnas.39.2.84</a> <span class="rf-ok" title="DOI controllato su Crossref il 2026-12-16: titolo e anno coincidono">✓</span></li></ul></details>
+      </div>
+    </li><li class="cr-e t2 f-mol" id="e-coppie-basi" data-fili="mol" data-tier="2" data-sala="4">
+      <time datetime="1953-02-28">28 febbraio 1953</time>
+      <div class="cr-c">
+        <h3>Watson trova le coppie di basi<span class="fili"><span class="filo filo-mol" title="La molecola: biologia molecolare"><i aria-hidden="true">●</i><span class="vh">molecola</span></span></span></h3>
+        <p>Con sagome di cartone scopre che adenina con timina e guanina con citosina formano coppie della stessa forma. Le regole di Chargaff diventano una conseguenza della struttura.</p>
+        <p class="cr-m"><span>James D. Watson, Francis Crick, Jerry Donohue</span><a class="sw-mini sala-4" href="sale/04-doppia-elica.html#coppie">Sala IV · Doppia elica</a></p>
+        <details class="cr-f"><summary>Fonti</summary><ul><li><span class="rf-a">Watson J.D., Crick F.H.C.</span> (1953). Molecular structure of nucleic acids: a structure for deoxyribose nucleic acid. <em>Nature</em> 171, 737–738. <a class="rf-doi" href="https://doi.org/10.1038/171737a0" rel="noopener">doi:10.1038/171737a0</a> <span class="rf-ok" title="DOI controllato su Crossref il 2026-12-16: titolo e anno coincidono">✓</span></li></ul></details>
+      </div>
+    </li><li class="cr-e t1 f-mol" id="e-nature-1953" data-fili="mol" data-tier="1" data-sala="4">
+      <time datetime="1953-04-25">25 aprile 1953</time>
+      <div class="cr-c">
+        <h3>Tre articoli su Nature: la doppia elica<span class="fili"><span class="filo filo-mol" title="La molecola: biologia molecolare"><i aria-hidden="true">●</i><span class="vh">molecola</span></span></span></h3>
+        <p>Il modello di Watson e Crick esce insieme ai dati di Wilkins, Stokes e Wilson e a quelli di Franklin e Gosling, con la Foto 51.</p>
+        <p class="cr-m"><span>James D. Watson, Francis Crick, Maurice Wilkins, Rosalind Franklin, Raymond Gosling, Alexander Stokes</span><a class="sw-mini sala-4" href="sale/04-doppia-elica.html#nature">Sala IV · Doppia elica</a></p>
+        <details class="cr-f"><summary>Fonti</summary><ul><li><span class="rf-a">Watson J.D., Crick F.H.C.</span> (1953). Molecular structure of nucleic acids: a structure for deoxyribose nucleic acid. <em>Nature</em> 171, 737–738. <a class="rf-doi" href="https://doi.org/10.1038/171737a0" rel="noopener">doi:10.1038/171737a0</a> <span class="rf-ok" title="DOI controllato su Crossref il 2026-12-16: titolo e anno coincidono">✓</span></li><li><span class="rf-a">Wilkins M.H.F., Stokes A.R., Wilson H.R.</span> (1953). Molecular structure of deoxypentose nucleic acids. <em>Nature</em> 171, 738–740. <a class="rf-doi" href="https://doi.org/10.1038/171738a0" rel="noopener">doi:10.1038/171738a0</a> <span class="rf-ok" title="DOI controllato su Crossref il 2026-12-16: titolo e anno coincidono">✓</span></li><li><span class="rf-a">Franklin R.E., Gosling R.G.</span> (1953). Molecular configuration in sodium thymonucleate. <em>Nature</em> 171, 740–741. <a class="rf-doi" href="https://doi.org/10.1038/171740a0" rel="noopener">doi:10.1038/171740a0</a> <span class="rf-ok" title="DOI controllato su Crossref il 2026-12-16: titolo e anno coincidono">✓</span></li></ul></details>
+      </div>
+    </li><li class="cr-e t2 f-mol" id="e-implicazioni" data-fili="mol" data-tier="2" data-sala="4">
+      <time datetime="1953-05-30">30 maggio 1953</time>
+      <div class="cr-c">
+        <h3>Le implicazioni genetiche<span class="fili"><span class="filo filo-mol" title="La molecola: biologia molecolare"><i aria-hidden="true">●</i><span class="vh">molecola</span></span></span></h3>
+        <p>Nel secondo articolo Watson e Crick spiegano come la molecola potrebbe copiarsi e scrivono che la sequenza delle basi è il codice che porta l’informazione genetica.</p>
+        <p class="cr-m"><span>James D. Watson, Francis Crick</span><a class="sw-mini sala-4" href="sale/04-doppia-elica.html#copia">Sala IV · Doppia elica</a></p>
+        <details class="cr-f"><summary>Fonti</summary><ul><li><span class="rf-a">Watson J.D., Crick F.H.C.</span> (1953). Genetical implications of the structure of deoxyribonucleic acid. <em>Nature</em> 171, 964–967. <a class="rf-doi" href="https://doi.org/10.1038/171964b0" rel="noopener">doi:10.1038/171964b0</a> <span class="rf-ok" title="DOI controllato su Crossref il 2026-12-16: titolo e anno coincidono">✓</span></li></ul></details>
+      </div>
+    </li><li class="cr-e t3 f-mol" id="e-delbruck-nodi" data-fili="mol" data-tier="3" data-sala="4">
+      <time datetime="1954">1954</time>
+      <div class="cr-c">
+        <h3>Il problema dello srotolamento<span class="fili"><span class="filo filo-mol" title="La molecola: biologia molecolare"><i aria-hidden="true">●</i><span class="vh">molecola</span></span></span></h3>
+        <p>Max Delbrück obietta che due filamenti avvolti centinaia di volte non possono separarsi senza annodarsi, e propone una replicazione a pezzi.</p>
+        <p class="cr-m"><span>Max Delbrück</span><a class="sw-mini sala-4" href="sale/04-doppia-elica.html#copia">Sala IV · Doppia elica</a></p>
+        <details class="cr-f"><summary>Fonti</summary><ul><li><span class="rf-a">Delbrück M.</span> (1954). On the replication of desoxyribonucleic acid (DNA). <em>Proceedings of the National Academy of Sciences</em> 40(9), 783–788. <a class="rf-doi" href="https://doi.org/10.1073/pnas.40.9.783" rel="noopener">doi:10.1073/pnas.40.9.783</a> <span class="rf-ok" title="DOI controllato su Crossref il 2026-12-16: titolo e anno coincidono">✓</span></li></ul></details>
+      </div>
+    </li><li class="cr-e t2 f-mol" id="e-dna-polimerasi" data-fili="mol" data-tier="2" data-sala="4">
+      <time datetime="1956">1956</time>
+      <div class="cr-c">
+        <h3>Kornberg isola la DNA polimerasi<span class="fili"><span class="filo filo-mol" title="La molecola: biologia molecolare"><i aria-hidden="true">●</i><span class="vh">molecola</span></span></span></h3>
+        <p>Da estratti di Escherichia coli, un enzima che allunga una catena di DNA copiando uno stampo. È la prima sintesi di DNA in provetta.</p>
+        <p class="cr-m"><span>Arthur Kornberg</span><a class="sw-mini sala-4" href="sale/04-doppia-elica.html#polimerasi">Sala IV · Doppia elica</a></p>
+        <details class="cr-f"><summary>Fonti</summary><ul><li><span class="rf-a">Kornberg A., Lehman I.R., Bessman M.J., Simms E.S.</span> (1956). Enzymic synthesis of deoxyribonucleic acid. <em>Biochimica et Biophysica Acta</em> 21, 197–198. <a class="rf-doi" href="https://doi.org/10.1016/0006-3002(56)90127-5" rel="noopener">doi:10.1016/0006-3002(56)90127-5</a> <span class="rf-ok" title="DOI controllato su Crossref il 2026-12-16: titolo e anno coincidono">✓</span></li><li><span class="rf-a">Lehman I.R., Bessman M.J., Simms E.S., Kornberg A.</span> (1958). Enzymatic synthesis of deoxyribonucleic acid. I. Preparation of substrates and partial purification of an enzyme from Escherichia coli. <em>Journal of Biological Chemistry</em> 233(1), 163–170. <a class="rf-doi" href="https://doi.org/10.1016/S0021-9258(19)68048-8" rel="noopener">doi:10.1016/S0021-9258(19)68048-8</a> <span class="rf-ok" title="DOI controllato su Crossref il 2026-12-16: titolo e anno coincidono">✓</span></li></ul></details>
+      </div>
+    </li><li class="cr-e t3 f-mol" id="e-taylor-cromosomi" data-fili="mol" data-tier="3" data-sala="4">
+      <time datetime="1957">1957</time>
+      <div class="cr-c">
+        <h3>Anche i cromosomi si dividono a metà<span class="fili"><span class="filo filo-mol" title="La molecola: biologia molecolare"><i aria-hidden="true">●</i><span class="vh">molecola</span></span></span></h3>
+        <p>Herbert Taylor marca con timidina radioattiva i cromosomi della fava: ogni cromatidio figlio riceve metà del materiale vecchio.</p>
+        <p class="cr-m"><a class="sw-mini sala-4" href="sale/04-doppia-elica.html#meselson-stahl">Sala IV · Doppia elica</a></p>
+        <details class="cr-f"><summary>Fonti</summary><ul><li><span class="rf-a">Taylor J.H., Woods P.S., Hughes W.L.</span> (1957). The organization and duplication of chromosomes as revealed by autoradiographic studies using tritium-labeled thymidine. <em>Proceedings of the National Academy of Sciences</em> 43(1), 122–128. <a class="rf-doi" href="https://doi.org/10.1073/pnas.43.1.122" rel="noopener">doi:10.1073/pnas.43.1.122</a> <span class="rf-ok" title="DOI controllato su Crossref il 2026-12-16: titolo e anno coincidono">✓</span></li></ul></details>
+      </div>
+    </li><li class="cr-e t2 f-mol" id="e-franklin-muore" data-fili="mol" data-tier="2" data-sala="4">
+      <time datetime="1958-04-16">16 aprile 1958</time>
+      <div class="cr-c">
+        <h3>Muore Rosalind Franklin<span class="fili"><span class="filo filo-mol" title="La molecola: biologia molecolare"><i aria-hidden="true">●</i><span class="vh">molecola</span></span></span></h3>
+        <p>Ha 37 anni. Negli ultimi cinque, al Birkbeck College, ha chiarito la struttura del virus del mosaico del tabacco.</p>
+        <p class="cr-m"><span>Rosalind Franklin</span><a class="sw-mini sala-4" href="sale/04-doppia-elica.html#merito">Sala IV · Doppia elica</a></p>
+        <details class="cr-f"><summary>Fonti</summary><ul><li><span class="rf-a">Maddox B.</span> (2002). <em>Rosalind Franklin: The Dark Lady of DNA.</em> HarperCollins.</li></ul></details>
+      </div>
+    </li><li class="cr-e t1 f-mol f-mis" id="e-meselson-stahl" data-fili="mol mis" data-tier="1" data-sala="4">
+      <time datetime="1958-07">luglio 1958</time>
+      <div class="cr-c">
+        <h3>Meselson e Stahl: la replicazione è semiconservativa<span class="fili"><span class="filo filo-mol" title="La molecola: biologia molecolare"><i aria-hidden="true">●</i><span class="vh">molecola</span></span><span class="filo filo-mis" title="La misura: biostatistica"><i aria-hidden="true">▲</i><span class="vh">misura</span></span></span></h3>
+        <p>Con azoto pesante e una centrifuga dimostrano che ogni molecola figlia tiene un filamento vecchio e ne riceve uno nuovo.</p>
+        <p class="cr-m"><span>Matthew Meselson, Franklin Stahl</span><a class="sw-mini sala-4" href="sale/04-doppia-elica.html#meselson-stahl">Sala IV · Doppia elica</a></p>
+        <details class="cr-f"><summary>Fonti</summary><ul><li><span class="rf-a">Meselson M., Stahl F.W.</span> (1958). The replication of DNA in Escherichia coli. <em>Proceedings of the National Academy of Sciences</em> 44(7), 671–682. <a class="rf-doi" href="https://doi.org/10.1073/pnas.44.7.671" rel="noopener">doi:10.1073/pnas.44.7.671</a> <span class="rf-ok" title="DOI controllato su Crossref il 2026-12-16: titolo e anno coincidono">✓</span></li></ul></details>
+      </div>
+    </li></ol></section><section class="cr-dec" id="d-1960"><h2><span>Anni 1960</span></h2><ol class="cr-l"><li class="cr-e t2 f-mol" id="e-nobel-1962" data-fili="mol" data-tier="2" data-sala="4">
+      <time datetime="1962-12-10">10 dicembre 1962</time>
+      <div class="cr-c">
+        <h3>Nobel a Watson, Crick e Wilkins<span class="fili"><span class="filo filo-mol" title="La molecola: biologia molecolare"><i aria-hidden="true">●</i><span class="vh">molecola</span></span></span></h3>
+        <p>Per la struttura degli acidi nucleici e il suo significato per il trasferimento dell’informazione nei viventi. Franklin è morta da quattro anni.</p>
+        <p class="cr-m"><span>James D. Watson, Francis Crick, Maurice Wilkins</span><a class="sw-mini sala-4" href="sale/04-doppia-elica.html#merito">Sala IV · Doppia elica</a></p>
+        <details class="cr-f"><summary>Fonti</summary><ul><li><span class="rf-a">Nobel Prize Outreach</span> (1962). <em>The Nobel Prize in Physiology or Medicine 1962.</em> <a class="rf-doi" href="https://www.nobelprize.org/prizes/medicine/1962/summary/" rel="noopener">nobelprize.org/prizes/medicine/1962/summary</a></li></ul></details>
+      </div>
+    </li></ol></section>
+    <p class="cr-vuoto" id="crVuoto" hidden>Nessun evento con questi filtri.</p>
+  </div>
+</section>
+</main>
+<footer class="piede">
+  <div class="wrap piede-in">
+    <div>
+      <p class="piede-brand">Moire</p>
+      <p>Storia del filo della vita: la molecola, il calcolo, la misura.</p>
+      <p class="piede-nota">Mostra divulgativa. Ogni affermazione rimanda alla sua fonte; le simulazioni sono dichiarate come tali. Aggiornata al 16 dicembre 2026.</p>
+    </div>
+    <ul class="piede-voci">
+      <li><a href="index.html">Ingresso</a></li>
+      <li><a href="cronologia.html">Cronologia</a></li>
+      <li><a href="persone.html">Persone</a></li>
+      <li><a href="glossario.html">Glossario</a></li>
+      <li><a href="fonti.html">Fonti</a></li>
+      <li><a href="metodo.html">Metodo e limiti</a></li>
+    </ul>
+  </div>
+</footer>
+<div class="scheda-volante" id="schedaVolante" role="dialog" aria-live="polite" hidden></div>
+
+<script src="assets/js/moire.js"></script>
+<script src="assets/js/cronologia.js"></script>
+</body>
+</html>
