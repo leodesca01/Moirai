@@ -190,12 +190,48 @@ export function cronologia(ctx) {
       </div>
     </li>`;
   };
+  // panorama: tutti gli eventi come tacche su tre corsie, una per filo, su un asse di anni uguali
+  const DA = 1860, FINO = 2030;
+  const fraz = (d) => {
+    const m = /^(-?\d{1,4})(?:-(\d{2}))?(?:-(\d{2}))?/.exec(String(d));
+    return Number(m[1]) + (m[2] ? (Number(m[2]) - 1 + (m[3] ? (Number(m[3]) - 1) / 31 : 0.5)) / 12 : 0.5);
+  };
+  const px = (a) => (((a - DA) / (FINO - DA)) * 100).toFixed(2);
+  const nudo = (h) => String(h).replace(/<[^>]+>/g, '');
+  const haDec = (a) => decenni.has(a < 1900 ? 'Ottocento' : String(a));
+  const panorama = `
+    <div class="pano-scorri">
+      <div class="pano" id="pano">
+        <div class="pano-corsie" aria-hidden="true">
+        ${Object.entries(FILI)
+          .map(
+            ([k, f]) => `<div class="pano-c pano-${k}"><span class="pano-n"><i>${f.glifo}</i> ${esc(f.breve)}</span><div class="pano-l">${eventi
+              .filter((e) => (e.fili || []).includes(k))
+              .map((e) => `<a class="pano-e t${e.tier || 2}" href="#e-${e.id}" tabindex="-1" style="left:${px(fraz(e.data))}%" data-t="${esc(nudo(e.quando || dataBreve(e.data)) + ' · ' + nudo(e.titolo))}"></a>`)
+              .join('')}</div></div>`
+          )
+          .join('')}
+        </div>
+        <nav class="pano-asse" aria-label="Vai a un decennio"><span class="pano-n"></span><div class="pano-l">${Array.from({ length: (FINO - DA) / 10 }, (_, i) => DA + i * 10)
+          .map((a) => {
+            const id = a < 1900 ? 'Ottocento' : String(a);
+            const grande = a % 20 === 0;
+            return haDec(a) && (a >= 1900 || a === 1860)
+              ? `<a class="${grande ? 'g' : 'p'}" href="#d-${id}" style="left:${px(a)}%">${a}</a>`
+              : `<span class="${grande ? 'g' : 'p'}" style="left:${px(a)}%">${a}</span>`;
+          })
+          .join('')}</div></nav>
+        <p class="pano-tip" id="panoTip" hidden></p>
+      </div>
+    </div>
+    <p class="pano-nota">Ogni tacca è un evento, sulla corsia del suo filo: più è alta, più l’evento pesa. Gli anni sono tutti larghi uguale. Passa sulle corsie per leggere i titoli, tocca per andare all’evento.</p>`;
   const corpo = `
 <header class="band muro pagina-testa">
   <div class="wrap">
     <p class="occhiello"><span>Cronologia generale</span><span>${annoDi(eventi[0]?.data || 1865)}–${annoDi(eventi.at(-1)?.data || 2026)}</span></p>
     <h1>Un secolo e mezzo, in ordine</h1>
     <p class="abstract">Tutti gli eventi della mostra su un’unica linea: ${eventi.length} tappe, ciascuna con il suo filo, la sua sala e le sue fonti. Usa i filtri per seguire un solo filo o per vedere soltanto l’essenziale.</p>
+    ${panorama}
   </div>
 </header>
 <section class="band carta2 cr-filtri" id="filtri">
@@ -361,7 +397,11 @@ export function metodo(ctx) {
   try {
     testo = ctx.leggiPagina ? ctx.leggiPagina('metodo') : '';
   } catch {}
-  const reso = ctx.testoMetodo ? trasforma(ctx.testoMetodo, { ...ctx, sala: null }) : null;
+  const tutte = [...ctx.rif.values()];
+  const cifre = { fonti: tutte.length, doi: tutte.filter((r) => r.doi).length, doiok: tutte.filter((r) => r.verificato && r.verificato.ok).length };
+  const punti = (n) => String(n).replace(/\B(?=(\d{3})+(?!\d))/g, '.');
+  const sorgente = ctx.testoMetodo ? ctx.testoMetodo.replace(/\{\{(\w+)\}\}/g, (m, k) => (k in cifre ? punti(cifre[k]) : m)) : null;
+  const reso = sorgente ? trasforma(sorgente, { ...ctx, sala: null }) : null;
   const corpo = `
 <header class="band muro pagina-testa">
   <div class="wrap">
