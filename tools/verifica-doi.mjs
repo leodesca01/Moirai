@@ -73,7 +73,8 @@ const file = fs.readdirSync(dir).filter((f) => f.endsWith('.data.mjs')).map((f) 
 if (fs.existsSync(path.join(ROOT, 'src/dati/comuni.mjs'))) file.push(path.join(ROOT, 'src/dati/comuni.mjs'));
 for (const f of file) {
   if (arg.sala && !path.basename(f).startsWith(String(arg.sala).padStart(2, '0'))) continue;
-  const m = (await import(pathToFileURL(f).href)).default;
+  let m;
+  try { m = (await import(pathToFileURL(f).href)).default; } catch (err) { console.log(`! ${path.basename(f)} non leggibile: ${String(err.message).split('\n')[0]}`); continue; }
   for (const r of m.rif || []) if (r.doi && !fonti.has(r.k)) fonti.set(r.k, r);
 }
 const fOut = path.join(ROOT, 'src/dati/doi-verificati.json');
@@ -83,8 +84,10 @@ const firma = (r) => piano(`${r.titolo} ${r.anno} ${r.autori || r.ente || ''}`).
 
 const coda = [...fonti.values()].filter((r) => arg.tutti || !esito[r.doi.toLowerCase()] || esito[r.doi.toLowerCase()].firma !== firma(r) || !esito[r.doi.toLowerCase()].ok);
 let fatti = 0, male = 0, senzaRete = 0;
+const toccati = new Set();
 async function uno(r) {
   const k = r.doi.toLowerCase();
+  toccati.add(k);
   const reg = await registro(r.doi);
   if (reg === undefined) { senzaRete++; return; }
   if (reg === null) {
@@ -114,6 +117,11 @@ await Promise.all(lavoratori);
 if (!arg.sala) {
   const vivi = new Set([...fonti.values()].map((r) => r.doi.toLowerCase()));
   for (const k of Object.keys(esito)) if (!vivi.has(k)) delete esito[k];
+}
+// si rilegge il file prima di scrivere: un altro controllo può averlo aggiornato nel frattempo
+if (arg.sala && fs.existsSync(fOut)) {
+  const fresco = JSON.parse(fs.readFileSync(fOut, 'utf8'));
+  for (const [k, v] of Object.entries(fresco)) if (!toccati.has(k)) esito[k] = v;
 }
 fs.writeFileSync(fOut, JSON.stringify(Object.fromEntries(Object.entries(esito).sort()), null, 1) + '\n');
 const tot = [...fonti.values()].length;

@@ -40,6 +40,10 @@ function unisci(mappa, voce, chiave, origine, tipo) {
   if (!k) return avviso(`${tipo} senza ${chiave} in ${origine}`);
   if (mappa.has(k)) {
     const v = mappa.get(k);
+    // due definizioni diverse sotto la stessa chiave sono quasi sempre un errore
+    if (tipo === 'fonte' && voce.doi && v.doi && voce.doi.toLowerCase() !== v.doi.toLowerCase()) avviso(`fonte ${k}: chiave usata per due lavori diversi (sale ${v._origini.join(', ')} e ${origine})`);
+    if (tipo === 'fonte' && voce.titolo && v.titolo && voce.titolo.slice(0, 24).toLowerCase() !== v.titolo.slice(0, 24).toLowerCase()) avviso(`fonte ${k}: titoli diversi tra le sale ${v._origini.join(', ')} e ${origine}`);
+    if (tipo === 'persona' && voce.nascita && v.nascita && voce.nascita !== v.nascita) avviso(`persona ${k}: anni di nascita diversi tra le sale ${v._origini.join(', ')} e ${origine}`);
     // la prima definizione vince; i campi mancanti si completano
     for (const [c, val] of Object.entries(voce)) if (v[c] == null || v[c] === '') v[c] = val;
     v._origini.push(origine);
@@ -47,7 +51,14 @@ function unisci(mappa, voce, chiave, origine, tipo) {
 }
 
 async function caricaDati(file, origine) {
-  const m = (await import(pathToFileURL(file).href + `?t=${Date.now()}`)).default;
+  let m;
+  try {
+    m = (await import(pathToFileURL(file).href + `?t=${Date.now()}`)).default;
+  } catch (err) {
+    // un file a metà scrittura non deve fermare le altre sale
+    avviso(`dati non leggibili in ${path.basename(file)}: ${String(err.message).split('\n')[0]}`);
+    return {};
+  }
   for (const p of m.persone || []) unisci(persone, p, 'id', origine, 'persona');
   for (const r of m.rif || []) unisci(rif, r, 'k', origine, 'fonte');
   for (const g of m.glossario || []) unisci(glossario, g, 'id', origine, 'voce di glossario');
@@ -147,12 +158,25 @@ for (const s of sale) {
   for (const p of s.protagonisti || []) if (persone.has(p)) segna(personeIn, p, s.n);
   let reso = null;
   if (s.corpo) {
-    reso = trasforma(s.corpo, { ...ctxBase, base: '../', sala: s });
+    try {
+      reso = trasforma(s.corpo, { ...ctxBase, base: '../', sala: s });
+    } catch (err) {
+      avviso(`sala ${romano(s.n)}: testo non trasformabile (${String(err.message).split('\n')[0]})`);
+    }
+    if (!reso) continue;
     for (const k of reso.citate) segna(citatiDa, k, s.n);
     for (const p of reso.personeUsate) segna(personeIn, p, s.n);
     statistiche.push({ n: s.n, parole: reso.parole, fonti: reso.citate.length, widget: reso.widget.length });
   }
   s.reso = reso;
+}
+
+// rimandi tra sale: l'ancora deve esistere nella sala di arrivo (se quella sala è già scritta)
+for (const s of sale) {
+  for (const r of s.reso?.rimandi || []) {
+    const arrivo = sale.find((x) => x.n === r.sala);
+    if (arrivo?.reso && r.ancora && !arrivo.reso.ancore.has(r.ancora)) avviso(`sala ${romano(s.n)}: il rimando {s:${r.sala}#${r.ancora}} non trova la stazione`);
+  }
 }
 
 for (const s of sale) {
@@ -205,8 +229,21 @@ if (statistiche.length)
   console.log(statistiche.map((s) => `  sala ${romano(s.n)}: ${s.parole} parole, ${s.fonti} fonti, ${s.widget} widget`).join('\n'));
 const conDoi = [...rif.values()].filter((r) => r.doi);
 console.log(`  DOI: ${conDoi.length}, verificati: ${conDoi.filter((r) => r.verificato && r.verificato.ok).length}`);
-if (avvisi.length) {
-  console.log(`\n${avvisi.length} avvisi:`);
-  for (const a of [...new Set(avvisi)]) console.log('  ! ' + a);
+// con --sala=N si mostrano solo gli avvisi che riguardano quella sala
+const riguarda = (m, n) => {
+  let x;
+  if ((x = /^sala ([IVXL]+)\b/.exec(m))) return x[1] === romano(n);
+  if ((x = /^evento ([\w-]+):/.exec(m))) return eventi.some((e) => e.id === x[1] && e.sala === n);
+  if ((x = /^fonte ([\w-]+):/.exec(m))) return !!rif.get(x[1])?._origini.includes(n);
+  if ((x = /^persona ([\w-]+):/.exec(m))) return !!persone.get(x[1])?._origini.includes(n);
+  if ((x = /^(?:figura mancante: |dati non leggibili in )(\d\d)/.exec(m))) return Number(x[1]) === n;
+  return true;
+};
+const unici = [...new Set(avvisi)];
+const mostrati = soloSala ? unici.filter((m) => riguarda(m, soloSala)) : unici;
+if (soloSala && unici.length > mostrati.length) console.log(`  (${unici.length - mostrati.length} avvisi di altre sale non mostrati)`);
+if (mostrati.length) {
+  console.log(`\n${mostrati.length} avvisi:`);
+  for (const a of mostrati) console.log('  ! ' + a);
   if (arg.severo) process.exit(1);
 }

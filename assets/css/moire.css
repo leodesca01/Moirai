@@ -90,6 +90,8 @@ math{font-family:"STIX Two Math","Cambria Math","Latin Modern Math",math;font-si
 .abstract{font-size:clamp(19px,1.75vw,23px);line-height:1.45;font-style:italic;max-width:33em;margin:clamp(16px,2vw,26px) 0 0;color:var(--on)}
 .abstract em{font-style:normal}
 .firma svg{display:block;width:100%;height:auto}
+/* una figura appesa alla parete usa il vocabolario comune, con i colori della parete */
+.firma{--ink:var(--on);--ink2:var(--on2);--riga:color-mix(in srgb,var(--on) 28%,transparent);--carta:var(--wall);--carta2:color-mix(in srgb,var(--on) 14%,var(--wall));--acc:var(--on)}
 @media(max-width:820px){.sala-titolo.con-firma{grid-template-columns:1fr}.sala-tt{grid-template-columns:1fr}.num{grid-row:auto;font-size:92px;margin-bottom:14px}.firma{max-width:420px}}
 /* pareti con trama */
 .sala-7 .muro{background-image:repeating-linear-gradient(180deg,transparent 0 34px,rgba(40,110,50,.13) 34px 68px)}
@@ -233,6 +235,8 @@ table.tab{border-collapse:collapse;font-size:15.5px;line-height:1.35;width:100%}
 .figura :is(path,line,polyline).A{stroke:var(--nA)}.figura :is(path,line,polyline).C{stroke:var(--nC)}.figura :is(path,line,polyline).G{stroke:var(--nG)}.figura :is(path,line,polyline):is(.T,.U){stroke:var(--nT)}
 .figura :is(rect,circle,text).A{fill:var(--nA)}.figura :is(rect,circle,text).C{fill:var(--nC)}.figura :is(rect,circle,text).G{fill:var(--nG)}.figura :is(rect,circle,text):is(.T,.U){fill:var(--nT)}
 .vetrina .figura .pc,.vetrina .figura .rc{fill:var(--teca)}
+
+.rf-c{color:var(--ink2)}
 
 /* ---------- vetrine e widget ---------- */
 .vetrina{background:var(--teca);color:var(--su-teca);--riga:var(--teca-riga);--ink2:var(--su-teca2);--ink:var(--su-teca);--acc:var(--luce);--carta:var(--teca2);

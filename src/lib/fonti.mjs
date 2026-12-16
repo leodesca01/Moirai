@@ -7,7 +7,8 @@
 //   sede     rivista o volume che la contiene (in corsivo); assente per i libri
 //   vol, num, pagine
 //   editore  per libri e rapporti
-//   doi      senza prefisso; url per ciò che non ha DOI
+//   doi      senza prefisso; url per ciò che non ha DOI; pmid per gli articoli antichi senza DOI
+//   consultato  'dicembre 2026', per le pagine web
 //   tipo     'primaria' | 'rassegna' | 'storia' | 'dati' | 'libro' | 'web'
 //   nota     una riga in italiano: perché conta, o un'avvertenza
 import { esc } from './pagina.mjs';
@@ -43,6 +44,8 @@ export function formattaRif(r, { conNota = true } = {}) {
   }
   if (r.doi) h += ` <a class="rf-doi" href="https://doi.org/${encodeURI(r.doi)}" rel="noopener">doi:${esc(r.doi)}</a>`;
   else if (r.url) h += ` <a class="rf-doi" href="${esc(r.url)}" rel="noopener">${esc(r.url.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, ''))}</a>`;
+  if (!r.doi && r.pmid) h += ` <a class="rf-doi" href="https://pubmed.ncbi.nlm.nih.gov/${esc(r.pmid)}/" rel="noopener">PMID ${esc(r.pmid)}</a>`;
+  if (r.consultato) h += ` <span class="rf-c">Consultato: ${esc(r.consultato)}.</span>`;
   if (r.verificato && r.verificato.ok)
     h += ` <span class="rf-ok" title="DOI controllato su Crossref il ${esc(r.verificato.data)}: titolo e anno coincidono">✓</span>`;
   if (conNota && r.nota) h += ` <span class="rf-n">${r.nota}</span>`;

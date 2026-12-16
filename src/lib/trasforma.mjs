@@ -50,6 +50,7 @@ export function trasforma(src, ctx) {
   const glossarioUsato = new Set();
   const widget = [];
   const ancore = new Set();
+  const rimandi = [];
 
   // 1. le formule vanno al riparo prima di ogni altra sostituzione
   const serbatoio = [];
@@ -182,6 +183,7 @@ export function trasforma(src, ctx) {
       avviso(`${dove}: sala inesistente {s:${n}}`);
       return t;
     }
+    rimandi.push({ sala: s.n, ancora: anc ? anc.slice(1) : null });
     return `<a class="vs" href="${base}${fileSala(s)}${anc || ''}" title="Sala ${romano(s.n)}. ${esc(s.titolo)}">${t}</a>`;
   });
 
@@ -196,5 +198,5 @@ export function trasforma(src, ctx) {
   const residui = h.match(/<\/?(parte|stazione|esperti|nota|vetrina|fig|numeri|numero|citazione|cue|widget|margine)\b[^>]*>/);
   if (residui) avviso(`${dove}: etichetta non trasformata ${residui[0]}`);
 
-  return { html: h, citate, personeUsate: [...personeUsate], glossarioUsato: [...glossarioUsato], widget, parole, ancore };
+  return { html: h, citate, personeUsate: [...personeUsate], glossarioUsato: [...glossarioUsato], widget, parole, ancore, rimandi };
 }

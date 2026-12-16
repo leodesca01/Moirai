@@ -180,6 +180,21 @@
     return out;
   };
 
+  // ciclo di animazione che gira solo mentre l'elemento è in vista; passo(dt in secondi, t totale)
+  function anima(el, passo) {
+    let id = 0, prima = 0, t = 0, inVista = false, acceso = false;
+    const giro = (ora) => {
+      const dt = prima ? Math.min(0.1, (ora - prima) / 1000) : 0;
+      prima = ora; t += dt;
+      passo(dt, t);
+      id = acceso && inVista ? requestAnimationFrame(giro) : 0;
+    };
+    const riparti = () => { if (acceso && inVista && !id) { prima = 0; id = requestAnimationFrame(giro); } };
+    if ('IntersectionObserver' in window) new IntersectionObserver((v) => { inVista = v[0].isIntersecting; riparti(); }).observe(el);
+    else inVista = true;
+    return { via() { acceso = true; riparti(); }, ferma() { acceso = false; cancelAnimationFrame(id); id = 0; }, get acceso() { return acceso; } };
+  }
+
   // foglio di stile di una vetrina: inserito una volta sola
   function stile(id, testo) {
     if (document.getElementById('stile-' + id)) return;
@@ -311,7 +326,7 @@
     if (c && st && st.scrollWidth > st.clientWidth) st.scrollLeft = c.parentElement.offsetLeft - st.clientWidth / 2 + c.offsetWidth / 2;
   }
 
-  window.Moire = { widget, stile, h, s, $, $$, num, sci, rng, normale, poisson, binomiale, cursore, scelta, bottone, campo, menu, letture, due, palco, pannello, nota, css, tela, grafico, tacche, ridotto, memoria };
+  window.Moire = { widget, stile, h, s, $, $$, num, sci, rng, normale, poisson, binomiale, cursore, scelta, bottone, campo, menu, letture, due, palco, pannello, nota, css, tela, grafico, tacche, anima, ridotto, memoria };
 
   const via = () => { leve(); schede(); striscia(); monta(); };
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', via);
