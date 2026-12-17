@@ -108,6 +108,22 @@
   "vol": "14",
   "pagine": "43-59"
  },
+ "10.1002/rcm.1290020802": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "protein and polymer analyses up to m z 100 000 by laser ionization time of flight mass spectrometry 1988 tanaka k waki h ido y et al",
+  "registro": "Crossref",
+  "titolo": "Protein and polymer analyses up to\n                    <i>m/z</i>\n                    100 000 by laser ionization time‐of‐flight mass spectrometry",
+  "anni": [
+   1988,
+   2005,
+   1988,
+   1988
+  ],
+  "rivista": "Rapid Communications in Mass Spectrometry",
+  "vol": "2",
+  "pagine": "151-153"
+ },
  "10.1006/jmbi.1994.1104": {
   "ok": true,
   "data": "2026-12-17",
@@ -608,6 +624,36 @@
   "vol": "12",
   "pagine": "1-8"
  },
+ "10.1016/0092-8674(93)90529-y": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "the c elegans heterochronic gene lin 4 encodes small rnas with antisense complementarity to lin 14 1993 lee r c feinbaum r l ambros v",
+  "registro": "Crossref",
+  "titolo": "The C. elegans heterochronic gene lin-4 encodes small RNAs with antisense complementarity to lin-14",
+  "anni": [
+   1993,
+   1993,
+   1993
+  ],
+  "rivista": "Cell",
+  "vol": "75",
+  "pagine": "843-854"
+ },
+ "10.1016/0092-8674(93)90530-4": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "posttranscriptional regulation of the heterochronic gene lin 14 by lin 4 mediates temporal pattern formation in c elegans 1993 wightman b ha i ruvkun g",
+  "registro": "Crossref",
+  "titolo": "Posttranscriptional regulation of the heterochronic gene lin-14 by lin-4 mediates temporal pattern formation in C. elegans",
+  "anni": [
+   1993,
+   1993,
+   1993
+  ],
+  "rivista": "Cell",
+  "vol": "75",
+  "pagine": "855-862"
+ },
  "10.1016/0092-8674(93)90585-e": {
   "ok": true,
   "data": "2026-12-17",
@@ -652,6 +698,22 @@
   "rivista": "Genomics",
   "vol": "2",
   "pagine": "231-239"
+ },
+ "10.1016/1044-0305(94)80016-2": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "an approach to correlate tandem mass spectral data of peptides with amino acid sequences in a protein database 1994 eng j k mccormack a l yates j r",
+  "registro": "Crossref",
+  "titolo": "An approach to correlate tandem mass spectral data of peptides with amino acid sequences in a protein database",
+  "anni": [
+   1994,
+   1994,
+   1994,
+   1994
+  ],
+  "rivista": "Journal of the American Society for Mass Spectrometry",
+  "vol": "5",
+  "pagine": "976-989"
  },
  "10.1016/b978-1-4832-3211-9.50009-7": {
   "ok": true,
@@ -741,6 +803,21 @@
   "rivista": "Journal of Biological Chemistry",
   "vol": "177",
   "pagine": "429-438"
+ },
+ "10.1016/s0021-9258(19)41496-8": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "high resolution two dimensional electrophoresis of proteins 1975 o farrell p h",
+  "registro": "Crossref",
+  "titolo": "High resolution two-dimensional electrophoresis of proteins.",
+  "anni": [
+   1975,
+   1975,
+   1975
+  ],
+  "rivista": "Journal of Biological Chemistry",
+  "vol": "250",
+  "pagine": "4007-4021"
  },
  "10.1016/s0021-9258(19)68048-8": {
   "ok": true,
@@ -1015,6 +1092,22 @@
   "vol": "11",
   "pagine": "421-425"
  },
+ "10.1021/ac00171a028": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "laser desorption ionization of proteins with molecular masses exceeding 10 000 daltons 1988 karas m hillenkamp f",
+  "registro": "Crossref",
+  "titolo": "Laser desorption ionization of proteins with molecular masses exceeding 10,000 daltons",
+  "anni": [
+   1988,
+   2002,
+   1988,
+   1988
+  ],
+  "rivista": "Analytical Chemistry",
+  "vol": "60",
+  "pagine": "2299-2301"
+ },
  "10.1021/bi00740a018": {
   "ok": true,
   "data": "2026-12-17",
@@ -1076,6 +1169,21 @@
   "rivista": "Journal of the History of Biology",
   "vol": "32",
   "pagine": "133-162"
+ },
+ "10.1023/a:1010933404324": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "random forests 2001 breiman l",
+  "registro": "Crossref",
+  "titolo": "Random Forests",
+  "anni": [
+   2001,
+   2001,
+   2001
+  ],
+  "rivista": "Machine Learning",
+  "vol": "45",
+  "pagine": "5-32"
  },
  "10.1038/015492a0": {
   "ok": true,
@@ -1610,6 +1718,67 @@
   "vol": "321",
   "pagine": "674-679"
  },
+ "10.1038/340245a0": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "a novel genetic system to detect protein protein interactions 1989 fields s song o",
+  "registro": "Crossref",
+  "titolo": "A novel genetic system to detect protein–protein interactions",
+  "anni": [
+   1989,
+   1989,
+   1989
+  ],
+  "rivista": "Nature",
+  "vol": "340",
+  "pagine": "245-246"
+ },
+ "10.1038/35000501": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "distinct types of diffuse large b cell lymphoma identified by gene expression profiling 2000 alizadeh a a eisen m b davis r e et al",
+  "registro": "Crossref",
+  "titolo": "Distinct types of diffuse large B-cell lymphoma identified by gene expression profiling",
+  "anni": [
+   2000,
+   2000,
+   2000
+  ],
+  "rivista": "Nature",
+  "vol": "403",
+  "pagine": "503-511"
+ },
+ "10.1038/35001009": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "a comprehensive analysis of protein protein interactions in saccharomyces cerevisiae 2000 uetz p giot l cagney g et al",
+  "registro": "Crossref",
+  "titolo": "A comprehensive analysis of protein–protein interactions in Saccharomyces cerevisiae",
+  "anni": [
+   2000,
+   2000,
+   2000
+  ],
+  "rivista": "Nature",
+  "vol": "403",
+  "pagine": "623-627"
+ },
+ "10.1038/35021093": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "molecular portraits of human breast tumours 2000 perou c m s rlie t eisen m b et al",
+  "registro": "Crossref",
+  "titolo": "Molecular portraits of human breast tumours",
+  "anni": [
+   2000,
+   2000,
+   2000,
+   2000
+  ],
+  "rivista": "Nature",
+  "vol": "406",
+  "pagine": "747-752"
+ },
  "10.1038/35048077": {
   "ok": true,
   "data": "2026-12-17",
@@ -1671,6 +1840,36 @@
   "vol": "409",
   "pagine": "860-921"
  },
+ "10.1038/35075138": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "lethality and centrality in protein networks 2001 jeong h mason s p barabasi a l oltvai z n",
+  "registro": "Crossref",
+  "titolo": "Lethality and centrality in protein networks",
+  "anni": [
+   2001,
+   2001,
+   2001
+  ],
+  "rivista": "Nature",
+  "vol": "411",
+  "pagine": "41-42"
+ },
+ "10.1038/35888": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "potent and specific genetic interference by double stranded rna in caenorhabditis elegans 1998 fire a xu s montgomery m k kostas s a driver s e mello c c",
+  "registro": "Crossref",
+  "titolo": "Potent and specific genetic interference by double-stranded RNA in Caenorhabditis elegans",
+  "anni": [
+   1998,
+   1998,
+   1998
+  ],
+  "rivista": "Nature",
+  "vol": "391",
+  "pagine": "806-811"
+ },
  "10.1038/359794a0": {
   "ok": true,
   "data": "2026-12-17",
@@ -1715,6 +1914,21 @@
   "rivista": "Nature",
   "vol": "380",
   "pagine": "152-154"
+ },
+ "10.1038/415530a": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "gene expression profiling predicts clinical outcome of breast cancer 2002 van t veer l j dai h van de vijver m j et al",
+  "registro": "Crossref",
+  "titolo": "Gene expression profiling predicts clinical outcome of breast cancer",
+  "anni": [
+   2002,
+   2002,
+   2002
+  ],
+  "rivista": "Nature",
+  "vol": "415",
+  "pagine": "530-536"
  },
  "10.1038/455290a": {
   "ok": true,
@@ -1869,6 +2083,21 @@
   "vol": "431",
   "pagine": "931-945"
  },
+ "10.1038/nature05874": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "identification and analysis of functional elements in 1 of the human genome by the encode pilot project 2007 the encode project consortium",
+  "registro": "Crossref",
+  "titolo": "Identification and analysis of functional elements in 1% of the human genome by the ENCODE pilot project",
+  "anni": [
+   2007,
+   2007,
+   2007
+  ],
+  "rivista": "Nature",
+  "vol": "447",
+  "pagine": "799-816"
+ },
  "10.1038/nature14447": {
   "ok": true,
   "data": "2026-12-17",
@@ -1884,6 +2113,116 @@
   "rivista": "Nature",
   "vol": "521",
   "pagine": "173-179"
+ },
+ "10.1038/nature750": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "comparative assessment of large scale data sets of protein protein interactions 2002 von mering c krause r snel b et al",
+  "registro": "Crossref",
+  "titolo": "Comparative assessment of large-scale data sets of protein–protein interactions",
+  "anni": [
+   2002,
+   2002,
+   2002,
+   2002
+  ],
+  "rivista": "Nature",
+  "vol": "417",
+  "pagine": "399-403"
+ },
+ "10.1038/nbt1296-1675": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "expression monitoring by hybridization to high density oligonucleotide arrays 1996 lockhart d j dong h byrne m c et al",
+  "registro": "Crossref",
+  "titolo": "Expression monitoring by hybridization to high-density oligonucleotide arrays",
+  "anni": [
+   1996,
+   1996,
+   1996
+  ],
+  "rivista": "Nature Biotechnology",
+  "vol": "14",
+  "pagine": "1675-1680"
+ },
+ "10.1038/ng.295": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "repeatability of published microarray gene expression analyses 2009 ioannidis j p a allison d b ball c a et al",
+  "registro": "Crossref",
+  "titolo": "Repeatability of published microarray gene expression analyses",
+  "anni": [
+   2009,
+   2009,
+   2009,
+   2009
+  ],
+  "rivista": "Nature Genetics",
+  "vol": "41",
+  "pagine": "149-155"
+ },
+ "10.1038/ng1180": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "pgc 1 responsive genes involved in oxidative phosphorylation are coordinately downregulated in human diabetes 2003 mootha v k lindgren c m eriksson k f et al",
+  "registro": "Crossref",
+  "titolo": "PGC-1α-responsive genes involved in oxidative phosphorylation are coordinately downregulated in human diabetes",
+  "anni": [
+   2003,
+   2003,
+   2003,
+   2003
+  ],
+  "rivista": "Nature Genetics",
+  "vol": "34",
+  "pagine": "267-273"
+ },
+ "10.1038/ng1201-365": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "minimum information about a microarray experiment miame toward standards for microarray data 2001 brazma a hingamp p quackenbush j et al",
+  "registro": "Crossref",
+  "titolo": "Minimum information about a microarray experiment (MIAME)—toward standards for microarray data",
+  "anni": [
+   2001,
+   2001,
+   2001
+  ],
+  "rivista": "Nature Genetics",
+  "vol": "29",
+  "pagine": "365-371"
+ },
+ "10.1038/nmeth1019": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "target decoy search strategy for increased confidence in large scale protein identifications by mass spectrometry 2007 elias j e gygi s p",
+  "registro": "Crossref",
+  "titolo": "Target-decoy search strategy for increased confidence in large-scale protein identifications by mass spectrometry",
+  "anni": [
+   2007,
+   2007,
+   2007,
+   2007
+  ],
+  "rivista": "Nature Methods",
+  "vol": "4",
+  "pagine": "207-214"
+ },
+ "10.1038/nrg2825": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "tackling the widespread and critical impact of batch effects in high throughput data 2010 leek j t scharpf r b bravo h c et al",
+  "registro": "Crossref",
+  "titolo": "Tackling the widespread and critical impact of batch effects in high-throughput data",
+  "anni": [
+   2010,
+   2010,
+   2010,
+   2010
+  ],
+  "rivista": "Nature Reviews Genetics",
+  "vol": "11",
+  "pagine": "733-739"
  },
  "10.1038/s41437-020-00394-6": {
   "ok": true,
@@ -1978,6 +2317,36 @@
   "vol": "337",
   "pagine": "1436-1440"
  },
+ "10.1056/nejmoa041588": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "a multigene assay to predict recurrence of tamoxifen treated node negative breast cancer 2004 paik s shak s tang g et al",
+  "registro": "Crossref",
+  "titolo": "A Multigene Assay to Predict Recurrence of Tamoxifen-Treated, Node-Negative Breast Cancer",
+  "anni": [
+   2004,
+   2004,
+   2004
+  ],
+  "rivista": "New England Journal of Medicine",
+  "vol": "351",
+  "pagine": "2817-2826"
+ },
+ "10.1056/nejmoa1602253": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "70 gene signature as an aid to treatment decisions in early stage breast cancer 2016 cardoso f van t veer l j bogaerts j et al",
+  "registro": "Crossref",
+  "titolo": "70-Gene Signature as an Aid to Treatment Decisions in Early-Stage Breast Cancer",
+  "anni": [
+   2016,
+   2016,
+   2016
+  ],
+  "rivista": "New England Journal of Medicine",
+  "vol": "375",
+  "pagine": "717-729"
+ },
  "10.1056/nejmp048180": {
   "ok": true,
   "data": "2026-12-17",
@@ -2025,6 +2394,70 @@
   "vol": "99",
   "pagine": "3712-3716"
  },
+ "10.1073/pnas.0501179102": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "subnets of scale free networks are not scale free sampling properties of networks 2005 stumpf m p h wiuf c may r m",
+  "registro": "Crossref",
+  "titolo": "Subnets of scale-free networks are not scale-free: Sampling properties of networks",
+  "anni": [
+   2005,
+   2005,
+   2005,
+   2005
+  ],
+  "rivista": "Proceedings of the National Academy of Sciences",
+  "vol": "102",
+  "pagine": "4221-4224"
+ },
+ "10.1073/pnas.0506580102": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "gene set enrichment analysis a knowledge based approach for interpreting genome wide expression profiles 2005 subramanian a tamayo p mootha v k et al",
+  "registro": "Crossref",
+  "titolo": "Gene set enrichment analysis: A knowledge-based approach for interpreting genome-wide expression profiles",
+  "anni": [
+   2005,
+   2005,
+   2005,
+   2005
+  ],
+  "rivista": "Proceedings of the National Academy of Sciences",
+  "vol": "102",
+  "pagine": "15545-15550"
+ },
+ "10.1073/pnas.061034498": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "a comprehensive two hybrid analysis to explore the yeast protein interactome 2001 ito t chiba t ozawa r yoshida m hattori m sakaki y",
+  "registro": "Crossref",
+  "titolo": "A comprehensive two-hybrid analysis to explore the yeast protein interactome",
+  "anni": [
+   2001,
+   2001,
+   2001,
+   2001
+  ],
+  "rivista": "Proceedings of the National Academy of Sciences",
+  "vol": "98",
+  "pagine": "4569-4574"
+ },
+ "10.1073/pnas.091062498": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "significance analysis of microarrays applied to the ionizing radiation response 2001 tusher v g tibshirani r chu g",
+  "registro": "Crossref",
+  "titolo": "Significance analysis of microarrays applied to the ionizing radiation response",
+  "anni": [
+   2001,
+   2001,
+   2001,
+   2001
+  ],
+  "rivista": "Proceedings of the National Academy of Sciences",
+  "vol": "98",
+  "pagine": "5116-5121"
+ },
  "10.1073/pnas.092136699": {
   "ok": true,
   "data": "2026-12-17",
@@ -2040,6 +2473,38 @@
   "rivista": "Proceedings of the National Academy of Sciences",
   "vol": "99",
   "pagine": "4145-4146"
+ },
+ "10.1073/pnas.102102699": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "selection bias in gene extraction on the basis of microarray gene expression data 2002 ambroise c mclachlan g j",
+  "registro": "Crossref",
+  "titolo": "Selection bias in gene extraction on the basis of microarray gene-expression data",
+  "anni": [
+   2002,
+   2002,
+   2002,
+   2002
+  ],
+  "rivista": "Proceedings of the National Academy of Sciences",
+  "vol": "99",
+  "pagine": "6562-6566"
+ },
+ "10.1073/pnas.1530509100": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "statistical significance for genomewide studies 2003 storey j d tibshirani r",
+  "registro": "Crossref",
+  "titolo": "Statistical significance for genomewide studies",
+  "anni": [
+   2003,
+   2003,
+   2003,
+   2003
+  ],
+  "rivista": "Proceedings of the National Academy of Sciences",
+  "vol": "100",
+  "pagine": "9440-9445"
  },
  "10.1073/pnas.27.11.499": {
   "ok": true,
@@ -2553,6 +3018,22 @@
   "vol": "89",
   "pagine": "10915-10919"
  },
+ "10.1073/pnas.95.25.14863": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "cluster analysis and display of genome wide expression patterns 1998 eisen m b spellman p t brown p o botstein d",
+  "registro": "Crossref",
+  "titolo": "Cluster analysis and display of genome-wide expression patterns",
+  "anni": [
+   1998,
+   1998,
+   1998,
+   1998
+  ],
+  "rivista": "Proceedings of the National Academy of Sciences",
+  "vol": "95",
+  "pagine": "14863-14868"
+ },
  "10.1074/jbc.cl119.007397": {
   "ok": true,
   "data": "2026-12-17",
@@ -2614,6 +3095,21 @@
   "rivista": "Journal of the American Statistical Association",
   "vol": "88",
   "pagine": "1242-1249"
+ },
+ "10.1080/10618600.1996.10474713": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "r a language for data analysis and graphics 1996 ihaka r gentleman r",
+  "registro": "Crossref",
+  "titolo": "R: A Language for Data Analysis and Graphics",
+  "anni": [
+   1996,
+   1996,
+   1996
+  ],
+  "rivista": "Journal of Computational and Graphical Statistics",
+  "vol": "5",
+  "pagine": "299-314"
  },
  "10.1080/14786440009463897": {
   "ok": true,
@@ -2897,6 +3393,21 @@
   "vol": "62",
   "pagine": "269-276"
  },
+ "10.1093/biostatistics/4.2.249": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "exploration normalization and summaries of high density oligonucleotide array probe level data 2003 irizarry r a hobbs b collin f et al",
+  "registro": "Crossref",
+  "titolo": "Exploration, normalization, and summaries of high density oligonucleotide array probe level data",
+  "anni": [
+   2003,
+   2003,
+   2003
+  ],
+  "rivista": "Biostatistics",
+  "vol": "4",
+  "pagine": "249-264"
+ },
  "10.1093/genetics/1.1.1": {
   "ok": true,
   "data": "2026-12-17",
@@ -3000,6 +3511,36 @@
   ],
   "rivista": "JNCI: Journal of the National Cancer Institute"
  },
+ "10.1093/jnci/95.1.14": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "pitfalls in the use of dna microarray data for diagnostic and prognostic classification 2003 simon r radmacher m d dobbin k mcshane l m",
+  "registro": "Crossref",
+  "titolo": "Pitfalls in the Use of DNA Microarray Data for Diagnostic and Prognostic Classification",
+  "anni": [
+   2003,
+   2003,
+   2003
+  ],
+  "rivista": "JNCI Journal of the National Cancer Institute",
+  "vol": "95",
+  "pagine": "14-18"
+ },
+ "10.1093/nar/30.1.207": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "gene expression omnibus ncbi gene expression and hybridization array data repository 2002 edgar r domrachev m lash a e",
+  "registro": "Crossref",
+  "titolo": "Gene Expression Omnibus: NCBI gene expression and hybridization array data repository",
+  "anni": [
+   2002,
+   2002,
+   2002
+  ],
+  "rivista": "Nucleic Acids Research",
+  "vol": "30",
+  "pagine": "207-210"
+ },
  "10.1093/nar/30.1.38": {
   "ok": true,
   "data": "2026-12-17",
@@ -3014,6 +3555,21 @@
   "rivista": "Nucleic Acids Research",
   "vol": "30",
   "pagine": "38-41"
+ },
+ "10.1093/nar/30.4.e15": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "normalization for cdna microarray data a robust composite method addressing single and multiple slide systematic variation 2002 yang y h dudoit s luu p et al",
+  "registro": "Crossref",
+  "titolo": "Normalization for cDNA microarray data: a robust composite method addressing single and multiple slide systematic variation",
+  "anni": [
+   2002,
+   2002,
+   2002
+  ],
+  "rivista": "Nucleic Acids Research",
+  "vol": "30",
+  "pagine": "15e-15"
  },
  "10.1093/nar/4.11.4037": {
   "ok": true,
@@ -3044,6 +3600,21 @@
   "rivista": "Nucleic Acids Research",
   "vol": "6",
   "pagine": "2601-2610"
+ },
+ "10.1093/nar/gkg091": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "arrayexpress a public repository for microarray gene expression data at the ebi 2003 brazma a parkinson h sarkans u et al",
+  "registro": "Crossref",
+  "titolo": "ArrayExpress--a public repository for microarray gene expression data at the EBI",
+  "anni": [
+   2003,
+   2003,
+   2003
+  ],
+  "rivista": "Nucleic Acids Research",
+  "vol": "31",
+  "pagine": "68-71"
  },
  "10.1093/nar/gkm688": {
   "ok": true,
@@ -3400,6 +3971,22 @@
   "vol": "18",
   "pagine": "158-168"
  },
+ "10.1111/j.1467-9868.2010.00746.x": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "discovering the false discovery rate 2010 benjamini y",
+  "registro": "Crossref",
+  "titolo": "Discovering the False Discovery Rate",
+  "anni": [
+   2010,
+   2010,
+   2010,
+   2010
+  ],
+  "rivista": "Journal of the Royal Statistical Society Series B: Statistical Methodology",
+  "vol": "72",
+  "pagine": "405-416"
+ },
  "10.1111/j.1469-1809.1925.tb02037.x": {
   "ok": true,
   "data": "2026-12-17",
@@ -3511,6 +4098,38 @@
   "rivista": "Journal of the Royal Statistical Society Series B: Statistical Methodology",
   "vol": "34",
   "pagine": "187-202"
+ },
+ "10.1111/j.2517-6161.1995.tb02031.x": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "controlling the false discovery rate a practical and powerful approach to multiple testing 1995 benjamini y hochberg y",
+  "registro": "Crossref",
+  "titolo": "Controlling the False Discovery Rate: A Practical and Powerful Approach to Multiple Testing",
+  "anni": [
+   1995,
+   2018,
+   1995,
+   1995
+  ],
+  "rivista": "Journal of the Royal Statistical Society Series B: Statistical Methodology",
+  "vol": "57",
+  "pagine": "289-300"
+ },
+ "10.1111/j.2517-6161.1996.tb02080.x": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "regression shrinkage and selection via the lasso 1996 tibshirani r",
+  "registro": "Crossref",
+  "titolo": "Regression Shrinkage and Selection Via the Lasso",
+  "anni": [
+   1996,
+   2018,
+   1996,
+   1996
+  ],
+  "rivista": "Journal of the Royal Statistical Society Series B: Statistical Methodology",
+  "vol": "58",
+  "pagine": "267-288"
  },
  "10.1113/jphysiol.2014.272120": {
   "ok": true,
@@ -3678,6 +4297,21 @@
   "vol": "185",
   "pagine": "303-303"
  },
+ "10.1126/science.1990438": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "light directed spatially addressable parallel chemical synthesis 1991 fodor s p a read j l pirrung m c stryer l lu a t solas d",
+  "registro": "Crossref",
+  "titolo": "Light-Directed, Spatially Addressable Parallel Chemical Synthesis",
+  "anni": [
+   1991,
+   1991,
+   1991
+  ],
+  "rivista": "Science",
+  "vol": "251",
+  "pagine": "767-773"
+ },
  "10.1126/science.2047873": {
   "ok": true,
   "data": "2026-12-17",
@@ -3737,6 +4371,36 @@
   "rivista": "Science",
   "vol": "245",
   "pagine": "1073-1080"
+ },
+ "10.1126/science.2675315": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "electrospray ionization for mass spectrometry of large biomolecules 1989 fenn j b mann m meng c k wong s f whitehouse c m",
+  "registro": "Crossref",
+  "titolo": "Electrospray Ionization for Mass Spectrometry of Large Biomolecules",
+  "anni": [
+   1989,
+   1989,
+   1989
+  ],
+  "rivista": "Science",
+  "vol": "246",
+  "pagine": "64-71"
+ },
+ "10.1126/science.270.5235.467": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "quantitative monitoring of gene expression patterns with a complementary dna microarray 1995 schena m shalon d davis r w brown p o",
+  "registro": "Crossref",
+  "titolo": "Quantitative Monitoring of Gene Expression Patterns with a Complementary DNA Microarray",
+  "anni": [
+   1995,
+   1995,
+   1995
+  ],
+  "rivista": "Science",
+  "vol": "270",
+  "pagine": "467-470"
  },
  "10.1126/science.270.5244.1945": {
   "ok": true,
@@ -3798,6 +4462,21 @@
   "vol": "245",
   "pagine": "1059-1065"
  },
+ "10.1126/science.278.5338.680": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "exploring the metabolic and genetic control of gene expression on a genomic scale 1997 derisi j l iyer v r brown p o",
+  "registro": "Crossref",
+  "titolo": "Exploring the Metabolic and Genetic Control of Gene Expression on a Genomic Scale",
+  "anni": [
+   1997,
+   1997,
+   1997
+  ],
+  "rivista": "Science",
+  "vol": "278",
+  "pagine": "680-686"
+ },
  "10.1126/science.2781285": {
   "ok": true,
   "data": "2026-12-17",
@@ -3857,6 +4536,21 @@
   "rivista": "Science",
   "vol": "282",
   "pagine": "2012-2018"
+ },
+ "10.1126/science.286.5439.531": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "molecular classification of cancer class discovery and class prediction by gene expression monitoring 1999 golub t r slonim d k tamayo p et al",
+  "registro": "Crossref",
+  "titolo": "Molecular Classification of Cancer: Class Discovery and Class Prediction by Gene Expression Monitoring",
+  "anni": [
+   1999,
+   1999,
+   1999
+  ],
+  "rivista": "Science",
+  "vol": "286",
+  "pagine": "531-537"
  },
  "10.1126/science.287.5461.2185": {
   "ok": true,
@@ -4346,6 +5040,20 @@
   "vol": "1",
   "pagine": "7"
  },
+ "10.1186/gb-2004-5-10-r80": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "bioconductor open software development for computational biology and bioinformatics 2004 gentleman r c carey v j bates d m et al",
+  "registro": "Crossref",
+  "titolo": "Bioconductor: open software development for computational biology and bioinformatics",
+  "anni": [
+   2004,
+   2004,
+   2004
+  ],
+  "rivista": "Genome Biology",
+  "vol": "5"
+ },
  "10.1214/08-sts256": {
   "ok": true,
   "data": "2026-12-17",
@@ -4360,6 +5068,21 @@
   "rivista": "Statistical Science",
   "vol": "23",
   "pagine": "261-271"
+ },
+ "10.1214/09-aoas291": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "deriving chemosensitivity from cell lines forensic bioinformatics and reproducible research in high throughput biology 2009 baggerly k a coombes k r",
+  "registro": "Crossref",
+  "titolo": "Deriving chemosensitivity from cell lines: Forensic bioinformatics and reproducible research in high-throughput biology",
+  "anni": [
+   2009,
+   2009,
+   2009
+  ],
+  "rivista": "The Annals of Applied Statistics",
+  "vol": "3",
+  "pagine": "1309-1334"
  },
  "10.1214/10-sts342": {
   "ok": true,
@@ -4620,6 +5343,21 @@
   "vol": "41",
   "pagine": "279-286"
  },
+ "10.2202/1544-6115.1027": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "linear models and empirical bayes methods for assessing differential expression in microarray experiments 2004 smyth g k",
+  "registro": "Crossref",
+  "titolo": "Linear Models and Empirical Bayes Methods for Assessing Differential Expression in Microarray Experiments",
+  "anni": [
+   2004,
+   2004,
+   2004
+  ],
+  "rivista": "Statistical Applications in Genetics and Molecular Biology",
+  "vol": "3",
+  "pagine": "1-25"
+ },
  "10.2307/1535510": {
   "ok": true,
   "data": "2026-12-17",
@@ -4710,6 +5448,21 @@
   "rivista": "Educational Researcher",
   "vol": "5",
   "pagine": "3-8"
+ },
+ "10.32614/rj-2020-028": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "s r and data science 2020 chambers j m",
+  "registro": "Crossref",
+  "titolo": "S, R, and Data Science",
+  "anni": [
+   2020,
+   2020,
+   2020
+  ],
+  "rivista": "The R Journal",
+  "vol": "12",
+  "pagine": "462"
  },
  "10.4153/cjm-1958-023-9": {
   "ok": true,
