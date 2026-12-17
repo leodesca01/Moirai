@@ -41,9 +41,11 @@
 
   M.widget('02-galton', (el) => {
     let seme = 1877;
+    // sugli schermi stretti il disegno ha meno unità in larghezza, così chiodi, punti e scritte restano leggibili
+    const stretto = (el.clientWidth || window.innerWidth) < 520;
 
     /* ================= veduta 1: i chiodi ================= */
-    const TW = 640, TH = 520;
+    const TW = stretto ? 420 : 640, TH = stretto ? 440 : 520;
     const tela = M.tela(TW, TH);
     tela.canvas.setAttribute('role', 'img');
     const ctx = tela.ctx;
@@ -53,7 +55,7 @@
     const geo = () => {
       const passo = Math.min(46, (TW - 60) / (file + 1));
       const alto = Math.min(22, 250 / file);
-      return { passo, alto, cima: 34, fondo: 34 + alto * file + 16, base: TH - 26 };
+      return { passo, alto, cima: 34, fondo: 34 + alto * file + 16, base: TH - 14 };
     };
     function preparaChiodi() {
       const r = M.rng(seme);
@@ -138,10 +140,6 @@
         const y = b.t < 0 ? cima + b.t * alto : cima + (k + f) * alto - Math.sin(f * Math.PI) * alto * 0.28;
         ctx.beginPath(); ctx.arc(x, Math.min(y, fondo) - 5, 3.4, 0, 7); ctx.fill();
       }
-      ctx.fillStyle = fg2;
-      ctx.font = `500 11.5px ${M.css(el, '--mono') || 'monospace'}`;
-      ctx.textAlign = 'left';
-      ctx.fillText('tratteggio: i pallini attesi in ogni casella a caduta finita', 14, TH - 8);
       tela.canvas.setAttribute('aria-label', `Tavola di Galton con ${file} file di chiodi: ${caduti} pallini caduti su ${quanti}. Le caselle centrali sono le più piene e il profilo è a campana.`);
     }
     function aggiornaLettureChiodi() {
@@ -162,7 +160,7 @@
 
     /* ================= veduta 2: genitori e figli ================= */
     const g = M.grafico({
-      w: 640, h: 520, m: { t: 18, r: 16, b: 46, l: 50 },
+      w: stretto ? 420 : 640, h: stretto ? 430 : 520, m: { t: 18, r: 16, b: 46, l: stretto ? 40 : 50 },
       x: { dom: [X0, X1], etichetta: 'genitore medio (cm)', tacche: [160, 165, 170, 175, 180, 185] },
       y: { dom: [Y0, Y1], etichetta: 'figlio adulto (cm)', tacche: [150, 160, 170, 180, 190] },
       titolo: 'Statura dei figli adulti contro la media dei genitori',
@@ -214,7 +212,7 @@
       if (verso === 'genitori') {
         // x = mx + bGen (y − my)  →  y = my + (x − mx)/bGen
         strato.append(retta(my - mx / bGen, 1 / bGen, 'gt-rov'));
-        strato.append(s('text', { class: 'gt-et r', x: g.X(mx + bGen * (Y1 - my)) + 8, y: g.Y(Y1) + 14, text: 'genitori dai figli' }));
+        strato.append(s('text', { class: 'gt-et r', x: g.X(mx + bGen * (Y1 - my)) - 16, y: g.Y(Y1) + 14, 'text-anchor': 'end', text: 'genitori dai figli' }));
       }
       // medie di classe, larghe 2,5 cm (circa un pollice, come le classi di Galton)
       const classi = new Map();
@@ -249,11 +247,11 @@
 
     const cFile = M.cursore({ etichetta: 'File di chiodi', min: 4, max: 16, passo: 1, valore: file, su: (v) => { file = v; lancia(); } });
     const cQuanti = M.cursore({ etichetta: 'Pallini', min: 50, max: 1000, passo: 50, valore: quanti, su: (v) => { quanti = v; lancia(); } });
-    const cScarto = M.cursore({ etichetta: 'Scarto dalla media del gruppo scelto', min: -10, max: 10, passo: 1, valore: scarto, formato: (v) => `${v > 0 ? '+' : v < 0 ? '−' : ''}${Math.abs(v)} cm`, su: (v) => { scarto = v; disegnaFigli(); } });
+    const cScarto = M.cursore({ etichetta: 'Scarto del gruppo scelto', min: -10, max: 10, passo: 1, valore: scarto, formato: (v) => `${v > 0 ? '+' : v < 0 ? '−' : ''}${Math.abs(v)}\u00a0cm`, su: (v) => { scarto = v; disegnaFigli(); } });
     const cVerso = M.scelta({ etichetta: 'Si predice', opzioni: [{ v: 'figli', t: 'i figli dai genitori' }, { v: 'genitori', t: 'i genitori dai figli' }], valore: verso, su: (v) => { verso = v; disegnaFigli(); } });
 
     const gruppoA = h('div', { class: 'gt-gruppo' }, cFile.el, cQuanti.el, lettureA.el,
-      M.nota('A ogni chiodo il pallino va a destra o a sinistra con probabilità uguale. La casella d’arrivo conta quante volte è andato a destra.'));
+      M.nota('A ogni chiodo il pallino va a destra o a sinistra con probabilità uguale. La casella d’arrivo conta quante volte è andato a destra. Tratteggio: i pallini attesi in ogni casella a caduta finita.'));
     const gruppoB = h('div', { class: 'gt-gruppo' }, cVerso.el, cScarto.el, lettureB.el, esito,
       M.nota('Punti grossi: la media di ogni classe di 2,5 cm. Tratteggio: figli alti quanto i genitori. Estrazioni casuali con i parametri di Galton (1886), non i suoi dati.'));
     const scena = M.palco(tela.canvas);

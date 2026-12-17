@@ -79,7 +79,7 @@ const scegli = (n, k) => { let c = 1; for (let i = 1; i <= k; i++) c = (c * (n -
   console.log('02-dadi: N', N, 'chi2 (p=1/3)', chi2.toFixed(2), 'gl 10 · p stimata', pStimata.toFixed(4), 'chi2', chi2b.toFixed(2), 'gl 9');
   console.log('   attesi', ATT.map((x) => x.toFixed(0)).join(' '), '· residui', RES.map((x) => x.toFixed(2)).join(' '));
 
-  const W = 640, H = 420, L = 58, Rm = 14, banda = (W - L - Rm) / 11, lb = 30;
+  const W = 640, H = 432, L = 58, Rm = 14, banda = (W - L - Rm) / 11, lb = 30;
   const yA0 = 210, hA = 160, maxA = 6500, yB0 = 318, uB = 11;
   const X = (k) => L + banda * (k + 0.5);
   let s = apri(W, H);
@@ -95,8 +95,8 @@ const scegli = (n, k) => { let c = 1; for (let i = 1; i <= k; i++) c = (c * (n -
     s += `<path class="fg" d="M${f(X(k) - lb / 2 - 5)} ${f(ya)}H${f(X(k) + lb / 2 + 5)}"/>`;
   });
   // legenda
-  s += `<rect class="rs" x="${W - 236}" y="34" width="14" height="14"/>` + testo(W - 216, 46, 'osservati da Weldon');
-  s += `<path class="fg" d="M${W - 238} 64H${W - 220}"/>` + testo(W - 216, 69, 'attesi con dadi perfetti');
+  s += `<rect class="rs" x="${W - 236}" y="72" width="14" height="14"/>` + testo(W - 216, 84, 'osservati da Weldon');
+  s += `<path class="fg" d="M${W - 238} 97H${W - 220}"/>` + testo(W - 216, 102, 'attesi con dadi perfetti');
   // pannello basso: gli scarti, in unità di radice degli attesi
   s += testo(L, yB0 - 62, '(osservati − attesi) / √attesi', 'ts');
   for (const v of [-4, 0, 4]) {
@@ -154,11 +154,11 @@ const scegli = (n, k) => { let c = 1; for (let i = 1; i <= k; i++) c = (c * (n -
     ['1918', 'Varianza e sue componenti', 'Fisher · la somiglianza tra parenti'],
     ['1922', 'Massima verosimiglianza', 'Fisher · stimare un parametro dai dati'],
     ['1923', 'Analisi della varianza', 'Fisher e Mackenzie · patate e concimi'],
-    ['1926', 'Randomizzazione', 'Fisher · parcelle di campo, tazze di tè'],
+    ['1925', 'Randomizzazione', 'Fisher · parcelle di campo, tazze di tè'],
     ['1933', 'Errori di primo e secondo tipo', 'Neyman e E. Pearson · scegliere tra due ipotesi'],
     ['1937', 'Intervalli di confidenza', 'Neyman · dire quanto è incerta una stima'],
   ];
-  const W = 600, P = 46, Y0 = 34, H = Y0 + P * VOCI.length + 2, XA = 76;
+  const W = 540, P = 46, Y0 = 34, H = Y0 + P * VOCI.length + 2, XA = 70;
   let s = apri(W, H);
   s += `<path class="fg2" d="M${XA} ${Y0 - 14}V${Y0 + P * (VOCI.length - 1) + 14}"/>`;
   VOCI.forEach(([anno, cosa, chi], i) => {

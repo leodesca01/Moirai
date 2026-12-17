@@ -35,6 +35,8 @@
 
   M.widget('02-student', (el) => {
     let n = 4, quanti = 750, seme = 1908;
+    const stretto = (el.clientWidth || window.innerWidth) < 520;   // schermi stretti: meno unità in larghezza, scritte più grandi
+    const LW = stretto ? 420 : 640;
     const scena = M.palco();
     const letture = M.letture([
       { id: 'oss', etichetta: 'oltre ±1,96: osservati' },
@@ -64,7 +66,7 @@
       const gl = n - 1;
 
       const g = M.grafico({
-        w: 640, h: 330, m: { t: 16, r: 16, b: 44, l: 44 },
+        w: LW, h: stretto ? 300 : 330, m: { t: 16, r: 16, b: 44, l: stretto ? 36 : 44 },
         x: { dom: [-CAMPO, CAMPO], etichetta: 't = media / errore stimato', tacche: [-6, -4, -2, 0, 2, 4, 6], fmt: (v) => (v < 0 ? '−' : '') + Math.abs(v) },
         y: { dom: [0, 0.45], tacche: [0, 0.1, 0.2, 0.3, 0.4], fmt: (v) => num(v, 1) },
         titolo: 'Istogramma della statistica t',
@@ -81,15 +83,16 @@
       for (let x = -CAMPO; x <= CAMPO + 1e-9; x += 0.05) { cn.push([x, S.dNorm(x)]); ct.push([x, S.dT(x, gl)]); }
       g.linea(cn, { class: 'st-norm' });
       g.linea(ct, { class: 'st-t' });
+      const lx = g.w - g.m.r - 122;   // legenda in alto a destra, in unità del disegno dal bordo
       g.g.append(
-        s('line', { class: 'st-norm', x1: g.X(2.7), x2: g.X(3.3), y1: 28, y2: 28 }), s('text', { class: 'st-leg', x: g.X(3.45), y: 32, text: 'normale' }),
-        s('line', { class: 'st-t', x1: g.X(2.7), x2: g.X(3.3), y1: 46, y2: 46 }), s('text', { class: 'st-leg', x: g.X(3.45), y: 50, text: `t, ${gl} g.d.l.` }),
+        s('line', { class: 'st-norm', x1: lx, x2: lx + 26, y1: 28, y2: 28 }), s('text', { class: 'st-leg', x: lx + 34, y: 32, text: 'normale' }),
+        s('line', { class: 'st-t', x1: lx, x2: lx + 26, y1: 46, y2: 46 }), s('text', { class: 'st-leg', x: lx + 34, y: 50, text: `t, ${gl} g.d.l.` }),
         s('text', { class: 'st-leg', x: g.X(-CAMPO) + 6, y: 32, text: `${num(quanti)} campioni di ${n}` }),
       );
       if (fuori) g.g.append(s('text', { class: 'st-leg', x: g.X(-CAMPO) + 6, y: 50, text: `fuori dal grafico: ${num(fuori)}` }));
 
       // i primi cinquanta intervalli «normali»: media ± 1,96 errori stimati
-      const W = 640, H = 150, L0 = 44, R0 = 16, alto = 2.6;
+      const W = LW, H = 150, L0 = stretto ? 36 : 44, R0 = 16, alto = 2.6;
       const sv = s('svg', { viewBox: `0 0 ${W} ${H}`, role: 'img', class: 'st-svg' });
       const Yi = (v) => 18 + (1 - (Math.max(-alto, Math.min(alto, v)) + alto) / (2 * alto)) * (H - 46);
       const Xi = (i) => L0 + ((i + 0.5) / MOSTRATI) * (W - L0 - R0);
@@ -100,7 +103,7 @@
         if (manca) mancati++;
         sv.append(s('line', { class: 'st-int' + (manca ? ' manca' : ''), x1: Xi(i), x2: Xi(i), y1: Yi(a), y2: Yi(b) }));
       });
-      sv.append(s('text', { class: 'st-leg', x: L0, y: H - 8, text: `i primi ${MOSTRATI} intervalli «media ± 1,96 errori»: ${mancati} mancano la media vera` }));
+      sv.append(s('text', { class: 'st-leg', x: L0, y: H - 8, text: stretto ? `primi ${MOSTRATI} intervalli: ${mancati} mancano la media vera` : `i primi ${MOSTRATI} intervalli «media ± 1,96 errori»: ${mancati} mancano la media vera` }));
       sv.setAttribute('aria-label', `I primi ${MOSTRATI} intervalli costruiti con la soglia 1,96: ${mancati} non contengono la media vera.`);
       scena.replaceChildren(g.svg, sv);
 

@@ -69,6 +69,10 @@
     const palco = h('div', { style: { padding: '12px 10px 6px' } });
     const chips = h('div', { class: 'w-seg', role: 'group', 'aria-label': 'Geni nell’ordine attuale: scegline uno da spostare' });
     const esito = h('p', { class: 'ma-esito', 'aria-live': 'polite' });
+    // Il disegno prende la larghezza vera del riquadro: sul telefono i caratteri non rimpiccioliscono.
+    let larga = 0;
+    const larghezza = () => { const w = Math.floor(palco.clientWidth - 20); return w >= 260 ? Math.min(600, w) : 600; };
+    const segui = (ridisegna) => { if (window.ResizeObserver) new ResizeObserver(() => { if (Math.abs(larghezza() - larga) >= 8) ridisegna(); }).observe(palco); };
     const let_ = M.letture([
       { id: 'scarto', etichetta: 'scarto medio' },
       { id: 'fuori', etichetta: 'coppie fuori misura' },
@@ -76,7 +80,9 @@
     ]);
 
     function disegna(pos) {
-      const W = 600, X0 = 92, X1 = 584, RIGA = 19, YM = 62, Y0 = 122;
+      larga = larghezza();
+      const W = larga, stretto = W < 480; // sul telefono i geni si chiamano con la sola lettera
+      const X0 = stretto ? 80 : 92, X1 = W - 16, RIGA = 19, YM = 62, Y0 = 122;
       const H = Y0 + COPPIE.length * RIGA + 34;
       const fine = Math.max(60, ...COPPIE.map(([a, b, , , o]) => Math.min(pos[a], pos[b]) + o), ...Object.values(pos));
       const X = (d) => X0 + (d / (fine * 1.03)) * (X1 - X0);
@@ -87,8 +93,8 @@
       stato.ordine.forEach((g, i) => {
         const x = X(pos[g]), alto = i % 2 === 0;
         svg.append(s('line', { x1: x, x2: x, y1: YM - (alto ? 22 : 12), y2: YM + (alto ? 12 : 22), class: 'ma-tacca' + (g === stato.scelto ? ' ma-sel' : '') }));
-        const ancora = x > X1 - 40 ? 'end' : x < X0 + 40 && i > 0 ? 'start' : 'middle';
-        svg.append(s('text', { x, y: alto ? YM - 28 : YM + 38, 'text-anchor': ancora, class: 'ma-n', text: GENI[g].nome }));
+        const ancora = x > X1 - (stretto ? 22 : 40) ? 'end' : !stretto && x < X0 + 40 && i > 0 ? 'start' : 'middle';
+        svg.append(s('text', { x, y: alto ? YM - 28 : YM + 38, 'text-anchor': ancora, class: 'ma-n', text: stretto ? g : GENI[g].nome }));
         svg.append(s('text', { x, y: alto ? YM - 44 : YM + 54, 'text-anchor': ancora, text: num(pos[g], 1) }));
       });
       // le nove coppie misurate: barra = ricombinanti osservati, linea = distanza sulla mappa
@@ -103,7 +109,7 @@
         svg.append(s('line', { x1: X(des), x2: X(des), y1: y - 6, y2: y + 9, class: 'ma-span' }));
       });
       for (const g of stato.ordine) svg.append(s('line', { x1: X(pos[g]), x2: X(pos[g]), y1: Y0 - 2, y2: Y0 + COPPIE.length * RIGA + 4, class: 'ma-griglia' }));
-      svg.append(s('text', { x: X1, y: H - 8, 'text-anchor': 'end', text: 'unità di mappa: ricombinanti su cento →' }));
+      svg.append(s('text', { x: X1, y: H - 8, 'text-anchor': 'end', text: stretto ? 'ricombinanti su cento →' : 'unità di mappa: ricombinanti su cento →' }));
       svg.setAttribute('aria-label', `Mappa con i geni nell’ordine ${stato.ordine.map((g) => GENI[g].nome).join(', ')}. Sotto, per ogni coppia misurata, la percentuale di ricombinanti osservata a confronto con la distanza sulla mappa.`);
       palco.replaceChildren(svg);
     }
@@ -152,11 +158,12 @@
 
     el.append(
       M.due(
-        h('div', {}, M.palco(palco), h('p', { class: 'w-dida', html: 'Ogni riga è una coppia di geni incrociata da Sturtevant. La barra parte dal primo gene ed è lunga quanto i ricombinanti contati, su cento moscerini. La linea sottile arriva dove la mappa mette il secondo gene. Se l’ordine è giusto, barra e linea finiscono insieme. La coppia miniatura–rudimentale non fu misurata.' })),
+        h('div', {}, M.palco(palco), h('p', { class: 'w-dida', html: 'Ogni riga è una coppia di geni incrociata da Sturtevant. La barra parte dal primo gene ed è lunga quanto i ricombinanti contati, su cento moscerini. La linea sottile arriva dove la mappa mette il secondo gene. Se l’ordine è giusto, barra e linea finiscono insieme; in giallo le coppie in cui lo scarto supera cinque unità. La coppia miniatura–rudimentale non fu misurata.' })),
         M.pannello(h('div', { class: 'w-campo' }, h('span', { class: 'w-lab', text: 'Scegli un gene, poi spostalo' }), chips), mosse, altro, let_.el, esito,
           M.nota('Per vermiglio–rudimentale l’articolo stampa 109 ricombinanti su 405 (26,9%), ma i suoi stessi conteggi di dettaglio sommano a 458 (23,8%). Sturtevant corresse l’errore nel 1961. Qui resta il valore su cui costruì la mappa.'))
       )
     );
     aggiorna();
+    segui(() => disegna(posizioni(stato.ordine)));
   });
 })();

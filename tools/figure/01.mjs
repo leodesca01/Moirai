@@ -170,13 +170,14 @@ const doppio = (pts, d, cls) => linea(accanto(pts, d), cls) + linea(accanto(pts,
   ];
   const X = (v, fine) => X0 + (v / fine) * (X1 - X0);
   // i geni vicini a due a due: l'etichetta del primo va a sinistra della tacca, quella del secondo a destra
-  const lato = ['end', 'start', 'end', 'start', 'middle'];
+  const lato = ['end', 'start', 'end', 'start', 'end'];
   const sposta = { end: -4, start: 4, middle: 0 };
   let s = apri(W, H);
   // fili che seguono lo stesso gene da una riga all'altra
   for (const g of GENI) for (let k = 0; k < 2; k++) {
     const a = RIGHE[k], b = RIGHE[k + 1];
-    s += `<path class="fa" d="M${f(X(g[a.col], a.fine))} ${a.y + 9}L${f(X(g[b.col], b.fine))} ${b.y - 9}"/>`;
+    // il filo scende dritto accanto al numero, poi piega: così non taglia nessuna etichetta
+    s += `<path class="fa" d="M${f(X(g[a.col], a.fine))} ${a.y + 9}V${a.y + 35}L${f(X(g[b.col], b.fine))} ${b.y - 9}"/>`;
   }
   RIGHE.forEach((r, k) => {
     s += testo(0, r.y - 1, r.titolo, 'tt') + testo(0, r.y + 16, r.sotto, 'ts');
@@ -186,7 +187,7 @@ const doppio = (pts, d, cls) => linea(accanto(pts, d), cls) + linea(accanto(pts,
       s += `<path class="fg" d="M${f(x)} ${r.y - 9}V${r.y + 9}"/>`;
       const n = r.col === 3 ? it(g[3], 1) : g[r.col] === 0 ? '0' : it(g[r.col], g[r.col] % 1 ? 1 : 0);
       const vicini = k < 2 || i === 2 || i === 3;
-      const a = i === 4 ? 'middle' : vicini ? lato[i] : 'middle';
+      const a = k < 2 ? lato[i] : vicini ? lato[i] : 'middle';
       s += testo(x + sposta[a], r.y + 27, n, 'ts', a);
       if (k === 0) s += testo(i === 4 ? x + 12 : x + sposta[lato[i]], r.y - 18, g[0], '', i === 4 ? 'end' : lato[i]);
     });

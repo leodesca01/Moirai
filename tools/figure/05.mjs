@@ -93,8 +93,8 @@ const settore = (cx, cy, r0, r1, g0, g1) => `M${P_(polo(cx, cy, r0, g0))}L${P_(p
     s += `<text class="${gr.aa === '*' ? 'ta' : 'ts'}" x="${f(p[0] + (ancora === 'middle' ? 0 : cs * 2))}" y="${f(p[1] + dy)}" text-anchor="${ancora}">${TRE[gr.aa]}</text>`;
   });
   // legenda minima
-  s += `<text class="ts" x="${c}" y="${W - 14}" text-anchor="middle">dal centro: prima, seconda, terza base · in grigio i tre codoni di stop</text>`;
-  fs.writeFileSync(path.join(OUT, '05-ruota.svg'), `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${W + 8}" class="figura">\n${s}\n</svg>\n`);
+  s += `<text class="ts" x="${c}" y="594" text-anchor="middle">dal centro: prima, seconda, terza base · in grigio i tre codoni di stop</text>`;
+  fs.writeFileSync(path.join(OUT, '05-ruota.svg'), `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 62 ${W} 546" class="figura">\n${s}\n</svg>\n`);
 }
 
 // ---------- il dogma centrale (Crick 1970) ----------
@@ -137,11 +137,11 @@ const settore = (cx, cy, r0, r1, g0, g1) => `M${P_(polo(cx, cy, r0, g0))}L${P_(p
 
 // ---------- l'operone del lattosio, spento e acceso ----------
 {
-  const W = 620, H = 470;
+  const W = 620, H = 452;
   const geni = [['i', 52, 60], ['o', 196, 34], ['z', 238, 128], ['y', 374, 90], ['a', 472, 70]];
   const onda = (x0, x1, y) => { let d = `M${x0} ${y}`; for (let x = x0; x < x1; x += 16) d += `q4 -7 8 0t8 0`; return d; };
   function pannello(y0, acceso) {
-    const yd = y0 + 74;
+    const yd = y0 + 104;
     let s = `<text class="tt" x="20" y="${y0 + 18}">${acceso ? 'Con il lattosio: acceso' : 'Senza lattosio: spento'}</text>`;
     s += `<path class="fg" d="M20 ${yd}H${W - 20}"/>`;
     for (const [n, x, w] of geni) {
@@ -155,7 +155,7 @@ const settore = (cx, cy, r0, r1, g0, g1) => `M${P_(polo(cx, cy, r0, g0))}L${P_(p
       s += `<path class="fa" d="M82 ${yd - 40}H190"/><path class="r2" d="M196 ${yd - 40}l-9 -4.5v9z"/>`;
       s += `<rect class="ra" x="190" y="${yd - 31}" width="46" height="18" rx="9"/>`;
       s += `<text class="ts" x="136" y="${yd - 48}" text-anchor="middle">repressore</text>`;
-      s += `<text class="ts" x="213" y="${yd + 36}" text-anchor="middle">operatore</text><text class="ts" x="213" y="${yd + 51}" text-anchor="middle">occupato</text>`;
+      s += `<text class="ts" x="230" y="${yd + 36}" text-anchor="end">operatore</text><text class="ts" x="230" y="${yd + 51}" text-anchor="end">occupato</text>`;
       s += `<text class="ta" x="390" y="${yd + 44}" text-anchor="middle">i tre geni non vengono copiati</text>`;
     } else {
       // repressore staccato, con due molecole di induttore
@@ -163,10 +163,10 @@ const settore = (cx, cy, r0, r1, g0, g1) => `M${P_(polo(cx, cy, r0, g0))}L${P_(p
       s += `<circle class="rm" cx="124" cy="${yd - 68}" r="5"/><circle class="rm" cx="146" cy="${yd - 68}" r="5"/>`;
       s += `<path class="fa" d="M82 ${yd - 40}Q82 ${yd - 53} 110 ${yd - 53}"/>`;
       s += `<text class="ts" x="166" y="${yd - 62}">repressore con l’induttore:</text><text class="ts" x="166" y="${yd - 47}">non si lega più</text>`;
-      s += `<text class="ts" x="213" y="${yd + 36}" text-anchor="middle">operatore</text><text class="ts" x="213" y="${yd + 51}" text-anchor="middle">libero</text>`;
+      s += `<text class="ts" x="230" y="${yd + 36}" text-anchor="end">operatore</text><text class="ts" x="230" y="${yd + 51}" text-anchor="end">libero</text>`;
       // RNA messaggero unico e tre proteine
-      s += `<path class="fg sm" d="${onda(240, 544, yd + 34)}"/>`;
-      s += `<text class="ts" x="552" y="${yd + 38}">mRNA</text>`;
+      s += `<path class="fg sm" d="${onda(250, 538, yd + 34)}"/>`;
+      s += `<text class="ts" x="548" y="${yd + 38}">mRNA</text>`;
       const prot = [[302, 'β-galattosidasi'], [419, 'permeasi'], [507, 'transacetilasi']];
       for (const [x, t] of prot) {
         s += `<path class="fa" d="M${x} ${yd + 42}V${yd + 62}"/><path class="r2" d="M${x} ${yd + 68}l-4.5 -9h9z"/>`;
@@ -176,8 +176,8 @@ const settore = (cx, cy, r0, r1, g0, g1) => `M${P_(polo(cx, cy, r0, g0))}L${P_(p
     }
     return s;
   }
-  const s = pannello(0, false) + `<path class="fq" d="M20 176H${W - 20}"/>` + pannello(196, true);
-  fs.writeFileSync(path.join(OUT, '05-operone.svg'), `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H - 46}" class="figura">\n${s}\n</svg>\n`);
+  const s = pannello(0, false) + `<path class="fq" d="M20 186H${W - 20}"/>` + pannello(206, true);
+  fs.writeFileSync(path.join(OUT, '05-operone.svg'), `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" class="figura">\n${s}\n</svg>\n`);
 }
 
 // ---------- l'RNA transfer a trifoglio ----------

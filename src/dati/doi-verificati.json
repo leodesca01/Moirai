@@ -1,4 +1,187 @@
 {
+ "10.1001/jama.1950.02910390001001": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "tobacco smoking as a possible etiologic factor in bronchiogenic carcinoma a study of six hundred and eighty four proved cases 1950 wynder e l graham e a",
+  "registro": "Crossref",
+  "titolo": "TOBACCO SMOKING AS A POSSIBLE ETIOLOGIC FACTOR IN BRONCHIOGENIC CARCINOMA: A Study of Six Hundred and Eighty-Four Proved Cases",
+  "anni": [
+   1950,
+   1950,
+   1950
+  ],
+  "rivista": "Journal of the American Medical Association",
+  "vol": "143",
+  "pagine": "329"
+ },
+ "10.1001/jama.1955.02960140028004": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "evaluation of the 1954 poliomyelitis vaccine field trial further studies of results determining the effectiveness of poliomyelitis vaccine salk in preventing paralytic poliomyelitis 1955 francis t",
+  "registro": "Crossref",
+  "titolo": "EVALUATION OF THE 1954 POLIOMYELITIS VACCINE FIELD TRIAL: FURTHER STUDIES OF RESULTS DETERMINING THE EFFECTIVENESS OF POLIOMYELITIS VACCINE (SALK) IN PREVENTING PARALYTIC POLIOMYELITIS",
+  "anni": [
+   1955,
+   1955,
+   1955
+  ],
+  "rivista": "Journal of the American Medical Association",
+  "vol": "158",
+  "pagine": "1266"
+ },
+ "10.1002/bdrc.21096": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "thalidomide induced teratogenesis history and mechanisms 2015 vargesson n",
+  "registro": "Crossref",
+  "titolo": "Thalidomide‐induced teratogenesis: History and mechanisms",
+  "anni": [
+   2015,
+   2015,
+   2015,
+   2015
+  ],
+  "rivista": "Birth Defects Research Part C: Embryo Today: Reviews",
+  "vol": "105",
+  "pagine": "140-156"
+ },
+ "10.1002/cber.19080410266": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "uber die konstitution der thymo nucleinsaure 1908 levene p a mandel j a",
+  "registro": "Crossref",
+  "titolo": "Über die Konstitution der Thymo‐nucleinsäure",
+  "anni": [
+   1908,
+   2006,
+   1908,
+   1908
+  ],
+  "rivista": "Berichte der deutschen chemischen Gesellschaft",
+  "vol": "41",
+  "pagine": "1905-1909"
+ },
+ "10.1002/j.1460-2075.1986.tb04350.x": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "the structure of the mouse glutathione peroxidase gene the selenocysteine in the active site is encoded by the termination codon tga 1986 chambers i frampton j goldfarb p affara n mcbain w harrison p ",
+  "registro": "Crossref",
+  "titolo": "The structure of the mouse glutathione peroxidase gene: the selenocysteine in the active site is encoded by the ‘termination’ codon, TGA.",
+  "anni": [
+   1986,
+   1986,
+   1986,
+   1986
+  ],
+  "rivista": "The EMBO Journal",
+  "vol": "5",
+  "pagine": "1221-1227"
+ },
+ "10.1002/jez.1400140104": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "the linear arrangement of six sex linked factors in drosophila as shown by their mode of association 1913 sturtevant a h",
+  "registro": "Crossref",
+  "titolo": "The linear arrangement of six sex‐linked factors in Drosophila, as shown by their mode of association",
+  "anni": [
+   1913,
+   2005,
+   1913,
+   1913
+  ],
+  "rivista": "Journal of Experimental Zoology",
+  "vol": "14",
+  "pagine": "43-59"
+ },
+ "10.1007/978-1-4899-4541-9": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "an introduction to the bootstrap 1993 efron b tibshirani r j",
+  "registro": "Crossref",
+  "titolo": "An Introduction to the Bootstrap",
+  "anni": [
+   1993,
+   1993,
+   1993
+  ],
+  "rivista": "Springer US"
+ },
+ "10.1007/bf02103132": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "a quantitative measure of error minimization in the genetic code 1991 haig d hurst l d",
+  "registro": "Crossref",
+  "titolo": "A quantitative measure of error minimization in the genetic code",
+  "anni": [
+   1991,
+   1991,
+   1991,
+   1991
+  ],
+  "rivista": "Journal of Molecular Evolution",
+  "vol": "33",
+  "pagine": "412-417"
+ },
+ "10.1007/bf02144998": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "la teneur du noyau cellulaire en acide desoxyribonucleique a travers les organes les individus et les especes animales 1948 vendrely r vendrely c",
+  "registro": "Crossref",
+  "titolo": "La teneur du noyau cellulaire en acide désoxyribonucléique à travers les organes, les individus et les espèces animales",
+  "anni": [
+   1948,
+   1948,
+   1948
+  ],
+  "rivista": "Experientia",
+  "vol": "4",
+  "pagine": "434-436"
+ },
+ "10.1007/bf02173653": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "chemical specificity of nucleic acids and mechanism of their enzymatic degradation 1950 chargaff e",
+  "registro": "Crossref",
+  "titolo": "Chemical specificity of nucleic acids and mechanism of their enzymatic degradation",
+  "anni": [
+   1950,
+   1950,
+   1950
+  ],
+  "rivista": "Experientia",
+  "vol": "6",
+  "pagine": "201-209"
+ },
+ "10.1007/bf02986080": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "the distribution of the numbers of mutants in bacterial populations 1949 lea d e coulson c a",
+  "registro": "Crossref",
+  "titolo": "The distribution of the numbers of mutants in bacterial populations",
+  "anni": [
+   1949,
+   1949,
+   1949
+  ],
+  "rivista": "Journal of Genetics",
+  "vol": "49",
+  "pagine": "264-285"
+ },
+ "10.1007/pl00006381": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "the genetic code is one in a million 1998 freeland s j hurst l d",
+  "registro": "Crossref",
+  "titolo": "The Genetic Code Is One in a Million",
+  "anni": [
+   1998,
+   1998,
+   1998
+  ],
+  "rivista": "Journal of Molecular Evolution",
+  "vol": "47",
+  "pagine": "238-248"
+ },
  "10.1007/s00144-009-0036-8": {
   "ok": true,
   "data": "2026-12-17",
@@ -14,6 +197,38 @@
   "rivista": "CHANCE",
   "vol": "22",
   "pagine": "6-13"
+ },
+ "10.1007/s00418-024-02279-9": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "a brief history of the feulgen reaction 2024 biggiogera m cavallo m casali c",
+  "registro": "Crossref",
+  "titolo": "A brief history of the Feulgen reaction",
+  "anni": [
+   2024,
+   2024,
+   2024,
+   2024
+  ],
+  "rivista": "Histochemistry and Cell Biology",
+  "vol": "162",
+  "pagine": "3-12"
+ },
+ "10.1007/s00439-007-0433-0": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "discovering dna friedrich miescher and the early years of nucleic acid research 2008 dahm r",
+  "registro": "Crossref",
+  "titolo": "Discovering DNA: Friedrich Miescher and the early years of nucleic acid research",
+  "anni": [
+   2008,
+   2007,
+   2007,
+   2007
+  ],
+  "rivista": "Human Genetics",
+  "vol": "122",
+  "pagine": "565-581"
  },
  "10.1007/s11948-012-9415-2": {
   "ok": true,
@@ -61,6 +276,96 @@
   "vol": "21",
   "pagine": "197-198"
  },
+ "10.1016/0021-9681(67)90082-3": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "a multivariate analysis of the risk of coronary heart disease in framingham 1967 truett j cornfield j kannel w",
+  "registro": "Crossref",
+  "titolo": "A multivariate analysis of the risk of coronary heart disease in Framingham",
+  "anni": [
+   1967,
+   1967,
+   1967
+  ],
+  "rivista": "Journal of Chronic Diseases",
+  "vol": "20",
+  "pagine": "511-524"
+ },
+ "10.1016/j.cub.2013.11.060": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "oswald avery dna and the transformation of biology 2014 cobb m",
+  "registro": "Crossref",
+  "titolo": "Oswald Avery, DNA, and the transformation of biology",
+  "anni": [
+   2014,
+   2014,
+   2014
+  ],
+  "rivista": "Current Biology",
+  "vol": "24",
+  "pagine": "R55-R60"
+ },
+ "10.1016/j.cub.2015.05.032": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "who discovered messenger rna 2015 cobb m",
+  "registro": "Crossref",
+  "titolo": "Who discovered messenger RNA?",
+  "anni": [
+   2015,
+   2015,
+   2015
+  ],
+  "rivista": "Current Biology",
+  "vol": "25",
+  "pagine": "R526-R532"
+ },
+ "10.1016/s0006-3495(71)86192-1": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "on the relation between effector concentration and the rate of induced enzyme synthesis 1971 yagil g yagil e",
+  "registro": "Crossref",
+  "titolo": "On the Relation between Effector Concentration and the Rate of Induced Enzyme Synthesis",
+  "anni": [
+   1971,
+   1971,
+   1971
+  ],
+  "rivista": "Biophysical Journal",
+  "vol": "11",
+  "pagine": "11-27"
+ },
+ "10.1016/s0021-9258(18)57098-8": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "the composition of the desoxypentose nucleic acids of thymus and spleen 1949 chargaff e vischer e doniger r green c misani f",
+  "registro": "Crossref",
+  "titolo": "THE COMPOSITION OF THE DESOXYPENTOSE NUCLEIC ACIDS OF THYMUS AND SPLEEN",
+  "anni": [
+   1949,
+   1949,
+   1949
+  ],
+  "rivista": "Journal of Biological Chemistry",
+  "vol": "177",
+  "pagine": "405-416"
+ },
+ "10.1016/s0021-9258(18)57100-3": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "microbial nucleic acids the desoxypentose nucleic acids of avian tubercle bacilli and yeast 1949 vischer e zamenhof s chargaff e",
+  "registro": "Crossref",
+  "titolo": "MICROBIAL NUCLEIC ACIDS: THE DESOXYPENTOSE NUCLEIC ACIDS OF AVIAN TUBERCLE BACILLI AND YEAST",
+  "anni": [
+   1949,
+   1949,
+   1949
+  ],
+  "rivista": "Journal of Biological Chemistry",
+  "vol": "177",
+  "pagine": "429-438"
+ },
  "10.1016/s0021-9258(19)68048-8": {
   "ok": true,
   "data": "2026-12-16",
@@ -75,6 +380,156 @@
   "rivista": "Journal of Biological Chemistry",
   "vol": "233",
   "pagine": "163-170"
+ },
+ "10.1016/s0021-9258(19)77302-5": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "a soluble ribonucleic acid intermediate in protein synthesis 1958 hoagland m b stephenson m l scott j f hecht l i zamecnik p c",
+  "registro": "Crossref",
+  "titolo": "A SOLUBLE RIBONUCLEIC ACID INTERMEDIATE IN PROTEIN SYNTHESIS",
+  "anni": [
+   1958,
+   1958,
+   1958
+  ],
+  "rivista": "Journal of Biological Chemistry",
+  "vol": "231",
+  "pagine": "241-257"
+ },
+ "10.1016/s0022-2836(59)80045-0": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "the genetic control and cytoplasmic expression of inducibility in the synthesis of galactosidase by e coli 1959 pardee a b jacob f monod j",
+  "registro": "Crossref",
+  "titolo": "The genetic control and cytoplasmic expression of “Inducibility” in the synthesis of β-galactosidase by E. coli",
+  "anni": [
+   1959,
+   1959,
+   1959
+  ],
+  "rivista": "Journal of Molecular Biology",
+  "vol": "1",
+  "pagine": "165-178"
+ },
+ "10.1016/s0022-2836(61)80072-7": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "genetic regulatory mechanisms in the synthesis of proteins 1961 jacob f monod j",
+  "registro": "Crossref",
+  "titolo": "Genetic regulatory mechanisms in the synthesis of proteins",
+  "anni": [
+   1961,
+   1961,
+   1961
+  ],
+  "rivista": "Journal of Molecular Biology",
+  "vol": "3",
+  "pagine": "318-356"
+ },
+ "10.1016/s0022-2836(65)80098-5": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "studies on polynucleotides xlviii the in vitro synthesis of a co polypeptide containing two amino acids in alternating sequence dependent upon a dna like polymer containing two nucleotides in alternat",
+  "registro": "Crossref",
+  "titolo": "Studies on polynucleotides",
+  "anni": [
+   1965,
+   1965,
+   1965
+  ],
+  "rivista": "Journal of Molecular Biology",
+  "vol": "13",
+  "pagine": "302-324"
+ },
+ "10.1016/s0022-2836(66)80022-0": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "codon anticodon pairing the wobble hypothesis 1966 crick f h c",
+  "registro": "Crossref",
+  "titolo": "Codon—anticodon pairing: The wobble hypothesis",
+  "anni": [
+   1966,
+   1966,
+   1966
+  ],
+  "rivista": "Journal of Molecular Biology",
+  "vol": "19",
+  "pagine": "548-555"
+ },
+ "10.1016/s0025-5564(99)00045-0": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "progress of a half century in the study of the luria delbruck distribution 1999 zheng q",
+  "registro": "Crossref",
+  "titolo": "Progress of a half century in the study of the Luria–Delbrück distribution",
+  "anni": [
+   1999,
+   1999,
+   1999
+  ],
+  "rivista": "Mathematical Biosciences",
+  "vol": "162",
+  "pagine": "1-32"
+ },
+ "10.1016/s0140-6736(01)41972-6": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "the incidence of alkaptonuria a study in chemical individuality 1902 garrod a e",
+  "registro": "Crossref",
+  "titolo": "THE INCIDENCE OF ALKAPTONURIA : A STUDY IN CHEMICAL INDIVIDUALITY.",
+  "anni": [
+   1902,
+   1902,
+   1902
+  ],
+  "rivista": "The Lancet",
+  "vol": "160",
+  "pagine": "1616-1620"
+ },
+ "10.1016/s0140-6736(13)61752-3": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "the framingham heart study and the epidemiology of cardiovascular disease a historical perspective 2014 mahmood s s levy d vasan r s wang t j",
+  "registro": "Crossref",
+  "titolo": "The Framingham Heart Study and the epidemiology of cardiovascular disease: a historical perspective",
+  "anni": [
+   2014,
+   2014,
+   2014
+  ],
+  "rivista": "The Lancet",
+  "vol": "383",
+  "pagine": "999-1008"
+ },
+ "10.1016/s0140-6736(61)90927-8": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "thalidomide and congenital abnormalities 1961 mcbride w g",
+  "registro": "Crossref",
+  "titolo": "THALIDOMIDE AND CONGENITAL ABNORMALITIES",
+  "anni": [
+   1961,
+   1961,
+   1961
+  ],
+  "rivista": "The Lancet",
+  "vol": "278",
+  "pagine": "1358"
+ },
+ "10.1016/s0140-6736(62)92665-x": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "thalidomide and congenital abnormalities 1962 lenz w pfeiffer r a kosenow w hayman d j",
+  "registro": "Crossref",
+  "titolo": "THALIDOMIDE AND CONGENITAL ABNORMALITIES",
+  "anni": [
+   1962,
+   1962,
+   1962
+  ],
+  "rivista": "The Lancet",
+  "vol": "279",
+  "pagine": "45-46"
  },
  "10.1017/s0021859600003592": {
   "ok": true,
@@ -91,6 +546,22 @@
   "rivista": "The Journal of Agricultural Science",
   "vol": "13",
   "pagine": "311-320"
+ },
+ "10.1017/s0022172400031879": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "the significance of pneumococcal types 1928 griffith f",
+  "registro": "Crossref",
+  "titolo": "The Significance of Pneumococcal Types",
+  "anni": [
+   1928,
+   2009,
+   1928,
+   1928
+  ],
+  "rivista": "Journal of Hygiene",
+  "vol": "27",
+  "pagine": "113-159"
  },
  "10.1017/s0080456800012163": {
   "ok": true,
@@ -124,6 +595,21 @@
   "vol": "76",
   "pagine": "378"
  },
+ "10.1023/a:1004468625863": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "the real point is control the reception of barbara mcclintock s controlling elements 1999 comfort n c",
+  "registro": "Crossref",
+  "titolo": "“The Real Point is Control”: The Reception of Barbara McClintock's Controlling Elements",
+  "anni": [
+   1999,
+   1999,
+   1999
+  ],
+  "rivista": "Journal of the History of Biology",
+  "vol": "32",
+  "pagine": "133-162"
+ },
  "10.1038/015492a0": {
   "ok": true,
   "data": "2026-12-17",
@@ -138,6 +624,21 @@
   "rivista": "Nature",
   "vol": "15",
   "pagine": "492-495"
+ },
+ "10.1038/158558a0": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "gene recombination in escherichia coli 1946 lederberg j tatum e l",
+  "registro": "Crossref",
+  "titolo": "Gene Recombination in Escherichia Coli",
+  "anni": [
+   1946,
+   1946,
+   1946
+  ],
+  "rivista": "Nature",
+  "vol": "158",
+  "pagine": "558-558"
  },
  "10.1038/171737a0": {
   "ok": true,
@@ -217,6 +718,111 @@
   "vol": "172",
   "pagine": "156-157"
  },
+ "10.1038/173318a0": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "possible relation between deoxyribonucleic acid and protein structures 1954 gamow g",
+  "registro": "Crossref",
+  "titolo": "Possible Relation between Deoxyribonucleic Acid and Protein Structures",
+  "anni": [
+   1954,
+   1954,
+   1954
+  ],
+  "rivista": "Nature",
+  "vol": "173",
+  "pagine": "318-318"
+ },
+ "10.1038/178792a0": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "a specific chemical difference between the globins of normal human and sickle cell anaemia haemoglobin 1956 ingram v m",
+  "registro": "Crossref",
+  "titolo": "A Specific Chemical Difference Between the Globins of Normal Human and Sickle-Cell Anæmia Hæmoglobin",
+  "anni": [
+   1956,
+   1956,
+   1956
+  ],
+  "rivista": "Nature",
+  "vol": "178",
+  "pagine": "792-794"
+ },
+ "10.1038/180326a0": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "gene mutations in human haemoglobin the chemical difference between normal and sickle cell haemoglobin 1957 ingram v m",
+  "registro": "Crossref",
+  "titolo": "Gene Mutations in Human Hæmoglobin: the Chemical Difference Between Normal and Sickle Cell Hæmoglobin",
+  "anni": [
+   1957,
+   1957,
+   1957
+  ],
+  "rivista": "Nature",
+  "vol": "180",
+  "pagine": "326-328"
+ },
+ "10.1038/182596a0": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "cancer and smoking 1958 fisher r a",
+  "registro": "Crossref",
+  "titolo": "Cancer and Smoking",
+  "anni": [
+   1958,
+   1958,
+   1958
+  ],
+  "rivista": "Nature",
+  "vol": "182",
+  "pagine": "596-596"
+ },
+ "10.1038/190576a0": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "an unstable intermediate carrying information from genes to ribosomes for protein synthesis 1961 brenner s jacob f meselson m",
+  "registro": "Crossref",
+  "titolo": "An Unstable Intermediate Carrying Information from Genes to Ribosomes for Protein Synthesis",
+  "anni": [
+   1961,
+   1961,
+   1961
+  ],
+  "rivista": "Nature",
+  "vol": "190",
+  "pagine": "576-581"
+ },
+ "10.1038/190581a0": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "unstable ribonucleic acid revealed by pulse labelling of escherichia coli 1961 gros f hiatt h gilbert w kurland c g risebrough r w watson j d",
+  "registro": "Crossref",
+  "titolo": "Unstable Ribonucleic Acid Revealed by Pulse Labelling of Escherichia Coli",
+  "anni": [
+   1961,
+   1961,
+   1961
+  ],
+  "rivista": "Nature",
+  "vol": "190",
+  "pagine": "581-585"
+ },
+ "10.1038/1921227a0": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "general nature of the genetic code for proteins 1961 crick f h c barnett l brenner s watts tobin r j",
+  "registro": "Crossref",
+  "titolo": "General Nature of the Genetic Code for Proteins",
+  "anni": [
+   1961,
+   1961,
+   1961
+  ],
+  "rivista": "Nature",
+  "vol": "192",
+  "pagine": "1227-1232"
+ },
  "10.1038/219808a0": {
   "ok": true,
   "data": "2026-12-16",
@@ -233,6 +839,21 @@
   "vol": "219",
   "pagine": "808-810"
  },
+ "10.1038/227561a0": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "central dogma of molecular biology 1970 crick f",
+  "registro": "Crossref",
+  "titolo": "Central Dogma of Molecular Biology",
+  "anni": [
+   1970,
+   1970,
+   1970
+  ],
+  "rivista": "Nature",
+  "vol": "227",
+  "pagine": "561-563"
+ },
  "10.1038/248787a0": {
   "ok": true,
   "data": "2026-12-16",
@@ -247,6 +868,21 @@
   "rivista": "Nature",
   "vol": "248",
   "pagine": "787-788"
+ },
+ "10.1038/282189a0": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "a different genetic code in human mitochondria 1979 barrell b g bankier a t drouin j",
+  "registro": "Crossref",
+  "titolo": "A different genetic code in human mitochondria",
+  "anni": [
+   1979,
+   1979,
+   1979
+  ],
+  "rivista": "Nature",
+  "vol": "282",
+  "pagine": "189-194"
  },
  "10.1038/282680a0": {
   "ok": true,
@@ -277,6 +913,67 @@
   "rivista": "Nature",
   "vol": "287",
   "pagine": "755-758"
+ },
+ "10.1038/35048077": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "walther flemming pioneer of mitosis research 2001 paweletz n",
+  "registro": "Crossref",
+  "titolo": "Walther Flemming: pioneer of mitosis research",
+  "anni": [
+   2001,
+   2001,
+   2001
+  ],
+  "rivista": "Nature Reviews Molecular Cell Biology",
+  "vol": "2",
+  "pagine": "72-75"
+ },
+ "10.1038/35049583": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "horticulture the font for the baptism of genetics 2000 olby r",
+  "registro": "Crossref",
+  "titolo": "Horticulture: the font for the baptism of genetics",
+  "anni": [
+   2000,
+   2000,
+   2000
+  ],
+  "rivista": "Nature Reviews Genetics",
+  "vol": "1",
+  "pagine": "65-70"
+ },
+ "10.1038/514550a": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "the top 100 papers 2014 van noorden r maher b nuzzo r",
+  "registro": "Crossref",
+  "titolo": "The top 100 papers",
+  "anni": [
+   2014,
+   2014,
+   2014,
+   2014
+  ],
+  "rivista": "Nature",
+  "vol": "514",
+  "pagine": "550-553"
+ },
+ "10.1038/bjc.1977.1": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "design and analysis of randomized clinical trials requiring prolonged observation of each patient ii analysis and examples 1977 peto r pike m c armitage p breslow n e cox d r howard s v et al",
+  "registro": "Crossref",
+  "titolo": "Design and analysis of randomized clinical trials requiring prolonged observation of each patient. II. Analysis and examples",
+  "anni": [
+   1977,
+   1977,
+   1977
+  ],
+  "rivista": "British Journal of Cancer",
+  "vol": "35",
+  "pagine": "1-39"
  },
  "10.1038/d41586-023-01313-5": {
   "ok": true,
@@ -309,6 +1006,83 @@
   "rivista": "Heredity",
   "vol": "126",
   "pagine": "565-576"
+ },
+ "10.1042/bj0490463": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "the amino acid sequence in the phenylalanyl chain of insulin 1 the identification of lower peptides from partial hydrolysates 1951 sanger f tuppy h",
+  "registro": "Crossref",
+  "titolo": "The amino-acid sequence in the phenylalanyl chain of insulin. 1. The identification of lower peptides from partial hydrolysates",
+  "anni": [
+   1951,
+   1951,
+   1951
+  ],
+  "rivista": "Biochemical Journal",
+  "vol": "49",
+  "pagine": "463-481"
+ },
+ "10.1056/nejm196606162742405": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "ethics and clinical research 1966 beecher h k",
+  "registro": "Crossref",
+  "titolo": "Ethics and Clinical Research",
+  "anni": [
+   1966,
+   1966,
+   1966
+  ],
+  "rivista": "New England Journal of Medicine",
+  "vol": "274",
+  "pagine": "1354-1360"
+ },
+ "10.1056/nejm199711133372006": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "fifty years later the significance of the nuremberg code 1997 shuster e",
+  "registro": "Crossref",
+  "titolo": "Fifty Years Later: The Significance of the Nuremberg Code",
+  "anni": [
+   1997,
+   1997,
+   1997
+  ],
+  "rivista": "New England Journal of Medicine",
+  "vol": "337",
+  "pagine": "1436-1440"
+ },
+ "10.1073/pnas.27.11.499": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "genetic control of biochemical reactions in neurospora 1941 beadle g w tatum e l",
+  "registro": "Crossref",
+  "titolo": "Genetic Control of Biochemical Reactions in Neurospora",
+  "anni": [
+   1941,
+   1941,
+   1941,
+   1941
+  ],
+  "rivista": "Proceedings of the National Academy of Sciences",
+  "vol": "27",
+  "pagine": "499-506"
+ },
+ "10.1073/pnas.36.6.344": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "the origin and behavior of mutable loci in maize 1950 mcclintock b",
+  "registro": "Crossref",
+  "titolo": "The origin and behavior of mutable loci in maize",
+  "anni": [
+   1950,
+   2012,
+   1950,
+   1950
+  ],
+  "rivista": "Proceedings of the National Academy of Sciences",
+  "vol": "36",
+  "pagine": "344-355"
  },
  "10.1073/pnas.37.4.205": {
   "ok": true,
@@ -374,6 +1148,22 @@
   "vol": "43",
   "pagine": "122-128"
  },
+ "10.1073/pnas.43.5.416": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "codes without commas 1957 crick f h c griffith j s orgel l e",
+  "registro": "Crossref",
+  "titolo": "CODES WITHOUT COMMAS",
+  "anni": [
+   1957,
+   1957,
+   1957,
+   1957
+  ],
+  "rivista": "Proceedings of the National Academy of Sciences",
+  "vol": "43",
+  "pagine": "416-421"
+ },
  "10.1073/pnas.43.7.581": {
   "ok": true,
   "data": "2026-12-16",
@@ -406,6 +1196,54 @@
   "vol": "44",
   "pagine": "671-682"
  },
+ "10.1073/pnas.47.10.1588": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "the dependence of cell free protein synthesis in e coli upon naturally occurring or synthetic polyribonucleotides 1961 nirenberg m w matthaei j h",
+  "registro": "Crossref",
+  "titolo": "The dependence of cell-free protein synthesis in\n                    <i>E. coli</i>\n                    upon naturally occurring or synthetic polyribonucleotides",
+  "anni": [
+   1961,
+   1961,
+   1961,
+   1961
+  ],
+  "rivista": "Proceedings of the National Academy of Sciences",
+  "vol": "47",
+  "pagine": "1588-1602"
+ },
+ "10.1073/pnas.48.6.1086": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "on the role of soluble ribonucleic acid in coding for amino acids 1962 chapeville f lipmann f von ehrenstein g weisblum b ray w j benzer s",
+  "registro": "Crossref",
+  "titolo": "ON THE ROLE OF SOLUBLE RIBONUCLEIC ACID IN CODING FOR AMINO ACIDS",
+  "anni": [
+   1962,
+   1962,
+   1962,
+   1962
+  ],
+  "rivista": "Proceedings of the National Academy of Sciences",
+  "vol": "48",
+  "pagine": "1086-1092"
+ },
+ "10.1073/pnas.56.6.1891": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "isolation of the lac repressor 1966 gilbert w muller hill b",
+  "registro": "Crossref",
+  "titolo": "ISOLATION OF THE LAC REPRESSOR",
+  "anni": [
+   1966,
+   1966,
+   1966,
+   1966
+  ],
+  "rivista": "Proceedings of the National Academy of Sciences",
+  "vol": "56",
+  "pagine": "1891-1898"
+ },
  "10.1073/pnas.76.1.200": {
   "ok": true,
   "data": "2026-12-16",
@@ -422,6 +1260,37 @@
   "vol": "76",
   "pagine": "200-203"
  },
+ "10.1073/pnas.83.13.4650": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "nucleotide sequence and expression of the selenocysteine containing polypeptide of formate dehydrogenase formate hydrogen lyase linked from escherichia coli 1986 zinoni f birkmann a stadtman t c bock ",
+  "registro": "Crossref",
+  "titolo": "Nucleotide sequence and expression of the selenocysteine-containing polypeptide of formate dehydrogenase (formate-hydrogen-lyase-linked) from Escherichia coli.",
+  "anni": [
+   1986,
+   1986,
+   1986,
+   1986
+  ],
+  "rivista": "Proceedings of the National Academy of Sciences",
+  "vol": "83",
+  "pagine": "4650-4654"
+ },
+ "10.1074/jbc.cl119.007397": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "the scientific catastrophe in nucleic acids research that boosted molecular biology 2019 frixione e ruiz zamarripa l",
+  "registro": "Crossref",
+  "titolo": "The “scientific catastrophe” in nucleic acids research that boosted molecular biology",
+  "anni": [
+   2019,
+   2019,
+   2019
+  ],
+  "rivista": "Journal of Biological Chemistry",
+  "vol": "294",
+  "pagine": "2249-2255"
+ },
  "10.1080/00033793600200111": {
   "ok": true,
   "data": "2026-12-17",
@@ -436,6 +1305,22 @@
   "rivista": "Annals of Science",
   "vol": "1",
   "pagine": "115-137"
+ },
+ "10.1080/01621459.1958.10501452": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "nonparametric estimation from incomplete observations 1958 kaplan e l meier p",
+  "registro": "Crossref",
+  "titolo": "Nonparametric Estimation from Incomplete Observations",
+  "anni": [
+   1958,
+   2012,
+   1958,
+   1958
+  ],
+  "rivista": "Journal of the American Statistical Association",
+  "vol": "53",
+  "pagine": "457-481"
  },
  "10.1080/01621459.1993.10476404": {
   "ok": true,
@@ -469,6 +1354,180 @@
   "vol": "50",
   "pagine": "157-175"
  },
+ "10.1080/17498430.2018.1450055": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "edward l kaplan and the kaplan meier survival curve 2018 stalpers l j a kaplan e l",
+  "registro": "Crossref",
+  "titolo": "Edward L. Kaplan and the Kaplan-Meier Survival Curve",
+  "anni": [
+   2018,
+   2018,
+   2018,
+   2018
+  ],
+  "rivista": "BSHM Bulletin: Journal of the British Society for the History of Mathematics",
+  "vol": "33",
+  "pagine": "109-135"
+ },
+ "10.1084/jem.54.5.681": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "in vitro transformation of pneumococcal types i a technique for inducing transformation of pneumococcal types in vitro 1931 dawson m h sia r h p",
+  "registro": "Crossref",
+  "titolo": "IN VITRO TRANSFORMATION OF PNEUMOCOCCAL TYPES",
+  "anni": [
+   1931,
+   1931,
+   1931,
+   1931
+  ],
+  "rivista": "Journal of Experimental Medicine",
+  "vol": "54",
+  "pagine": "681-699"
+ },
+ "10.1084/jem.55.1.91": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "the transformation in vitro of r pneumococci into s forms of different specific types by the use of filtered pneumococcus extracts 1932 alloway j l",
+  "registro": "Crossref",
+  "titolo": "THE TRANSFORMATION IN VITRO OF R PNEUMOCOCCI INTO S FORMS OF DIFFERENT SPECIFIC TYPES BY THE USE OF FILTERED PNEUMOCOCCUS EXTRACTS",
+  "anni": [
+   1932,
+   1932,
+   1932,
+   1932
+  ],
+  "rivista": "Journal of Experimental Medicine",
+  "vol": "55",
+  "pagine": "91-99"
+ },
+ "10.1084/jem.79.2.137": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "studies on the chemical nature of the substance inducing transformation of pneumococcal types induction of transformation by a desoxyribonucleic acid fraction isolated from pneumococcus type iii 1944 ",
+  "registro": "Crossref",
+  "titolo": "STUDIES ON THE CHEMICAL NATURE OF THE SUBSTANCE INDUCING TRANSFORMATION OF PNEUMOCOCCAL TYPES",
+  "anni": [
+   1944,
+   1944,
+   1944,
+   1944
+  ],
+  "rivista": "Journal of Experimental Medicine",
+  "vol": "79",
+  "pagine": "137-158"
+ },
+ "10.1084/jem.83.2.89": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "studies on the chemical nature of the substance inducing transformation of pneumococcal types ii effect of desoxyribonuclease on the biological activity of the transforming substance 1946 mccarty m av",
+  "registro": "Crossref",
+  "titolo": "STUDIES ON THE CHEMICAL NATURE OF THE SUBSTANCE INDUCING TRANSFORMATION OF PNEUMOCOCCAL TYPES",
+  "anni": [
+   1946,
+   1946,
+   1946,
+   1946
+  ],
+  "rivista": "Journal of Experimental Medicine",
+  "vol": "83",
+  "pagine": "89-96"
+ },
+ "10.1085/jgp.22.3.365": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "the growth of bacteriophage 1939 ellis e l delbruck m",
+  "registro": "Crossref",
+  "titolo": "THE GROWTH OF BACTERIOPHAGE",
+  "anni": [
+   1939,
+   1939,
+   1939,
+   1939
+  ],
+  "rivista": "Journal of General Physiology",
+  "vol": "22",
+  "pagine": "365-384"
+ },
+ "10.1085/jgp.30.2.117": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "chromosin a desoxyribose nucleoprotein complex of the cell nucleus 1946 mirsky a e pollister a w",
+  "registro": "Crossref",
+  "titolo": "CHROMOSIN, A DESOXYRIBOSE NUCLEOPROTEIN COMPLEX OF THE CELL NUCLEUS",
+  "anni": [
+   1946,
+   1946,
+   1946,
+   1946
+  ],
+  "rivista": "Journal of General Physiology",
+  "vol": "30",
+  "pagine": "117-148"
+ },
+ "10.1085/jgp.33.5.497": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "purine and pyrimidine contents of some desoxypentose nucleic acids 1950 daly m m allfrey v g mirsky a e",
+  "registro": "Crossref",
+  "titolo": "PURINE AND PYRIMIDINE CONTENTS OF SOME DESOXYPENTOSE NUCLEIC ACIDS",
+  "anni": [
+   1950,
+   1950,
+   1950,
+   1950
+  ],
+  "rivista": "Journal of General Physiology",
+  "vol": "33",
+  "pagine": "497-510"
+ },
+ "10.1085/jgp.36.1.39": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "independent functions of viral protein and nucleic acid in growth of bacteriophage 1952 hershey a d chase m",
+  "registro": "Crossref",
+  "titolo": "INDEPENDENT FUNCTIONS OF VIRAL PROTEIN AND NUCLEIC ACID IN GROWTH OF BACTERIOPHAGE",
+  "anni": [
+   1952,
+   1952,
+   1952,
+   1952
+  ],
+  "rivista": "Journal of General Physiology",
+  "vol": "36",
+  "pagine": "39-56"
+ },
+ "10.1086/352001": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "nettie m stevens and the discovery of sex determination by chromosomes 1978 brush s g",
+  "registro": "Crossref",
+  "titolo": "Nettie M. Stevens and the Discovery of Sex Determination by Chromosomes",
+  "anni": [
+   1978,
+   1978,
+   1978
+  ],
+  "rivista": "Isis",
+  "vol": "69",
+  "pagine": "163-172"
+ },
+ "10.1086/368657": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "the eugenics record office at cold spring harbor 1910 1940 an essay in institutional history 1986 allen g e",
+  "registro": "Crossref",
+  "titolo": "The Eugenics Record Office at Cold Spring Harbor, 1910-1940: An Essay in Institutional History",
+  "anni": [
+   1986,
+   1986,
+   1986
+  ],
+  "rivista": "Osiris",
+  "vol": "2",
+  "pagine": "225-264"
+ },
  "10.1093/biomet/1.2.228": {
   "ok": true,
   "data": "2026-12-17",
@@ -483,6 +1542,37 @@
   "rivista": "Biometrika",
   "vol": "1",
   "pagine": "228-233"
+ },
+ "10.1093/biomet/52.1-2.203": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "a generalized wilcoxon test for comparing arbitrarily singly censored samples 1965 gehan e a",
+  "registro": "Crossref",
+  "titolo": "A generalized Wilcoxon test for comparing arbitrarily singly-censored samples",
+  "anni": [
+   1965,
+   1965,
+   1965
+  ],
+  "rivista": "Biometrika",
+  "vol": "52",
+  "pagine": "203-224"
+ },
+ "10.1093/genetics/1.1.1": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "non disjunction as proof of the chromosome theory of heredity 1916 bridges c b",
+  "registro": "Crossref",
+  "titolo": "NON-DISJUNCTION AS PROOF OF THE CHROMOSOME THEORY OF HEREDITY",
+  "anni": [
+   1916,
+   1916,
+   1916,
+   1916
+  ],
+  "rivista": "Genetics",
+  "vol": "1",
+  "pagine": "1-52"
  },
  "10.1093/genetics/16.2.97": {
   "ok": true,
@@ -499,6 +1589,77 @@
   "rivista": "Genetics",
   "vol": "16",
   "pagine": "97-159"
+ },
+ "10.1093/genetics/28.6.491": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "mutations of bacteria from virus sensitivity to virus resistance 1943 luria s e delbruck m",
+  "registro": "Crossref",
+  "titolo": "MUTATIONS OF BACTERIA FROM VIRUS SENSITIVITY TO VIRUS RESISTANCE",
+  "anni": [
+   1943,
+   1943,
+   1943,
+   1943
+  ],
+  "rivista": "Genetics",
+  "vol": "28",
+  "pagine": "491-511"
+ },
+ "10.1093/jnci/11.6.1269": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "a method of estimating comparative rates from clinical data applications to cancer of the lung breast and cervix 1951 cornfield j",
+  "registro": "Crossref",
+  "titolo": "A Method of Estimating Comparative Rates from Clinical Data. Applications to Cancer of the Lung, Breast, and Cervix",
+  "anni": [
+   1951,
+   1951,
+   1951
+  ],
+  "rivista": "JNCI: Journal of the National Cancer Institute"
+ },
+ "10.1093/jnci/22.1.173": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "smoking and lung cancer recent evidence and a discussion of some questions 1959 cornfield j haenszel w hammond e c lilienfeld a m shimkin m b wynder e l",
+  "registro": "Crossref",
+  "titolo": "Smoking and Lung Cancer: Recent Evidence and a Discussion of Some Questions",
+  "anni": [
+   1959,
+   1959,
+   1959
+  ],
+  "rivista": "JNCI: Journal of the National Cancer Institute"
+ },
+ "10.1093/jnci/22.4.719": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "statistical aspects of the analysis of data from retrospective studies of disease 1959 mantel n haenszel w",
+  "registro": "Crossref",
+  "titolo": "Statistical Aspects of the Analysis of Data From Retrospective Studies of Disease",
+  "anni": [
+   1959,
+   1959,
+   1959
+  ],
+  "rivista": "JNCI: Journal of the National Cancer Institute"
+ },
+ "10.1093/oxfordjournals.aje.a115904": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "when genius errs r a fisher and the lung cancer controversy 1991 stolley p d",
+  "registro": "Crossref",
+  "titolo": "When Genius Errs: R. A. Fisher and the Lung Cancer Controversy",
+  "anni": [
+   1991,
+   1991,
+   1991,
+   1991
+  ],
+  "rivista": "American Journal of Epidemiology",
+  "vol": "133",
+  "pagine": "416-425"
  },
  "10.1098/rsbm.1963.0006": {
   "ok": true,
@@ -636,6 +1797,22 @@
   "vol": "6",
   "pagine": "673-677"
  },
+ "10.1111/j.1438-8677.1900.tb04893.x": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "g mendel s regel uber das verhalten der nachkommenschaft der rassenbastarde 1900 correns c",
+  "registro": "Crossref",
+  "titolo": "19. C. Correns: G. Mendel's Regel über das Verhalten der Nachkommenschaft der Rassenbastarde",
+  "anni": [
+   1900,
+   2013,
+   1900,
+   1900
+  ],
+  "rivista": "Berichte der Deutschen Botanischen Gesellschaft",
+  "vol": "18",
+  "pagine": "158-168"
+ },
  "10.1111/j.1469-1809.1925.tb02037.x": {
   "ok": true,
   "data": "2026-12-17",
@@ -651,6 +1828,22 @@
   "rivista": "Annals of Eugenics",
   "vol": "1",
   "pagine": "5-54"
+ },
+ "10.1111/j.1469-1809.1943.tb02321.x": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "the estimation of map distances from recombination values 1944 kosambi d d",
+  "registro": "Crossref",
+  "titolo": "THE ESTIMATION OF MAP DISTANCES FROM RECOMBINATION VALUES",
+  "anni": [
+   1943,
+   2012,
+   1943,
+   1943
+  ],
+  "rivista": "Annals of Eugenics",
+  "vol": "12",
+  "pagine": "172-175"
  },
  "10.1111/j.1469-8137.1902.tb06590.x": {
   "ok": true,
@@ -668,6 +1861,325 @@
   "vol": "1",
   "pagine": "193-207"
  },
+ "10.1111/j.2517-6161.1972.tb00899.x": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "regression models and life tables 1972 cox d r",
+  "registro": "Crossref",
+  "titolo": "Regression Models and Life-Tables",
+  "anni": [
+   1972,
+   2018,
+   1972,
+   1972
+  ],
+  "rivista": "Journal of the Royal Statistical Society Series B: Statistical Methodology",
+  "vol": "34",
+  "pagine": "187-202"
+ },
+ "10.1113/jphysiol.2014.272120": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "the holist tradition in twentieth century genetics wilhelm johannsen s genotype concept 2014 roll hansen n",
+  "registro": "Crossref",
+  "titolo": "The holist tradition in twentieth century genetics. Wilhelm Johannsen's genotype concept",
+  "anni": [
+   2014,
+   2014,
+   2014,
+   2014
+  ],
+  "rivista": "The Journal of Physiology",
+  "vol": "592",
+  "pagine": "2431-2438"
+ },
+ "10.1126/science.1069556": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "a new uag encoded residue in the structure of a methanogen methyltransferase 2002 hao b gong w ferguson t k james c m krzycki j a chan m k",
+  "registro": "Crossref",
+  "titolo": "A New UAG-Encoded Residue in the Structure of a Methanogen Methyltransferase",
+  "anni": [
+   2002,
+   2002,
+   2002
+  ],
+  "rivista": "Science",
+  "vol": "296",
+  "pagine": "1462-1466"
+ },
+ "10.1126/science.1069588": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "pyrrolysine encoded by uag in archaea charging of a uag decoding specialized trna 2002 srinivasan g james c m krzycki j a",
+  "registro": "Crossref",
+  "titolo": "Pyrrolysine Encoded by UAG in Archaea: Charging of a UAG-Decoding Specialized tRNA",
+  "anni": [
+   2002,
+   2002,
+   2002
+  ],
+  "rivista": "Science",
+  "vol": "296",
+  "pagine": "1459-1462"
+ },
+ "10.1126/science.110.2846.64": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "the inheritance of sickle cell anemia 1949 neel j v",
+  "registro": "Crossref",
+  "titolo": "The Inheritance of Sickle Cell Anemia",
+  "anni": [
+   1949,
+   1949,
+   1949
+  ],
+  "rivista": "Science",
+  "vol": "110",
+  "pagine": "64-66"
+ },
+ "10.1126/science.110.2865.543": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "sickle cell anemia a molecular disease 1949 pauling l itano h a singer s j wells i c",
+  "registro": "Crossref",
+  "titolo": "Sickle Cell Anemia, a Molecular Disease",
+  "anni": [
+   1949,
+   1949,
+   1949
+  ],
+  "rivista": "Science",
+  "vol": "110",
+  "pagine": "543-548"
+ },
+ "10.1126/science.145.3639.1399": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "rna codewords and protein synthesis the effect of trinucleotides upon the binding of srna to ribosomes 1964 nirenberg m leder p",
+  "registro": "Crossref",
+  "titolo": "RNA Codewords and Protein Synthesis: The Effect of Trinucleotides upon the Binding of sRNA to Ribosomes.",
+  "anni": [
+   1964,
+   1964,
+   1964
+  ],
+  "rivista": "Science",
+  "vol": "145",
+  "pagine": "1399-1407"
+ },
+ "10.1126/science.147.3664.1462": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "structure of a ribonucleic acid 1965 holley r w apgar j everett g a madison j t marquisee m merrill s h penswick j r zamir a",
+  "registro": "Crossref",
+  "titolo": "Structure of a Ribonucleic Acid",
+  "anni": [
+   1965,
+   1965,
+   1965
+  ],
+  "rivista": "Science",
+  "vol": "147",
+  "pagine": "1462-1465"
+ },
+ "10.1126/science.28.706.49": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "mendelian proportions in a mixed population 1908 hardy g h",
+  "registro": "Crossref",
+  "titolo": "Mendelian Proportions in a Mixed Population",
+  "anni": [
+   1908,
+   1908,
+   1908
+  ],
+  "rivista": "Science",
+  "vol": "28",
+  "pagine": "49-50"
+ },
+ "10.1126/science.32.812.120": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "sex limited inheritance in drosophila 1910 morgan t h",
+  "registro": "Crossref",
+  "titolo": "Sex Limited Inheritance in\n                    <i>Drosophila</i>",
+  "anni": [
+   1910,
+   1910,
+   1910
+  ],
+  "rivista": "Science",
+  "vol": "32",
+  "pagine": "120-122"
+ },
+ "10.1126/science.66.1699.84": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "artificial transmutation of the gene 1927 muller h j",
+  "registro": "Crossref",
+  "titolo": "Artificial Transmutation of the Gene",
+  "anni": [
+   1927,
+   1927,
+   1927
+  ],
+  "rivista": "Science",
+  "vol": "66",
+  "pagine": "84-87"
+ },
+ "10.1126/science.71.1828.44": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "the effect of varying the duration of x ray treatment upon the frequency of mutation 1930 oliver c p",
+  "registro": "Crossref",
+  "titolo": "The Effect of Varying the Duration of X-Ray Treatment Upon the Frequency of Mutation",
+  "anni": [
+   1930,
+   1930,
+   1930
+  ],
+  "rivista": "Science",
+  "vol": "71",
+  "pagine": "44-46"
+ },
+ "10.1126/science.97.2510.137": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "the hardy weinberg law 1943 stern c",
+  "registro": "Crossref",
+  "titolo": "The Hardy-Weinberg Law",
+  "anni": [
+   1943,
+   1943,
+   1943
+  ],
+  "rivista": "Science",
+  "vol": "97",
+  "pagine": "137-138"
+ },
+ "10.1128/jb.63.3.399-406.1952": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "replica plating and indirect selection of bacterial mutants 1952 lederberg j lederberg e m",
+  "registro": "Crossref",
+  "titolo": "REPLICA PLATING AND INDIRECT SELECTION OF BACTERIAL MUTANTS",
+  "anni": [
+   1952,
+   1952,
+   1952
+  ],
+  "rivista": "Journal of Bacteriology",
+  "vol": "63",
+  "pagine": "399-406"
+ },
+ "10.1128/jb.64.5.679-699.1952": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "genetic exchange in salmonella 1952 zinder n d lederberg j",
+  "registro": "Crossref",
+  "titolo": "GENETIC EXCHANGE IN SALMONELLA",
+  "anni": [
+   1952,
+   1952,
+   1952
+  ],
+  "rivista": "Journal of Bacteriology",
+  "vol": "64",
+  "pagine": "679-699"
+ },
+ "10.1136/bmj.1.4877.1451": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "the mortality of doctors in relation to their smoking habits a preliminary report 1954 doll r hill a b",
+  "registro": "Crossref",
+  "titolo": "The Mortality of Doctors in Relation to Their Smoking Habits",
+  "anni": [
+   1954,
+   1954,
+   1954
+  ],
+  "rivista": "BMJ",
+  "vol": "1",
+  "pagine": "1451-1455"
+ },
+ "10.1136/bmj.2.4582.769": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "streptomycin treatment of pulmonary tuberculosis 1948 medical research council streptomycin in tuberculosis trials committee",
+  "registro": "Crossref",
+  "titolo": "Streptomycin Treatment of Pulmonary Tuberculosis: A Medical Research Council Investigation",
+  "anni": [
+   1948,
+   1948,
+   1948
+  ],
+  "rivista": "BMJ",
+  "vol": "2",
+  "pagine": "769-782"
+ },
+ "10.1136/bmj.2.4682.739": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "smoking and carcinoma of the lung preliminary report 1950 doll r hill a b",
+  "registro": "Crossref",
+  "titolo": "Smoking and Carcinoma of the Lung",
+  "anni": [
+   1950,
+   1950,
+   1950,
+   1950
+  ],
+  "rivista": "BMJ",
+  "vol": "2",
+  "pagine": "739-748"
+ },
+ "10.1136/bmj.317.7167.1220": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "use of randomisation in the medical research council s clinical trial of streptomycin in pulmonary tuberculosis in the 1940s 1998 yoshioka a",
+  "registro": "Crossref",
+  "titolo": "Use of randomisation in the Medical Research Council's clinical trial of streptomycin in pulmonary tuberculosis in the 1940s",
+  "anni": [
+   1998,
+   1998,
+   1998
+  ],
+  "rivista": "BMJ",
+  "vol": "317",
+  "pagine": "1220-1223"
+ },
+ "10.1136/bmj.317.7167.1233": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "a calculated risk the salk polio vaccine field trials of 1954 1998 meldrum m",
+  "registro": "Crossref",
+  "titolo": "\"A calculated risk\": the Salk polio vaccine field trials of 1954",
+  "anni": [
+   1998,
+   1998,
+   1998
+  ],
+  "rivista": "BMJ",
+  "vol": "317",
+  "pagine": "1233-1236"
+ },
+ "10.1136/bmj.38142.554479.ae": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "mortality in relation to smoking 50 years observations on male british doctors 2004 doll r peto r boreham j sutherland i",
+  "registro": "Crossref",
+  "titolo": "Mortality in relation to smoking: 50 years' observations on male British doctors",
+  "anni": [
+   2004,
+   2004,
+   2004,
+   2004
+  ],
+  "rivista": "BMJ",
+  "vol": "328",
+  "pagine": "1519"
+ },
  "10.1146/annurev-genom-090314-024930": {
   "ok": true,
   "data": "2026-12-17",
@@ -682,6 +2194,37 @@
   "rivista": "Annual Review of Genomics and Human Genetics",
   "vol": "16",
   "pagine": "351-368"
+ },
+ "10.1177/003591576505800503": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "the environment and disease association or causation 1965 hill a b",
+  "registro": "Crossref",
+  "titolo": "The Environment and Disease: Association or Causation?",
+  "anni": [
+   1965,
+   2016,
+   1965,
+   1965
+  ],
+  "rivista": "Proceedings of the Royal Society of Medicine",
+  "vol": "58",
+  "pagine": "295-300"
+ },
+ "10.1182/blood.v21.6.699.699": {
+  "ok": false,
+  "data": "2026-12-17",
+  "firma": "the effect of 6 mercaptopurine on the duration of steroid induced remissions in acute leukemia a model for evaluation of other potentially useful therapy 1963 freireich e j gehan e frei e schroeder l ",
+  "registro": "Crossref",
+  "titolo": "The Effect of 6-Mercaptopurine on the Duration of Steroid-induced Remissions in Acute Leukemia: A Model for Evaluation of Other Potentially Useful Therapy",
+  "anni": [
+   1963,
+   1963,
+   1963
+  ],
+  "rivista": "Blood",
+  "vol": "21",
+  "pagine": "699-716"
  },
  "10.1214/08-sts256": {
   "ok": true,
@@ -713,6 +2256,36 @@
   "vol": "25",
   "pagine": "545-565"
  },
+ "10.1214/aoms/1177704711": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "the future of data analysis 1962 tukey j w",
+  "registro": "Crossref",
+  "titolo": "The Future of Data Analysis",
+  "anni": [
+   1962,
+   1962,
+   1962
+  ],
+  "rivista": "The Annals of Mathematical Statistics",
+  "vol": "33",
+  "pagine": "1-67"
+ },
+ "10.1214/aos/1176344552": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "bootstrap methods another look at the jackknife 1979 efron b",
+  "registro": "Crossref",
+  "titolo": "Bootstrap Methods: Another Look at the Jackknife",
+  "anni": [
+   1979,
+   1979,
+   1979
+  ],
+  "rivista": "The Annals of Statistics",
+  "vol": "7",
+  "pagine": "1-26"
+ },
  "10.1214/ss/1030037906": {
   "ok": true,
   "data": "2026-12-17",
@@ -743,6 +2316,68 @@
   "vol": "2",
   "pagine": "45-52"
  },
+ "10.1371/journal.pbio.2003243": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "60 years ago francis crick changed the logic of biology 2017 cobb m",
+  "registro": "Crossref",
+  "titolo": "60 years ago, Francis Crick changed the logic of biology",
+  "anni": [
+   2017,
+   2017,
+   2017
+  ],
+  "rivista": "PLOS Biology",
+  "vol": "15",
+  "pagine": "e2003243"
+ },
+ "10.1515/bchm2.1924.135.5-6.203": {
+  "ok": false,
+  "data": "2026-12-17",
+  "firma": "mikroskopisch chemischer nachweis einer nucleinsaure vom typus der thymonucleinsaure und die darauf beruhende elektive farbung von zellkernen in mikroskopischen praparaten 1924 feulgen r rossenbeck h",
+  "registro": "Crossref",
+  "titolo": "Mikroskopisch-chemischer Nachweis einer Nucleinsäure vom Typus der Thymonucleinsäure und die- darauf beruhende elektive Färbung von Zellkernen in mikroskopischen Präparaten.",
+  "anni": [
+   1924,
+   1924,
+   1924
+  ],
+  "rivista": "Hoppe-Seyler´s Zeitschrift für physiologische Chemie",
+  "vol": "135",
+  "pagine": "203-248"
+ },
+ "10.1534/genetics.104.92940": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "g h hardy 1908 and hardy weinberg equilibrium 2008 edwards a w f",
+  "registro": "Crossref",
+  "titolo": "G. H. Hardy (1908) and Hardy–Weinberg Equilibrium",
+  "anni": [
+   2008,
+   2008,
+   2008,
+   2008
+  ],
+  "rivista": "Genetics",
+  "vol": "179",
+  "pagine": "1143-1150"
+ },
+ "10.1534/genetics.116.194613": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "darwin s influence on mendel evidence from a new translation of mendel s paper 2016 fairbanks d j abbott s",
+  "registro": "Crossref",
+  "titolo": "Darwin’s Influence on Mendel: Evidence from a New Translation of Mendel’s Paper",
+  "anni": [
+   2016,
+   2016,
+   2016,
+   2016
+  ],
+  "rivista": "Genetics",
+  "vol": "204",
+  "pagine": "401-405"
+ },
  "10.1534/genetics.118.301594": {
   "ok": true,
   "data": "2026-12-17",
@@ -759,6 +2394,67 @@
   "vol": "211",
   "pagine": "1125-1130"
  },
+ "10.1534/genetics.120.303195": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "before watson and crick in 1953 came friedrich miescher in 1869 2020 lamm e harman o veigl s j",
+  "registro": "Crossref",
+  "titolo": "Before Watson and Crick in 1953 Came Friedrich Miescher in 1869",
+  "anni": [
+   2020,
+   2020,
+   2020,
+   2020
+  ],
+  "rivista": "Genetics",
+  "vol": "215",
+  "pagine": "291-296"
+ },
+ "10.1590/s1415-47571999000200022": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "did sutton and boveri propose the so called sutton boveri chromosome hypothesis 1999 martins l a c p",
+  "registro": "Crossref",
+  "titolo": "Did Sutton and Boveri propose the so-called Sutton-Boveri chromosome hypothesis?",
+  "anni": [
+   1999,
+   1999,
+   1999
+  ],
+  "rivista": "Genetics and Molecular Biology",
+  "vol": "22",
+  "pagine": "261-272"
+ },
+ "10.2307/1535510": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "on the morphology of the chromosome group in brachystola magna 1902 sutton w s",
+  "registro": "Crossref",
+  "titolo": "ON THE MORPHOLOGY OF THE CHROMOSO GROUP IN BRACHYSTOLA MAGNA",
+  "anni": [
+   1902,
+   1902,
+   1902
+  ],
+  "rivista": "The Biological Bulletin",
+  "vol": "4",
+  "pagine": "24-39"
+ },
+ "10.2307/1535741": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "the chromosomes in heredity 1903 sutton w s",
+  "registro": "Crossref",
+  "titolo": "THE CHROMOSOMES IN HEREDITY",
+  "anni": [
+   1903,
+   1903,
+   1903
+  ],
+  "rivista": "The Biological Bulletin",
+  "vol": "4",
+  "pagine": "231-250"
+ },
  "10.2307/2331554": {
   "ok": true,
   "data": "2026-12-17",
@@ -774,6 +2470,21 @@
   "vol": "6",
   "pagine": "1"
  },
+ "10.2307/2344614": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "generalized linear models 1972 nelder j a wedderburn r w m",
+  "registro": "Crossref",
+  "titolo": "Generalized Linear Models",
+  "anni": [
+   1972,
+   1972,
+   1972
+  ],
+  "rivista": "Journal of the Royal Statistical Society. Series A (General)",
+  "vol": "135",
+  "pagine": "370"
+ },
  "10.2307/2841583": {
   "ok": true,
   "data": "2026-12-17",
@@ -788,5 +2499,52 @@
   "rivista": "The Journal of the Anthropological Institute of Great Britain and Ireland",
   "vol": "15",
   "pagine": "246"
+ },
+ "10.3102/0013189x005010003": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "primary secondary and meta analysis of research 1976 glass g v",
+  "registro": "Crossref",
+  "titolo": "Primary, Secondary, and Meta-Analysis of Research",
+  "anni": [
+   1976,
+   1976,
+   1976,
+   1976
+  ],
+  "rivista": "Educational Researcher",
+  "vol": "5",
+  "pagine": "3-8"
+ },
+ "10.4153/cjm-1958-023-9": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "comma free codes 1958 golomb s w gordon b welch l r",
+  "registro": "Crossref",
+  "titolo": "Comma-Free Codes",
+  "anni": [
+   1958,
+   2018,
+   1958,
+   1958
+  ],
+  "rivista": "Canadian Journal of Mathematics",
+  "vol": "10",
+  "pagine": "202-209"
+ },
+ "10.7326/0003-4819-55-1-33": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "factors of risk in the development of coronary heart disease six year follow up experience the framingham study 1961 kannel w b dawber t r kagan a revotskie n stokes j",
+  "registro": "Crossref",
+  "titolo": "Factors of Risk in the Development of Coronary Heart Disease—Six-Year Follow-up Experience: The Framingham Study",
+  "anni": [
+   1961,
+   1961,
+   1961
+  ],
+  "rivista": "Annals of Internal Medicine",
+  "vol": "55",
+  "pagine": "33-50"
  }
 }

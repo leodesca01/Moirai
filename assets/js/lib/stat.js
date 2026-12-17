@@ -102,6 +102,22 @@
   const codaT = (t, gl) => { const c = 0.5 * betaI(gl / (gl + t * t), gl / 2, 0.5); return t >= 0 ? c : 1 - c; }; // P(T > t)
   const pT = (t, gl) => 1 - codaT(t, gl);
   const p2T = (t, gl) => betaI(gl / (gl + t * t), gl / 2, 0.5); // due code
+  // quantile della t: partenza dalla normale (Cornish-Fisher), poi Newton sulla ripartizione
+  function qT(p, gl) {
+    if (p <= 0) return -Infinity;
+    if (p >= 1) return Infinity;
+    if (p === 0.5) return 0;
+    if (gl === 1) return Math.tan(Math.PI * (p - 0.5));
+    if (gl === 2) { const a = 2 * p - 1; return a * Math.sqrt(2 / (1 - a * a)); }
+    const z = qNorm(p);
+    let x = z + (z ** 3 + z) / (4 * gl) + (5 * z ** 5 + 16 * z ** 3 + 3 * z) / (96 * gl * gl);
+    for (let i = 0; i < 40; i++) {
+      const passo = (pT(x, gl) - p) / dT(x, gl);
+      x -= Math.max(-2, Math.min(2, passo));
+      if (Math.abs(passo) < 1e-12 * (1 + Math.abs(x))) break;
+    }
+    return x;
+  }
   const dT = (t, gl) => Math.exp(lgamma((gl + 1) / 2) - lgamma(gl / 2) - 0.5 * Math.log(gl * Math.PI) - ((gl + 1) / 2) * Math.log(1 + (t * t) / gl));
   const pChi2 = (x, gl) => gammaP(gl / 2, x / 2);
   const codaChi2 = (x, gl) => gammaQ(gl / 2, x / 2);
@@ -220,5 +236,5 @@
   }
   const betaCasuale = (r, a, b) => { const x = gammaCasuale(r, a), y = gammaCasuale(r, b); return x / (x + y); };
 
-  M.stat = { lgamma, lfatt, lscegli, gammaP, gammaQ, betaI, dNorm, pNorm, codaNorm, qNorm, dT, pT, codaT, p2T, dChi2, pChi2, codaChi2, pF, codaF, dBinom, pBinom, dPois, pPois, dIper, dBinNeg, dBeta, pBeta, fisher, chi2Tabella, chi2Adatta, somma, media, varianza, devst, quantile, mediana, correlazione, retta, tDue, istogramma, mescola, ricampiona, bh, gammaCasuale, betaCasuale };
+  M.stat = { lgamma, lfatt, lscegli, gammaP, gammaQ, betaI, dNorm, pNorm, codaNorm, qNorm, dT, pT, codaT, p2T, qT, dChi2, pChi2, codaChi2, pF, codaF, dBinom, pBinom, dPois, pPois, dIper, dBinNeg, dBeta, pBeta, fisher, chi2Tabella, chi2Adatta, somma, media, varianza, devst, quantile, mediana, correlazione, retta, tDue, istogramma, mescola, ricampiona, bh, gammaCasuale, betaCasuale };
 })();

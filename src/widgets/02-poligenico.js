@@ -44,9 +44,10 @@
 
   M.widget('02-poligenico', (el) => {
     let L = 1, p = 0.5, amb = 0, dominanza = false;
+    const stretto = (el.clientWidth || window.innerWidth) < 520;   // schermi stretti: meno unità in larghezza, scritte più grandi
     const scena = M.palco();
     const letture = M.letture([
-      { id: 'classi', etichetta: 'classi genotipiche' },
+      { id: 'classi', etichetta: 'classi possibili' },
       { id: 'h2', etichetta: 'quota additiva della varianza' },
       { id: 'gf', etichetta: 'correlazione genitore–figlio' },
       { id: 'fr', etichetta: 'correlazione tra fratelli' },
@@ -74,8 +75,8 @@
       yMax = Math.ceil(yMax * 1.08 * 10) / 10;
 
       const g = M.grafico({
-        w: 640, h: 400, m: { t: 18, r: 16, b: 46, l: 44 },
-        x: { dom: [-4, 4], etichetta: 'valore del carattere, in deviazioni standard dalla media', tacche: [-4, -3, -2, -1, 0, 1, 2, 3, 4], fmt: (v) => (v < 0 ? '−' : '') + Math.abs(v) },
+        w: stretto ? 420 : 640, h: stretto ? 340 : 400, m: { t: 18, r: 16, b: 46, l: stretto ? 36 : 44 },
+        x: { dom: [-4, 4], etichetta: stretto ? 'deviazioni standard dalla media' : 'valore del carattere, in deviazioni standard dalla media', tacche: [-4, -3, -2, -1, 0, 1, 2, 3, 4], fmt: (v) => (v < 0 ? '−' : '') + Math.abs(v) },
         y: { dom: [0, yMax], n: 4, fmt: (v) => num(v, 1) },
         titolo: 'Distribuzione del carattere',
       });
@@ -92,11 +93,13 @@
       const norm = [];
       for (let x = -4; x <= 4.0001; x += 0.05) norm.push([x, S.dNorm(x)]);
       g.linea(norm, { class: 'pg-norm' });
+      // legenda in alto a destra, misurata in unità del disegno dal bordo
+      const lx = g.w - g.m.r - 176;
       g.g.append(
-        s('line', { class: 'pg-norm', x1: g.X(1.75), x2: g.X(2.15), y1: 30, y2: 30 }), s('text', { class: 'pg-leg', x: g.X(2.25), y: 34, text: 'curva normale' }),
-        s('line', { class: 'pg-cl' + (amb === 0 ? ' sole' : ''), x1: g.X(1.75), x2: g.X(2.15), y1: 48, y2: 48 }), s('text', { class: 'pg-leg', x: g.X(2.25), y: 52, text: 'classi genotipiche' }),
+        s('line', { class: 'pg-norm', x1: lx, x2: lx + 26, y1: 30, y2: 30 }), s('text', { class: 'pg-leg', x: lx + 34, y: 34, text: 'curva normale' }),
+        s('line', { class: 'pg-cl' + (amb === 0 ? ' sole' : ''), x1: lx, x2: lx + 26, y1: 48, y2: 48 }), s('text', { class: 'pg-leg', x: lx + 34, y: 52, text: 'classi genotipiche' }),
       );
-      if (amb > 0) g.g.append(s('line', { class: 'pg-dens', x1: g.X(1.75), x2: g.X(2.15), y1: 66, y2: 66 }), s('text', { class: 'pg-leg', x: g.X(2.25), y: 70, text: 'carattere osservato' }));
+      if (amb > 0) g.g.append(s('line', { class: 'pg-dens', x1: lx, x2: lx + 26, y1: 66, y2: 66 }), s('text', { class: 'pg-leg', x: lx + 34, y: 70, text: 'carattere osservato' }));
       scena.replaceChildren(g.svg);
 
       // distanza dalla normale: massimo scarto tra le due funzioni di ripartizione

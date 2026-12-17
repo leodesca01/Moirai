@@ -194,6 +194,11 @@ export function trasforma(src, ctx) {
     .split(/\s+/)
     .filter(Boolean).length;
 
+  // la punteggiatura che segue una formula in riga non deve andare a capo da sola
+  h = h.replace(/\u0001(\d+)\u0001([.,;:!?)\u00bb]+)/g, (tutto, i, coda) => {
+    const f = serbatoio[Number(i)];
+    return f.startsWith('<div') ? tutto : `<span class="nb">${f}${coda}</span>`;
+  });
   h = h.replace(/\u0001(\d+)\u0001/g, (_, i) => serbatoio[Number(i)]);
   const residui = h.match(/<\/?(parte|stazione|esperti|nota|vetrina|fig|numeri|numero|citazione|cue|widget|margine)\b[^>]*>/);
   if (residui) avviso(`${dove}: etichetta non trasformata ${residui[0]}`);

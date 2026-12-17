@@ -9,7 +9,7 @@
 <p>Per l’uomo servono dati. Nel 1884 Galton offre premi a chi gli manda le misure della propria famiglia, e apre a Londra un laboratorio dove per tre pence chiunque si fa misurare.[[kevles1985]] Dalle schede ricava 205 coppie di genitori e i loro 928 figli adulti. Moltiplica per 1,08 le stature delle donne e confronta ogni figlio con la media dei due genitori, il «genitore medio».[[galton1886]]</p>
 
 <numeri>
-<numero v="205" u="coppie di genitori">Le famiglie delle schede.</numero>
+<numero v="205" u="coppie">Di genitori, dalle schede.</numero>
 <numero v="928" u="figli adulti">Confrontati con i genitori.</numero>
 <numero v="1,08" u="fattore">Per le stature femminili.</numero>
 <numero v="2/3" u="pendenza">La quota dello scarto che passa ai figli.</numero>
@@ -147,8 +147,8 @@
 <p>Una comodità, dunque. In un secolo è diventata una dogana per gli articoli scientifici: se ne occupa la {s:16|sala XVI}.</p>
 </stazione>
 
-<stazione id="randomizzazione" quando="1926–1935" fili="mis" titolo="Otto tazze di tè">
-<p>Un campo ha zone fertili e zone povere. Se le parcelle con il concime nuovo stanno tutte dalla parte buona, la resa migliore non prova niente. Dal 1926 Fisher propone di assegnare i trattamenti a sorte.[[fisher1935; box1978]] La {g:randomizzazione|randomizzazione} impedisce che un gradiente del terreno, o una preferenza di chi sperimenta, si confonda con il trattamento. E fornisce da sola la probabilità con cui leggere il risultato: se il trattamento non fa nulla, ogni assegnazione era ugualmente probabile, e basta contarle.</p>
+<stazione id="randomizzazione" quando="1925–1935" fili="mis" titolo="Otto tazze di tè">
+<p>Un campo ha zone fertili e zone povere. Se le parcelle con il concime nuovo stanno tutte dalla parte buona, la resa migliore non prova niente. Dalla metà degli anni Venti Fisher propone di assegnare i trattamenti a sorte.[[fisher1925; fisher1935]] La {g:randomizzazione|randomizzazione} impedisce che un gradiente del terreno, o una preferenza di chi sperimenta, si confonda con il trattamento. E fornisce da sola la probabilità con cui leggere il risultato: se il trattamento non fa nulla, ogni assegnazione era ugualmente probabile, e basta contarle.</p>
 
 <p>Per ridurre il rumore Fisher sorteggia dentro blocchi omogenei; con il {g:quadrato-latino|quadrato latino} tiene a bada due gradienti insieme.</p>
 
@@ -188,9 +188,9 @@
 <stazione id="neyman-pearson" quando="1928–1937" fili="mis" titolo="Due modi di sbagliare">
 <p>Fisher guarda un’ipotesi alla volta e chiede quanto i dati la contraddicano. A {p:pearson-egon|Egon Pearson}, figlio di Karl, non basta: per scegliere un test bisogna dire contro che cosa si prova. Ci lavora dal 1928 con il matematico polacco {p:neyman|Jerzy Neyman}.[[lehmann1993]]</p>
 
-<p>Le ipotesi sono due, e due gli errori. Respingere l’ipotesi di partenza quando è vera: primo tipo. Non respingerla quando è vera l’altra: secondo tipo. Fissata la probabilità del primo, \(\alpha\), il test migliore rende minima quella del secondo, \(\beta\), cioè massima la {g:potenza|potenza} \(1-\beta\). Nel 1933 dimostrano qual è: quello che decide in base al rapporto tra le verosimiglianze.[[neyman1933]]</p>
+<p>Le ipotesi sono due, e due gli errori. Respingere l’ipotesi di partenza quando è vera: primo tipo. Non respingerla quando è vera l’altra: secondo tipo. Fissata la probabilità \(\alpha\) del primo, il test migliore rende minima la probabilità \(\beta\) del secondo: ha cioè la massima {g:potenza|potenza}. Nel 1933 dimostrano qual è: quello che decide in base al rapporto tra le verosimiglianze.[[neyman1933]]</p>
 
-<fig src="02-errori" alt="Due curve a campana uguali affiancate lungo lo stesso asse: a sinistra la distribuzione della statistica se vale l’ipotesi nulla, a destra se vale l’alternativa. Una linea verticale segna la soglia di rifiuto. La piccola coda della curva di sinistra oltre la soglia è indicata come alfa, falso allarme o errore di primo tipo; la parte della curva di destra che resta prima della soglia è indicata come beta, effetto mancato o errore di secondo tipo; il resto della curva di destra è la potenza, uno meno beta.">Spostare la soglia scambia falsi allarmi con effetti mancati. Per ridurre entrambi bisogna misurare di più. Qui \(\alpha = 0{,}05\) e \(\beta = 0{,}12\).</fig>
+<fig src="02-errori" alt="Due curve a campana uguali affiancate lungo lo stesso asse: a sinistra la distribuzione della statistica se vale l’ipotesi nulla, a destra se vale l’alternativa. Una linea verticale segna la soglia di rifiuto. La piccola coda della curva di sinistra oltre la soglia è indicata come alfa, falso allarme o errore di primo tipo; la parte della curva di destra che resta prima della soglia è indicata come beta, effetto mancato o errore di secondo tipo; il resto della curva di destra è la potenza, uno meno beta.">Spostare la soglia scambia falsi allarmi con effetti mancati. Per ridurre entrambi bisogna misurare di più. Nel disegno \(\alpha\) vale 0,05 e \(\beta\) vale 0,12; la potenza è 0,88.</fig>
 
 <p>Ne viene una regola che Fisher non aveva: chi sa quale differenza cerca e quali rischi accetta può calcolare prima quante osservazioni servono. Le sperimentazioni cliniche della {s:6|sala VI} si progettano così. Nel 1937 Neyman aggiunge gli {g:intervallo-di-confidenza|intervalli di confidenza}: una procedura che, ripetuta, racchiude il valore vero in una quota fissata dei casi.[[neyman1937]]</p>
 

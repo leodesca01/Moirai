@@ -105,6 +105,7 @@
       { id: 'd', etichetta: 'cambiati dalle modifiche' },
       { id: 'f', etichetta: 'cornice di lettura' },
     ]);
+    const etN = let_.el.querySelector('.w-lettura span');
     const esito = h('p', { class: 'tr-esito', 'aria-live': 'polite' });
 
     const ingresso = M.campo({
@@ -189,7 +190,8 @@
       prot.replaceChildren('Proteina, una lettera per amminoacido: ', h('b', { text: lettere.join('') || '–' }));
       const ins = stato.mod.filter((x) => x.tipo === '+').length, tol = stato.mod.filter((x) => x.tipo === '-').length;
       const netto = (((ins - tol) % 3) + 3) % 3;
-      let_.imposta('n', m.stop ? num(m.prima) : `${num(m.prima)}, nessuno stop`);
+      let_.imposta('n', num(m.prima));
+      etN.textContent = m.stop ? 'amminoacidi prima dello stop' : 'amminoacidi, nessuno stop';
       let_.imposta('d', haMod ? num(m.diversi) : '–');
       let_.imposta('f', !(ins + tol) ? 'intatta' : netto === 0 ? 'tornata in fase' : `scivolata di ${netto}`);
       esito.innerHTML = racconto(o, m, netto, ins + tol, stato.mod.length - ins - tol);

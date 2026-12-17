@@ -546,3 +546,6 @@ table.tab{border-collapse:collapse;font-size:15.5px;line-height:1.35;width:100%}
 .filo-segui:hover{color:var(--ink)}
 
 @media print{.testata,.piede,.passaggio .pas-nav,.cr-filtri,.leve{display:none}.band{padding:18px 0}.exp:not([open])>.exp-b{display:block}body{background:#fff}}
+
+/* formula in riga con la punteggiatura che la segue: non si spezzano */
+.nb{white-space:nowrap}

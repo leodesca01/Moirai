@@ -49,6 +49,10 @@
     const stato = { modo: 'mono', n: 100, seme: 1865, conti: null, cento: [] };
     const palco = h('div', { style: { padding: '12px 10px 4px' } });
     const classi = h('div', { class: 'or-classi' });
+    // Il disegno prende la larghezza vera del riquadro: sul telefono i caratteri non rimpiccioliscono.
+    let larga = 0;
+    const larghezza = () => { const w = Math.floor(palco.clientWidth - 20); return w >= 260 ? Math.min(600, w) : 600; };
+    const segui = (ridisegna) => { if (window.ResizeObserver) new ResizeObserver(() => { if (Math.abs(larghezza() - larga) >= 8) ridisegna(); }).observe(palco); };
     const esito = h('p', { class: 'or-esito', 'aria-live': 'polite' });
     const let_ = M.letture([
       { id: 'rap', etichetta: 'rapporto' },
@@ -70,8 +74,9 @@
 
     function disegna() {
       const m = MODI[stato.modo];
+      larga = larghezza();
       const g = M.grafico({
-        w: 600, h: 350, m: { t: 22, r: 16, b: 46, l: 44 },
+        w: larga, h: larga < 480 ? 290 : 350, m: { t: 22, r: 26, b: 46, l: 44 },
         x: { dom: [10, 10000], log: true, etichetta: 'semi contati', fmt: (v) => num(v) },
         y: { dom: [0, m.ymax], etichetta: `% di semi ${m.rec}`, n: 5 },
       });
@@ -87,7 +92,7 @@
       const bordo = [...su, ...giu.reverse()].map((p, i) => `${i ? 'L' : 'M'}${g.X(p[0]).toFixed(1)} ${g.Y(p[1]).toFixed(1)}`).join('') + 'Z';
       g.g.append(s('path', { d: bordo, class: 'or-fascia' }));
       g.linea([[10, 100 * m.p], [10000, 100 * m.p]], { class: 'or-attesa', stroke: null, 'stroke-width': null });
-      g.g.append(s('text', { x: g.X(10000) - 4, y: g.Y(100 * m.p) - 7, 'text-anchor': 'end', text: stato.modo === 'mono' ? 'attesa: 25%' : 'attesa: 6,25%' }));
+      g.g.append(s('text', { x: g.X(10000) - 4, y: g.Y(100 * m.p) - 16, 'text-anchor': 'end', text: stato.modo === 'mono' ? 'attesa: 25%' : 'attesa: 6,25%' }));
       // i raccolti simulati
       for (const [n, k] of stato.cento) g.g.append(s('circle', { cx: g.X(n).toFixed(1), cy: g.Y(Math.min(m.ymax, (100 * k) / n)).toFixed(1), r: 2.6, class: 'or-c' }));
       // i conteggi di Mendel
@@ -143,7 +148,7 @@
         if (M.stat.chi2Adatta(c, m.att.map((a) => a * stato.n)).p < 0.05) fuori++;
         stato.conti = c;
       }
-      aggiorna(`Cento raccolti da ${num(stato.n)} semi: i ${m.rec} vanno dal <b>${num(100 * min, 1)}%</b> al <b>${num(100 * max, 1)}%</b>. In ${fuori} casi su cento il chi quadrato darebbe l’allarme (p sotto 0,05), anche se qui la legge è vera per costruzione.`);
+      aggiorna(`Cento raccolti da ${num(stato.n)} semi: la quota dei ${m.rec} oscilla tra <b>${num(100 * min, 1)}%</b> e <b>${num(100 * max, 1)}%</b>. In ${fuori} casi su cento il chi quadrato darebbe l’allarme (p sotto 0,05), anche se qui la legge è vera per costruzione.`);
     }
 
     const semi = M.cursore({
@@ -171,5 +176,6 @@
     );
     stato.conti = raccolto(M.rng(stato.seme), stato.n, stato.modo);
     aggiorna();
+    segui(disegna);
   });
 })();

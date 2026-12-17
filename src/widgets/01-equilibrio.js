@@ -18,6 +18,7 @@
 .eq-guida{stroke:var(--w-fg2);stroke-width:1;stroke-dasharray:3 4}
 .eq-esito{font-size:16px;line-height:1.45;margin:0}
 .eq-esito b{color:var(--w-acc)}
+.eq-let .w-lettura span{text-transform:none;letter-spacing:.02em}
 `);
 
   const forma = (tipo, x, y, r) =>
@@ -26,21 +27,27 @@
     : s('path', { d: `M${x} ${y - r * 1.25}L${x + r * 1.15} ${y + r * 0.85}L${x - r * 1.15} ${y + r * 0.85}Z` });
 
   M.widget('01-equilibrio', (el) => {
-    const stato = { P0: 0.5, H0: 0, P: 0.5, H: 0, gen: 0, sel: 'no' };
+    const stato = { P0: 0.6, H0: 0, P: 0.6, H: 0, gen: 0, sel: 'no' };
     const palco = h('div', { style: { padding: '12px 10px 4px' } });
     const esito = h('p', { class: 'eq-esito', 'aria-live': 'polite' });
+    // Il disegno prende la larghezza vera del riquadro: sul telefono i caratteri non rimpiccioliscono.
+    let larga = 0;
+    const larghezza = () => { const w = Math.floor(palco.clientWidth - 20); return w >= 260 ? Math.min(600, w) : 600; };
+    const segui = (ridisegna) => { if (window.ResizeObserver) new ResizeObserver(() => { if (Math.abs(larghezza() - larga) >= 8) ridisegna(); }).observe(palco); };
     const let_ = M.letture([
       { id: 'q', etichetta: 'frequenza di a' },
       { id: 'H', etichetta: 'portatori Aa' },
-      { id: 'Q', etichetta: 'aa' },
+      { id: 'Q', etichetta: 'omozigoti aa' },
       { id: 'nasc', etichetta: 'copie di a nei portatori' },
     ]);
+    let_.el.classList.add('eq-let'); // le etichette restano in minuscolo: «a» e «A» sono due alleli diversi
     const perc = (x) => `${num(100 * x, 100 * x < 10 && x > 0 ? 1 : 0)}%`;
 
     function disegna() {
       const { P, H } = stato, Q = Math.max(0, 1 - P - H), q = Q + H / 2;
+      larga = larghezza();
       const g = M.grafico({
-        w: 600, h: 340, m: { t: 22, r: 18, b: 46, l: 44 },
+        w: larga, h: larga < 480 ? 290 : 340, m: { t: 22, r: 18, b: 46, l: 44 },
         x: { dom: [0, 1], etichetta: 'frequenza dell’allele a', fmt: (v) => num(v, 1), n: 5 },
         y: { dom: [0, 1], etichetta: 'frequenza dei genotipi', fmt: (v) => num(v, 1), n: 5 },
       });
@@ -107,12 +114,12 @@
       daCapo();
     }
 
-    const cAA = M.cursore({ etichetta: 'AA all’inizio', min: 0, max: 100, passo: 1, valore: 50, formato: (v) => `${num(v)}%`,
+    const cAA = M.cursore({ etichetta: 'AA all’inizio', min: 0, max: 100, passo: 1, valore: 60, formato: (v) => `${num(v)}%`,
       su: (v) => { const H = Math.min(stato.H0, 1 - v / 100); componi(v / 100, H); } });
     const cAa = M.cursore({ etichetta: 'Aa all’inizio', min: 0, max: 100, passo: 1, valore: 0, formato: (v) => `${num(v)}%`,
       su: (v) => { const P = Math.min(stato.P0, 1 - v / 100); componi(P, v / 100); } });
     const esempi = h('div', { class: 'w-seg', role: 'group', 'aria-label': 'Popolazioni di esempio' },
-      [['Metà AA, metà aa', 0.5, 0], ['Dominante raro', 0, 0.02], ['Recessivo raro', 0.81, 0.18]].map(([t, P, H]) => h('button', { type: 'button', text: t, on: { click: () => componi(P, H) } })));
+      [['Due linee pure', 0.6, 0], ['Dominante raro', 0, 0.02], ['Recessivo raro', 0.81, 0.18]].map(([t, P, H]) => h('button', { type: 'button', text: t, on: { click: () => componi(P, H) } })));
     const sel = M.scelta({
       etichetta: 'Selezione',
       valore: 'no',
@@ -131,5 +138,6 @@
       )
     );
     aggiorna();
+    segui(disegna);
   });
 })();
