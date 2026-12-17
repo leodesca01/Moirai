@@ -40,8 +40,8 @@
     const pti = (f) => Array.from({ length: 201 }, (_, i) => { const l = i / 200; return [l, 100 * f(l)]; });
     g.linea(pti((l) => pois(1, l)), { stroke: 'var(--calc-l)', 'stroke-width': 2.5 });
     g.linea(pti(multi), { stroke: 'var(--w-acc)', 'stroke-width': 2.5 });
-    const etiA = s('text', { class: 'w-txt', x: g.X(0.98), y: g.Y(100 * pois(1, 0.98)) - 8, 'text-anchor': 'end', fill: 'var(--calc-l)', text: 'gocce con una cellula' });
-    const etiB = s('text', { class: 'w-txt', x: g.X(0.98), y: g.Y(100 * multi(0.98)) - 8, 'text-anchor': 'end', fill: 'var(--w-acc)', text: 'multipletti tra le gocce piene' });
+    const etiA = s('text', { class: 'w-txt', x: g.X(0.4), y: g.Y(100 * pois(1, 0.4)) - 12, 'text-anchor': 'middle', fill: 'var(--calc-l)', text: 'gocce con una cellula' });
+    const etiB = s('text', { class: 'w-txt', x: g.X(0.72), y: g.Y(100 * multi(0.72)) + 26, 'text-anchor': 'middle', fill: 'var(--w-acc)', text: 'multipletti tra le gocce piene' });
     const guida = s('line', { y1: g.Y(0), y2: g.Y(50), stroke: 'var(--w-fg)', 'stroke-width': 1, 'stroke-dasharray': '4 4' });
     const pA = s('circle', { r: 5, fill: 'var(--calc-l)' });
     const pB = s('circle', { r: 5, fill: 'var(--w-acc)' });

@@ -16,7 +16,7 @@
 .pp-esito{font-size:16px;line-height:1.45;margin:0}
 .pp-esito b{color:var(--w-acc)}
 .pp-due{display:grid;gap:12px}
-.pp-leg{font-size:14px;margin:4px 0 0}
+.pp-leg{font-size:14px;margin:4px 0 10px}
 .pp-leg i{display:inline-block;width:18px;height:3px;vertical-align:4px;margin:0 6px 0 0}
 .pp-leg span{margin-right:16px;white-space:nowrap}
 `);
@@ -52,9 +52,9 @@
     const esito = h('p', { class: 'pp-esito', 'aria-live': 'polite' });
     const let_ = M.letture([
       { id: 'auc', etichetta: 'AUC: probabilità che un malato abbia un punteggio più alto di un sano' },
-      { id: 'alto', etichetta: 'rischio nel 10% con il punteggio più alto' },
-      { id: 'basso', etichetta: 'rischio nel 10% con il punteggio più basso' },
+      { id: 'alto', etichetta: 'quante volte la media è il rischio nel 10% più alto' },
       { id: 'quota', etichetta: 'malati che cadono nel 10% più alto' },
+      { id: 'basso', etichetta: 'rischio nel 10% con il punteggio più basso' },
     ]);
     const pc = (x) => `${num(100 * x, x < 0.01 ? 2 : 1)}%`;
 
@@ -90,11 +90,11 @@
       box2.replaceChildren(g2.svg);
 
       let_.imposta('auc', num(R.auc, 2));
-      let_.imposta('alto', `${pc(R.rAlto)} (${num(R.rAlto / R.K, 1)} volte la media)`);
+      let_.imposta('alto', `${num(R.rAlto / R.K, 1)} ×`);
       let_.imposta('basso', pc(R.rBasso));
       let_.imposta('quota', pc(R.quotaAlto));
       const fuori = Math.round(10 * (1 - R.quotaAlto));
-      esito.innerHTML = `Il 10% con il punteggio più alto ha un rischio <b>${num(R.rAlto / R.K, 1)} volte</b> la media, ma contiene solo il ${pc(R.quotaAlto)} dei malati: <b>${fuori} malati su 10</b> hanno un punteggio sotto quella soglia.${stato.pop === 'altra' ? ` Nell’altra popolazione il punteggio spiega solo il ${num(100 * r2, 1)}% della varianza.` : ''}`;
+      esito.innerHTML = `Il 10% con il punteggio più alto ha un rischio del ${pc(R.rAlto)}, <b>${num(R.rAlto / R.K, 1)} volte</b> la media, ma contiene solo il ${pc(R.quotaAlto)} dei malati: <b>${fuori} malati su 10</b> hanno un punteggio sotto quella soglia.${stato.pop === 'altra' ? ` Nell’altra popolazione il punteggio spiega solo il ${num(100 * r2, 1)}% della varianza.` : ''}`;
     }
     // media del punteggio nei malati: ∫ s f_casi(s) ds
     function mediaCasi(R) { let t = 0; for (let i = 0; i < N; i++) t += griglia[i] * R.fCasi[i] * DS; return t; }
@@ -103,7 +103,7 @@
     const sK = M.scelta({ etichetta: 'Quanto è comune la malattia', valore: stato.K, opzioni: [0.01, 0.05, 0.1, 0.2].map((v) => ({ v, t: `${num(100 * v)}%` })), su: (v) => { stato.K = v; aggiorna(); } });
     const sP = M.scelta({ etichetta: 'Dove si usa il punteggio', valore: stato.pop, opzioni: [{ v: 'stessa', t: 'Popolazione di origine' }, { v: 'altra', t: 'Altra ascendenza' }], su: (v) => { stato.pop = v; aggiorna(); } });
     const pronti = [{ v: 0.05, t: '5%' }, { v: 0.1, t: '10%' }, { v: 0.2, t: '20%' }];
-    const sPronti = M.scelta({ etichetta: 'Casi pronti per la varianza spiegata', valore: stato.r2, opzioni: pronti, su: (v) => { stato.r2 = v; nR.valore = v; aggiorna(); } });
+    const sPronti = M.scelta({ etichetta: 'Varianza spiegata: tre casi tipici', valore: stato.r2, opzioni: pronti, su: (v) => { stato.r2 = v; nR.valore = v; aggiorna(); } });
 
     el.append(
       M.due(

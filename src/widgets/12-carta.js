@@ -22,7 +22,8 @@
 .ca-svg .p3,.ca-leg .p3{fill:none;stroke:var(--w-fg);stroke-width:1.4}
 .ca-svg .pt{transition:transform .35s ease}
 .ca-leg{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:14px;margin:6px 0 0;padding:0;list-style:none}
-.ca-leg svg{width:14px;height:14px;vertical-align:-2px;margin-right:5px}
+.ca-leg li{white-space:nowrap}
+.ca-leg svg{display:inline-block;width:14px;height:14px;vertical-align:-2px;margin-right:5px}
 .ca-esito{font-size:16px;line-height:1.45;margin:0}
 .ca-esito b{color:var(--w-acc)}
 @media (prefers-reduced-motion:reduce){.ca-svg .pt{transition:none}}
@@ -153,7 +154,7 @@
 
     const esito = h('p', { class: 'ca-esito', 'aria-live': 'polite' });
     const let_ = M.letture([
-      { id: 'soglia', etichetta: 'F_ST·√(n·m): sopra 1 la struttura è visibile' },
+      { id: 'soglia', etichetta: 'Fₛₜ·√(n·m): sopra 1 la struttura è visibile' },
       { id: 'lam', etichetta: 'primo autovalore / bordo del rumore' },
       { id: 'var', etichetta: 'varianza spiegata da PC1 e PC2' },
     ]);
@@ -195,7 +196,7 @@
 
     let attesa = 0;
     const programma = (rig) => { if (rig) { aggiorna(true); return; } if (attesa) return; attesa = requestAnimationFrame(() => { attesa = 0; aggiorna(false); }); };
-    const sF = M.scelta({ etichetta: 'Distanza genetica F_ST', valore: stato.fst, opzioni: [0.001, 0.005, 0.01, 0.05].map((v) => ({ v, t: num(v, 3) })), su: (v) => { stato.fst = v; programma(true); } });
+    const sF = M.scelta({ etichetta: 'Distanza genetica Fₛₜ', valore: stato.fst, opzioni: [0.001, 0.005, 0.01, 0.05].map((v) => ({ v, t: num(v, 3) })), su: (v) => { stato.fst = v; programma(true); } });
     const nM = M.cursore({ etichetta: 'SNP usati', min: 1.7, max: 3.7, passo: 0.01, valore: stato.logm, formato: (v) => num(Math.min(MMAX, Math.round(10 ** v))), su: (v) => { stato.logm = v; programma(false); } });
     const sMix = M.scelta({ etichetta: 'Quarta popolazione', valore: 'no', opzioni: [{ v: 'no', t: 'Nessuna' }, { v: 'si', t: 'Mescolata, da A e B' }], su: (v) => { stato.mescola = v === 'si'; programma(true); } });
     const nuovo = M.bottone('Nuova estrazione', () => { stato.seme++; programma(true); }, { pieno: true });

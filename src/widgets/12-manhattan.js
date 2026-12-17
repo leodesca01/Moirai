@@ -20,7 +20,7 @@
   const NSNP = 30000, NCAUS = 400, RAGGIO = 6, QMEDIA = 5e-4, TAU2 = 0.002 * 0.1 * 0.1 / 2;
   const SOGLIA = -Math.log10(5e-8);
   const W = 640, HM = 270;
-  const ML = 46, MR = 10, MT = 14, MB = 34;
+  const ML = 46, MR = 10, MT = 26, MB = 34;
 
   // numero di persone arrotondato a due cifre significative
   const tondo = (lg) => { const v = 10 ** lg, p = 10 ** (Math.floor(Math.log10(v)) - 1); return Math.min(500000, Math.round(v / p) * p); };
@@ -159,12 +159,14 @@
       // numeri dei cromosomi
       ctx.fillStyle = fg; ctx.textAlign = 'center'; ctx.textBaseline = 'top';
       for (let k = 0; k < 22; k++) {
-        if (zoom > 1.25 && k >= 12 && k % 2) continue;
         const a = inizio[k] / tot, b = (inizio[k] + LUNG[k]) / tot;
+        // le etichette dei cromosomi corti si saltano a fila alterna, se non c'è posto
+        const largo = (b - a) * (1 - 21 * SPAZIO) * (W - ML - MR) / zoom;
+        if (largo < 13 && k % 2 === 1) continue;
         const t = ((a + b) / 2) * (1 - 21 * SPAZIO) + k * SPAZIO;
         ctx.fillText(String(k + 1), X(t), HM - MB + 12);
       }
-      if (R.y.some((v) => v > ymax)) { ctx.textAlign = 'left'; ctx.textBaseline = 'top'; ctx.fillText(`(tagliato a ${ymax})`, ML + 4, 2); }
+      if (R.y.some((v) => v > ymax)) { ctx.fillStyle = fg; ctx.textAlign = 'right'; ctx.textBaseline = 'top'; ctx.fillText(`valori oltre ${ymax} disegnati a ${ymax}`, W - MR, 0); }
       canvas.setAttribute('aria-label', `Grafico Manhattan di 30.000 SNP con ${num(R.n)} persone: ${R.trovati} regioni causali su 400 sopra la soglia, ${R.falsi} SNP sopra la soglia lontani da ogni regione causale.`);
     }
 
@@ -208,7 +210,7 @@
 
     el.append(
       M.due(
-        h('div', {}, M.palco(canvas, qqBox), h('p', { class: 'w-dida', html: 'In alto il grafico Manhattan: 30.000 SNP in ordine lungo i 22 cromosomi; in arancio quelli sopra la soglia. Sotto l’asse, le 400 regioni causali: più alte quelle trovate. In basso il grafico quantile-quantile: senza effetti né distorsioni la curva starebbe sul tratteggio.' })),
+        h('div', {}, M.palco(canvas, qqBox), h('p', { class: 'w-dida', html: 'In alto il grafico Manhattan: 30.000 SNP in ordine lungo i 22 cromosomi; più grandi e nel colore dell’accento quelli sopra la soglia. Sotto l’asse, le 400 regioni causali: più alte quelle trovate. In basso il grafico quantile-quantile: senza effetti né distorsioni la curva starebbe sul tratteggio.' })),
         M.pannello(nN.el, sStr.el, sCor.el, nuovo, let_.el, esito)
       ),
       M.nota('Simulazione: le statistiche di test sono estratte direttamente dal modello, senza simulare i genomi. 400 regioni causali spiegano in tutto il 20% della varianza del carattere. Con due popolazioni, F<sub>ST</sub> = 0,002 e una differenza non genetica di 0,1 deviazioni standard nella media. Le correzioni sono applicate alle statistiche simulate.')

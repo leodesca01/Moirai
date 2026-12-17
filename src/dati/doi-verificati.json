@@ -415,6 +415,22 @@
   "vol": "19",
   "pagine": "1057-1070"
  },
+ "10.1007/s12064-012-0162-3": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "measurement of mrna abundance using rna seq data rpkm measure is inconsistent among samples 2012 wagner g p kin k lynch v j",
+  "registro": "Crossref",
+  "titolo": "Measurement of mRNA abundance using RNA-seq data: RPKM measure is inconsistent among samples",
+  "anni": [
+   2012,
+   2012,
+   2012,
+   2012
+  ],
+  "rivista": "Theory in Biosciences",
+  "vol": "131",
+  "pagine": "281-285"
+ },
  "10.1016/0003-2697(81)90281-5": {
   "ok": true,
   "data": "2026-12-17",
@@ -1328,6 +1344,21 @@
   "rivista": "The Lancet",
   "vol": "327",
   "pagine": "507-508"
+ },
+ "10.1016/s0140-6736(97)02174-0": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "presence of fetal dna in maternal plasma and serum 1997 lo y m d corbetta n chamberlain p f et al",
+  "registro": "Crossref",
+  "titolo": "Presence of fetal DNA in maternal plasma and serum",
+  "anni": [
+   1997,
+   1997,
+   1997
+  ],
+  "rivista": "The Lancet",
+  "vol": "350",
+  "pagine": "485-487"
  },
  "10.1017/s0021859600003592": {
   "ok": true,
@@ -2262,6 +2293,38 @@
   "vol": "455",
   "pagine": "290-291"
  },
+ "10.1038/478440a": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "fetal gene screening comes to market 2011 check hayden e",
+  "registro": "Crossref",
+  "titolo": "Fetal gene screening comes to market",
+  "anni": [
+   2011,
+   2011,
+   2011,
+   2011
+  ],
+  "rivista": "Nature",
+  "vol": "478",
+  "pagine": "440-440"
+ },
+ "10.1038/500141a": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "biospecimen policy family matters 2013 hudson k l collins f s",
+  "registro": "Crossref",
+  "titolo": "Family matters",
+  "anni": [
+   2013,
+   2013,
+   2013,
+   2013
+  ],
+  "rivista": "Nature",
+  "vol": "500",
+  "pagine": "141-142"
+ },
  "10.1038/514550a": {
   "ok": true,
   "data": "2026-12-17",
@@ -2446,6 +2509,22 @@
   "vol": "431",
   "pagine": "931-945"
  },
+ "10.1038/nature03959": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "genome sequencing in microfabricated high density picolitre reactors 2005 margulies m egholm m altman w e et al",
+  "registro": "Crossref",
+  "titolo": "Genome sequencing in microfabricated high-density picolitre reactors",
+  "anni": [
+   2005,
+   2005,
+   2005,
+   2005
+  ],
+  "rivista": "Nature",
+  "vol": "437",
+  "pagine": "376-380"
+ },
  "10.1038/nature04226": {
   "ok": true,
   "data": "2026-12-17",
@@ -2506,6 +2585,21 @@
   "vol": "449",
   "pagine": "851-861"
  },
+ "10.1038/nature06884": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "the complete genome of an individual by massively parallel dna sequencing 2008 wheeler d a srinivasan m egholm m et al",
+  "registro": "Crossref",
+  "titolo": "The complete genome of an individual by massively parallel DNA sequencing",
+  "anni": [
+   2008,
+   2008,
+   2008
+  ],
+  "rivista": "Nature",
+  "vol": "452",
+  "pagine": "872-876"
+ },
  "10.1038/nature07331": {
   "ok": true,
   "data": "2026-12-17",
@@ -2521,6 +2615,51 @@
   "rivista": "Nature",
   "vol": "456",
   "pagine": "98-101"
+ },
+ "10.1038/nature07484": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "the diploid genome sequence of an asian individual 2008 wang j wang w li r et al",
+  "registro": "Crossref",
+  "titolo": "The diploid genome sequence of an Asian individual",
+  "anni": [
+   2008,
+   2008,
+   2008
+  ],
+  "rivista": "Nature",
+  "vol": "456",
+  "pagine": "60-65"
+ },
+ "10.1038/nature07485": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "dna sequencing of a cytogenetically normal acute myeloid leukaemia genome 2008 ley t j mardis e r ding l et al",
+  "registro": "Crossref",
+  "titolo": "DNA sequencing of a cytogenetically normal acute myeloid leukaemia genome",
+  "anni": [
+   2008,
+   2008,
+   2008
+  ],
+  "rivista": "Nature",
+  "vol": "456",
+  "pagine": "66-72"
+ },
+ "10.1038/nature07517": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "accurate whole human genome sequencing using reversible terminator chemistry 2008 bentley d r balasubramanian s swerdlow h p et al",
+  "registro": "Crossref",
+  "titolo": "Accurate whole human genome sequencing using reversible terminator chemistry",
+  "anni": [
+   2008,
+   2008,
+   2008
+  ],
+  "rivista": "Nature",
+  "vol": "456",
+  "pagine": "53-59"
  },
  "10.1038/nature07935": {
   "ok": true,
@@ -2554,6 +2693,22 @@
   "vol": "460",
   "pagine": "748-752"
  },
+ "10.1038/nature08250": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "targeted capture and massively parallel sequencing of 12 human exomes 2009 ng s b turner e h robertson p d et al",
+  "registro": "Crossref",
+  "titolo": "Targeted capture and massively parallel sequencing of 12 human exomes",
+  "anni": [
+   2009,
+   2009,
+   2009,
+   2009
+  ],
+  "rivista": "Nature",
+  "vol": "461",
+  "pagine": "272-276"
+ },
  "10.1038/nature08494": {
   "ok": true,
   "data": "2026-12-17",
@@ -2568,6 +2723,37 @@
   "rivista": "Nature",
   "vol": "461",
   "pagine": "747-753"
+ },
+ "10.1038/nature08696": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "the sequence and de novo assembly of the giant panda genome 2010 li r fan w tian g et al",
+  "registro": "Crossref",
+  "titolo": "The sequence and de novo assembly of the giant panda genome",
+  "anni": [
+   2010,
+   2009,
+   2009,
+   2009
+  ],
+  "rivista": "Nature",
+  "vol": "463",
+  "pagine": "311-317"
+ },
+ "10.1038/nature08821": {
+  "ok": false,
+  "data": "2026-12-17",
+  "firma": "a human gut microbial gene catalogue established by metagenomic sequencing 2010 qin j li r raes j et al",
+  "registro": "Crossref",
+  "titolo": "A human gut microbial gene catalogue established by metagenomic sequencing",
+  "anni": [
+   2010,
+   2010,
+   2010
+  ],
+  "rivista": "Nature",
+  "vol": "464",
+  "pagine": "59-65"
  },
  "10.1038/nature09710": {
   "ok": true,
@@ -2584,6 +2770,38 @@
   "rivista": "Nature",
   "vol": "468",
   "pagine": "1053-1060"
+ },
+ "10.1038/nature11234": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "structure function and diversity of the healthy human microbiome 2012 the human microbiome project consortium",
+  "registro": "Crossref",
+  "titolo": "Structure, function and diversity of the healthy human microbiome",
+  "anni": [
+   2012,
+   2012,
+   2012,
+   2012
+  ],
+  "rivista": "Nature",
+  "vol": "486",
+  "pagine": "207-214"
+ },
+ "10.1038/nature11247": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "an integrated encyclopedia of dna elements in the human genome 2012 the encode project consortium",
+  "registro": "Crossref",
+  "titolo": "An integrated encyclopedia of DNA elements in the human genome",
+  "anni": [
+   2012,
+   2012,
+   2012,
+   2012
+  ],
+  "rivista": "Nature",
+  "vol": "489",
+  "pagine": "57-74"
  },
  "10.1038/nature12517": {
   "ok": true,
@@ -2681,6 +2899,22 @@
   "vol": "526",
   "pagine": "68-74"
  },
+ "10.1038/nature16996": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "real time portable genome sequencing for ebola surveillance 2016 quick j loman n j duraffour s et al",
+  "registro": "Crossref",
+  "titolo": "Real-time, portable genome sequencing for Ebola surveillance",
+  "anni": [
+   2016,
+   2016,
+   2016,
+   2016
+  ],
+  "rivista": "Nature",
+  "vol": "530",
+  "pagine": "228-232"
+ },
  "10.1038/nature19057": {
   "ok": true,
   "data": "2026-12-17",
@@ -2712,6 +2946,22 @@
   "rivista": "Nature",
   "vol": "417",
   "pagine": "399-403"
+ },
+ "10.1038/nbt.1621": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "transcript assembly and quantification by rna seq reveals unannotated transcripts and isoform switching during cell differentiation 2010 trapnell c williams b a pertea g et al",
+  "registro": "Crossref",
+  "titolo": "Transcript assembly and quantification by RNA-Seq reveals unannotated transcripts and isoform switching during cell differentiation",
+  "anni": [
+   2010,
+   2010,
+   2010,
+   2010
+  ],
+  "rivista": "Nature Biotechnology",
+  "vol": "28",
+  "pagine": "511-515"
  },
  "10.1038/nbt.2282": {
   "ok": true,
@@ -2776,6 +3026,54 @@
   "rivista": "Nature Biotechnology",
   "vol": "33",
   "pagine": "495-502"
+ },
+ "10.1038/nbt.3423": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "three decades of nanopore sequencing 2016 deamer d akeson m branton d",
+  "registro": "Crossref",
+  "titolo": "Three decades of nanopore sequencing",
+  "anni": [
+   2016,
+   2016,
+   2016,
+   2016
+  ],
+  "rivista": "Nature Biotechnology",
+  "vol": "34",
+  "pagine": "518-524"
+ },
+ "10.1038/nbt.3519": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "near optimal probabilistic rna seq quantification 2016 bray n l pimentel h melsted p pachter l",
+  "registro": "Crossref",
+  "titolo": "Near-optimal probabilistic RNA-seq quantification",
+  "anni": [
+   2016,
+   2016,
+   2016,
+   2016
+  ],
+  "rivista": "Nature Biotechnology",
+  "vol": "34",
+  "pagine": "525-527"
+ },
+ "10.1038/nbt.3820": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "nextflow enables reproducible computational workflows 2017 di tommaso p chatzou m floden e w et al",
+  "registro": "Crossref",
+  "titolo": "Nextflow enables reproducible computational workflows",
+  "anni": [
+   2017,
+   2017,
+   2017,
+   2017
+  ],
+  "rivista": "Nature Biotechnology",
+  "vol": "35",
+  "pagine": "316-319"
  },
  "10.1038/nbt.4091": {
   "ok": true,
@@ -2886,6 +3184,22 @@
   "vol": "48",
   "pagine": "1279-1283"
  },
+ "10.1038/ng.499": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "exome sequencing identifies the cause of a mendelian disorder 2010 ng s b buckingham k j lee c et al",
+  "registro": "Crossref",
+  "titolo": "Exome sequencing identifies the cause of a mendelian disorder",
+  "anni": [
+   2010,
+   2009,
+   2009,
+   2009
+  ],
+  "rivista": "Nature Genetics",
+  "vol": "42",
+  "pagine": "30-35"
+ },
  "10.1038/ng.608": {
   "ok": true,
   "data": "2026-12-17",
@@ -2901,6 +3215,22 @@
   "rivista": "Nature Genetics",
   "vol": "42",
   "pagine": "565-569"
+ },
+ "10.1038/ng.806": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "a framework for variation discovery and genotyping using next generation dna sequencing data 2011 depristo m a banks e poplin r et al",
+  "registro": "Crossref",
+  "titolo": "A framework for variation discovery and genotyping using next-generation DNA sequencing data",
+  "anni": [
+   2011,
+   2011,
+   2011,
+   2011
+  ],
+  "rivista": "Nature Genetics",
+  "vol": "43",
+  "pagine": "491-498"
  },
  "10.1038/ng1047": {
   "ok": true,
@@ -2981,6 +3311,22 @@
   "vol": "39",
   "pagine": "906-913"
  },
+ "10.1038/nmeth.1226": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "mapping and quantifying mammalian transcriptomes by rna seq 2008 mortazavi a williams b a mccue k schaeffer l wold b",
+  "registro": "Crossref",
+  "titolo": "Mapping and quantifying mammalian transcriptomes by RNA-Seq",
+  "anni": [
+   2008,
+   2008,
+   2008,
+   2008
+  ],
+  "rivista": "Nature Methods",
+  "vol": "5",
+  "pagine": "621-628"
+ },
  "10.1038/nmeth.1315": {
   "ok": true,
   "data": "2026-12-17",
@@ -3029,6 +3375,22 @@
   "vol": "10",
   "pagine": "1096-1098"
  },
+ "10.1038/nmeth.2688": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "transposition of native chromatin for fast and sensitive epigenomic profiling of open chromatin dna binding proteins and nucleosome position 2013 buenrostro j d giresi p g zaba l c chang h y greenleaf",
+  "registro": "Crossref",
+  "titolo": "Transposition of native chromatin for fast and sensitive epigenomic profiling of open chromatin, DNA-binding proteins and nucleosome position",
+  "anni": [
+   2013,
+   2013,
+   2013,
+   2013
+  ],
+  "rivista": "Nature Methods",
+  "vol": "10",
+  "pagine": "1213-1218"
+ },
  "10.1038/nmeth.2772": {
   "ok": true,
   "data": "2026-12-17",
@@ -3060,6 +3422,22 @@
   "rivista": "Nature Methods",
   "vol": "14",
   "pagine": "865-868"
+ },
+ "10.1038/nmeth.f.303": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "qiime allows analysis of high throughput community sequencing data 2010 caporaso j g kuczynski j stombaugh j et al",
+  "registro": "Crossref",
+  "titolo": "QIIME allows analysis of high-throughput community sequencing data",
+  "anni": [
+   2010,
+   2010,
+   2010,
+   2010
+  ],
+  "rivista": "Nature Methods",
+  "vol": "7",
+  "pagine": "335-336"
  },
  "10.1038/nmeth1019": {
   "ok": true,
@@ -3473,6 +3851,22 @@
   "vol": "26",
   "pagine": "1509-1511"
  },
+ "10.1038/s41592-018-0046-7": {
+  "ok": false,
+  "data": "2026-12-17",
+  "firma": "bioconda sustainable and comprehensive software distribution for the life sciences 2018 gruning b dale r sjodin a et al",
+  "registro": "Crossref",
+  "titolo": "Bioconda: sustainable and comprehensive software distribution for the life sciences",
+  "anni": [
+   2018,
+   2018,
+   2018,
+   2018
+  ],
+  "rivista": "Nature Methods",
+  "vol": "15",
+  "pagine": "475-476"
+ },
  "10.1038/s41592-018-0229-2": {
   "ok": true,
   "data": "2026-12-17",
@@ -3813,6 +4207,38 @@
   "vol": "98",
   "pagine": "4569-4574"
  },
+ "10.1073/pnas.0808319105": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "noninvasive diagnosis of fetal aneuploidy by shotgun sequencing dna from maternal blood 2008 fan h c blumenfeld y j chitkara u hudgins l quake s r",
+  "registro": "Crossref",
+  "titolo": "Noninvasive diagnosis of fetal aneuploidy by shotgun sequencing DNA from maternal blood",
+  "anni": [
+   2008,
+   2008,
+   2008,
+   2008
+  ],
+  "rivista": "Proceedings of the National Academy of Sciences",
+  "vol": "105",
+  "pagine": "16266-16271"
+ },
+ "10.1073/pnas.0810641105": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "noninvasive prenatal diagnosis of fetal chromosomal aneuploidy by massively parallel genomic sequencing of dna in maternal plasma 2008 chiu r w k chan k c a gao y et al",
+  "registro": "Crossref",
+  "titolo": "Noninvasive prenatal diagnosis of fetal chromosomal aneuploidy by massively parallel genomic sequencing of DNA in maternal plasma",
+  "anni": [
+   2008,
+   2008,
+   2008,
+   2008
+  ],
+  "rivista": "Proceedings of the National Academy of Sciences",
+  "vol": "105",
+  "pagine": "20458-20463"
+ },
  "10.1073/pnas.091062498": {
   "ok": true,
   "data": "2026-12-17",
@@ -3861,6 +4287,22 @@
   "vol": "99",
   "pagine": "6562-6566"
  },
+ "10.1073/pnas.1221376110": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "is junk dna bunk a critique of encode 2013 doolittle w f",
+  "registro": "Crossref",
+  "titolo": "Is junk DNA bunk? A critique of ENCODE",
+  "anni": [
+   2013,
+   2013,
+   2013,
+   2013
+  ],
+  "rivista": "Proceedings of the National Academy of Sciences",
+  "vol": "110",
+  "pagine": "5294-5300"
+ },
  "10.1073/pnas.1530509100": {
   "ok": true,
   "data": "2026-12-17",
@@ -3876,6 +4318,22 @@
   "rivista": "Proceedings of the National Academy of Sciences",
   "vol": "100",
   "pagine": "9440-9445"
+ },
+ "10.1073/pnas.171285098": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "an eulerian path approach to dna fragment assembly 2001 pevzner p a tang h waterman m s",
+  "registro": "Crossref",
+  "titolo": "An Eulerian path approach to DNA fragment assembly",
+  "anni": [
+   2001,
+   2001,
+   2001,
+   2001
+  ],
+  "rivista": "Proceedings of the National Academy of Sciences",
+  "vol": "98",
+  "pagine": "9748-9753"
  },
  "10.1073/pnas.27.11.499": {
   "ok": true,
@@ -4405,6 +4863,22 @@
   "vol": "89",
   "pagine": "3010-3014"
  },
+ "10.1073/pnas.93.24.13770": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "characterization of individual polynucleotide molecules using a membrane channel 1996 kasianowicz j j brandin e branton d deamer d w",
+  "registro": "Crossref",
+  "titolo": "Characterization of individual polynucleotide molecules using a membrane channel",
+  "anni": [
+   1996,
+   1996,
+   1996,
+   1996
+  ],
+  "rivista": "Proceedings of the National Academy of Sciences",
+  "vol": "93",
+  "pagine": "13770-13773"
+ },
  "10.1073/pnas.95.25.14863": {
   "ok": true,
   "data": "2026-12-17",
@@ -4735,6 +5209,37 @@
   "vol": "2008",
   "pagine": "P10008"
  },
+ "10.1089/cmb.1995.2.291": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "a new algorithm for dna sequence assembly 1995 idury r m waterman m s",
+  "registro": "Crossref",
+  "titolo": "A New Algorithm for DNA Sequence Assembly",
+  "anni": [
+   1995,
+   1995,
+   1995
+  ],
+  "rivista": "Journal of Computational Biology",
+  "vol": "2",
+  "pagine": "291-306"
+ },
+ "10.1089/cmb.2012.0021": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "spades a new genome assembly algorithm and its applications to single cell sequencing 2012 bankevich a nurk s antipov d et al",
+  "registro": "Crossref",
+  "titolo": "SPAdes: A New Genome Assembly Algorithm and Its Applications to Single-Cell Sequencing",
+  "anni": [
+   2012,
+   2012,
+   2012,
+   2012
+  ],
+  "rivista": "Journal of Computational Biology",
+  "vol": "19",
+  "pagine": "455-477"
+ },
  "10.1089/gst.1995.1.9": {
   "ok": true,
   "data": "2026-12-17",
@@ -4782,6 +5287,102 @@
   "rivista": "Bioinformatics",
   "vol": "14",
   "pagine": "755-763"
+ },
+ "10.1093/bioinformatics/btp120": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "tophat discovering splice junctions with rna seq 2009 trapnell c pachter l salzberg s l",
+  "registro": "Crossref",
+  "titolo": "TopHat: discovering splice junctions with RNA-Seq",
+  "anni": [
+   2009,
+   2009,
+   2009,
+   2009
+  ],
+  "rivista": "Bioinformatics",
+  "vol": "25",
+  "pagine": "1105-1111"
+ },
+ "10.1093/bioinformatics/btp324": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "fast and accurate short read alignment with burrows wheeler transform 2009 li h durbin r",
+  "registro": "Crossref",
+  "titolo": "Fast and accurate short read alignment with Burrows–Wheeler transform",
+  "anni": [
+   2009,
+   2009,
+   2009,
+   2009
+  ],
+  "rivista": "Bioinformatics",
+  "vol": "25",
+  "pagine": "1754-1760"
+ },
+ "10.1093/bioinformatics/btp352": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "the sequence alignment map format and samtools 2009 li h handsaker b wysoker a et al",
+  "registro": "Crossref",
+  "titolo": "The Sequence Alignment/Map format and SAMtools",
+  "anni": [
+   2009,
+   2009,
+   2009,
+   2009
+  ],
+  "rivista": "Bioinformatics",
+  "vol": "25",
+  "pagine": "2078-2079"
+ },
+ "10.1093/bioinformatics/btp616": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "edger a bioconductor package for differential expression analysis of digital gene expression data 2010 robinson m d mccarthy d j smyth g k",
+  "registro": "Crossref",
+  "titolo": "<tt>edgeR</tt>\n                    : a Bioconductor package for differential expression analysis of digital gene expression data",
+  "anni": [
+   2010,
+   2009,
+   2009,
+   2009
+  ],
+  "rivista": "Bioinformatics",
+  "vol": "26",
+  "pagine": "139-140"
+ },
+ "10.1093/bioinformatics/btr330": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "the variant call format and vcftools 2011 danecek p auton a abecasis g et al",
+  "registro": "Crossref",
+  "titolo": "The variant call format and VCFtools",
+  "anni": [
+   2011,
+   2011,
+   2011,
+   2011
+  ],
+  "rivista": "Bioinformatics",
+  "vol": "27",
+  "pagine": "2156-2158"
+ },
+ "10.1093/bioinformatics/bts480": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "snakemake a scalable bioinformatics workflow engine 2012 koster j rahmann s",
+  "registro": "Crossref",
+  "titolo": "Snakemake—a scalable bioinformatics workflow engine",
+  "anni": [
+   2012,
+   2012,
+   2012,
+   2012
+  ],
+  "rivista": "Bioinformatics",
+  "vol": "28",
+  "pagine": "2520-2522"
  },
  "10.1093/biomet/1.2.228": {
   "ok": true,
@@ -4858,6 +5459,22 @@
   "rivista": "Biostatistics",
   "vol": "25",
   "pagine": "270-287"
+ },
+ "10.1093/gbe/evt028": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "on the immortality of television sets function in the human genome according to the evolution free gospel of encode 2013 graur d zheng y price n et al",
+  "registro": "Crossref",
+  "titolo": "On the Immortality of Television Sets: \"Function\" in the Human Genome According to the Evolution-Free Gospel of ENCODE",
+  "anni": [
+   2013,
+   2013,
+   2013,
+   2013
+  ],
+  "rivista": "Genome Biology and Evolution",
+  "vol": "5",
+  "pagine": "578-590"
  },
  "10.1093/genetics/1.1.1": {
   "ok": true,
@@ -5146,6 +5763,22 @@
   "vol": "35",
   "pagine": "6227-6237"
  },
+ "10.1093/nar/gkr854": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "the sequence read archive explosive growth of sequencing data 2012 kodama y shumway m leinonen r",
+  "registro": "Crossref",
+  "titolo": "The sequence read archive: explosive growth of sequencing data",
+  "anni": [
+   2012,
+   2011,
+   2011,
+   2011
+  ],
+  "rivista": "Nucleic Acids Research",
+  "vol": "40",
+  "pagine": "D54-D56"
+ },
  "10.1093/nar/gkt1113": {
   "ok": true,
   "data": "2026-12-17",
@@ -5221,6 +5854,36 @@
   "rivista": "The American Journal of the Medical Sciences",
   "vol": "229",
   "pagine": "603-612"
+ },
+ "10.1097/gim.0b013e3182088158": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "making a definitive diagnosis successful clinical application of whole exome sequencing in a child with intractable inflammatory bowel disease 2011 worthey e a mayer a n syverson g d et al",
+  "registro": "Crossref",
+  "titolo": "Making a definitive diagnosis: Successful clinical application of whole exome sequencing in a child with intractable inflammatory bowel disease",
+  "anni": [
+   2011,
+   2011,
+   2011
+  ],
+  "rivista": "Genetics in Medicine",
+  "vol": "13",
+  "pagine": "255-262"
+ },
+ "10.1097/gim.0b013e3182368a0e": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "dna sequencing of maternal plasma to detect down syndrome an international clinical validation study 2011 palomaki g e kloza e m lambert messerlian g m et al",
+  "registro": "Crossref",
+  "titolo": "DNA sequencing of maternal plasma to detect Down syndrome: An international clinical validation study",
+  "anni": [
+   2011,
+   2011,
+   2011
+  ],
+  "rivista": "Genetics in Medicine",
+  "vol": "13",
+  "pagine": "913-920"
  },
  "10.1098/rsbm.1963.0006": {
   "ok": true,
@@ -5313,6 +5976,38 @@
   "vol": "236",
   "pagine": "333-380"
  },
+ "10.1101/gr.074492.107": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "velvet algorithms for de novo short read assembly using de bruijn graphs 2008 zerbino d r birney e",
+  "registro": "Crossref",
+  "titolo": "Velvet: Algorithms for de novo short read assembly using de Bruijn graphs",
+  "anni": [
+   2008,
+   2008,
+   2008,
+   2008
+  ],
+  "rivista": "Genome Research",
+  "vol": "18",
+  "pagine": "821-829"
+ },
+ "10.1101/gr.107524.110": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "the genome analysis toolkit a mapreduce framework for analyzing next generation dna sequencing data 2010 mckenna a hanna m banks e et al",
+  "registro": "Crossref",
+  "titolo": "The Genome Analysis Toolkit: A MapReduce framework for analyzing next-generation DNA sequencing data",
+  "anni": [
+   2010,
+   2010,
+   2010,
+   2010
+  ],
+  "rivista": "Genome Research",
+  "vol": "20",
+  "pagine": "1297-1303"
+ },
  "10.1101/gr.183201": {
   "ok": true,
   "data": "2026-12-17",
@@ -5360,6 +6055,22 @@
   "rivista": "Genome Research",
   "vol": "12",
   "pagine": "656-664"
+ },
+ "10.1101/gr.4086505": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "galaxy a platform for interactive large scale genome analysis 2005 giardine b riemer c hardison r c et al",
+  "registro": "Crossref",
+  "titolo": "Galaxy: A platform for interactive large-scale genome analysis",
+  "anni": [
+   2005,
+   2005,
+   2005,
+   2005
+  ],
+  "rivista": "Genome Research",
+  "vol": "15",
+  "pagine": "1451-1455"
  },
  "10.1101/gr.7.5.401": {
   "ok": true,
@@ -5469,6 +6180,16 @@
   "rivista": "Acta Crystallographica",
   "vol": "6",
   "pagine": "673-677"
+ },
+ "10.1109/sfcs.2000.892127": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "opportunistic data structures with applications 2000 ferragina p manzini g",
+  "registro": "Crossref",
+  "titolo": "Opportunistic data structures with applications",
+  "anni": [],
+  "rivista": "Proceedings 41st Annual Symposium on Foundations of Computer Science",
+  "pagine": "390-398"
  },
  "10.1111/j.0006-341x.1999.00997.x": {
   "ok": true,
@@ -5739,6 +6460,21 @@
   "vol": "296",
   "pagine": "1459-1462"
  },
+ "10.1126/science.1093857": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "environmental genome shotgun sequencing of the sargasso sea 2004 venter j c remington k heidelberg j f et al",
+  "registro": "Crossref",
+  "titolo": "Environmental Genome Shotgun Sequencing of the Sargasso Sea",
+  "anni": [
+   2004,
+   2004,
+   2004
+  ],
+  "rivista": "Science",
+  "vol": "304",
+  "pagine": "66-74"
+ },
  "10.1126/science.110.2846.64": {
   "ok": true,
   "data": "2026-12-17",
@@ -5783,6 +6519,66 @@
   "rivista": "Science",
   "vol": "308",
   "pagine": "385-389"
+ },
+ "10.1126/science.1141319": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "genome wide mapping of in vivo protein dna interactions 2007 johnson d s mortazavi a myers r m wold b",
+  "registro": "Crossref",
+  "titolo": "Genome-Wide Mapping of in Vivo Protein-DNA Interactions",
+  "anni": [
+   2007,
+   2007,
+   2007
+  ],
+  "rivista": "Science",
+  "vol": "316",
+  "pagine": "1497-1502"
+ },
+ "10.1126/science.1158441": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "the transcriptional landscape of the yeast genome defined by rna sequencing 2008 nagalakshmi u wang z waern k et al",
+  "registro": "Crossref",
+  "titolo": "The Transcriptional Landscape of the Yeast Genome Defined by RNA Sequencing",
+  "anni": [
+   2008,
+   2008,
+   2008
+  ],
+  "rivista": "Science",
+  "vol": "320",
+  "pagine": "1344-1349"
+ },
+ "10.1126/science.1162986": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "real time dna sequencing from single polymerase molecules 2009 eid j fehr a gray j et al",
+  "registro": "Crossref",
+  "titolo": "Real-Time DNA Sequencing from Single Polymerase Molecules",
+  "anni": [
+   2009,
+   2009,
+   2009
+  ],
+  "rivista": "Science",
+  "vol": "323",
+  "pagine": "133-138"
+ },
+ "10.1126/science.1181369": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "comprehensive mapping of long range interactions reveals folding principles of the human genome 2009 lieberman aiden e van berkum n l williams l et al",
+  "registro": "Crossref",
+  "titolo": "Comprehensive Mapping of Long-Range Interactions Reveals Folding Principles of the Human Genome",
+  "anni": [
+   2009,
+   2009,
+   2009
+  ],
+  "rivista": "Science",
+  "vol": "326",
+  "pagine": "289-293"
  },
  "10.1126/science.1188021": {
   "ok": true,
@@ -6128,6 +6924,21 @@
   "rivista": "Science",
   "vol": "280",
   "pagine": "1540-1542"
+ },
+ "10.1126/science.281.5375.363": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "a sequencing method based on real time pyrophosphate 1998 ronaghi m uhlen m nyren p",
+  "registro": "Crossref",
+  "titolo": "A Sequencing Method Based on Real-Time Pyrophosphate",
+  "anni": [
+   1998,
+   1998,
+   1998
+  ],
+  "rivista": "Science",
+  "vol": "281",
+  "pagine": "363-365"
  },
  "10.1126/science.282.5396.2012": {
   "ok": true,
@@ -6777,6 +7588,107 @@
   "rivista": "Genome Biology",
   "vol": "5"
  },
+ "10.1186/gb-2008-9-9-r137": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "model based analysis of chip seq macs 2008 zhang y liu t meyer c a et al",
+  "registro": "Crossref",
+  "titolo": "Model-based Analysis of ChIP-Seq (MACS)",
+  "anni": [
+   2008,
+   2008,
+   2008
+  ],
+  "rivista": "Genome Biology",
+  "vol": "9"
+ },
+ "10.1186/gb-2009-10-3-r25": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "ultrafast and memory efficient alignment of short dna sequences to the human genome 2009 langmead b trapnell c pop m salzberg s l",
+  "registro": "Crossref",
+  "titolo": "Ultrafast and memory-efficient alignment of short DNA sequences to the human genome",
+  "anni": [
+   2009,
+   2009,
+   2009
+  ],
+  "rivista": "Genome Biology",
+  "vol": "10"
+ },
+ "10.1186/gb-2010-11-10-r106": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "differential expression analysis for sequence count data 2010 anders s huber w",
+  "registro": "Crossref",
+  "titolo": "Differential expression analysis for sequence count data",
+  "anni": [
+   2010,
+   2010,
+   2010,
+   2010
+  ],
+  "rivista": "Genome Biology",
+  "vol": "11"
+ },
+ "10.1186/gb-2010-11-5-207": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "the case for cloud computing in genome informatics 2010 stein l d",
+  "registro": "Crossref",
+  "titolo": "The case for cloud computing in genome informatics",
+  "anni": [
+   2010,
+   2010,
+   2010
+  ],
+  "rivista": "Genome Biology",
+  "vol": "11",
+  "pagine": "207"
+ },
+ "10.1186/gb-2010-11-8-r86": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "galaxy a comprehensive approach for supporting accessible reproducible and transparent computational research in the life sciences 2010 goecks j nekrutenko a taylor j the galaxy team",
+  "registro": "Crossref",
+  "titolo": "Galaxy: a comprehensive approach for supporting accessible, reproducible, and transparent computational research in the life sciences",
+  "anni": [
+   2010,
+   2010,
+   2010
+  ],
+  "rivista": "Genome Biology",
+  "vol": "11"
+ },
+ "10.1186/s13059-014-0550-8": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "moderated estimation of fold change and dispersion for rna seq data with deseq2 2014 love m i huber w anders s",
+  "registro": "Crossref",
+  "titolo": "Moderated estimation of fold change and dispersion for RNA-seq data with DESeq2",
+  "anni": [
+   2014,
+   2014,
+   2014
+  ],
+  "rivista": "Genome Biology",
+  "vol": "15"
+ },
+ "10.1186/s13059-016-1103-0": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "the oxford nanopore minion delivery of nanopore sequencing to the genomics community 2016 jain m olsen h e paten b akeson m",
+  "registro": "Crossref",
+  "titolo": "The Oxford Nanopore MinION: delivery of nanopore sequencing to the genomics community",
+  "anni": [
+   2016,
+   2016,
+   2016,
+   2016
+  ],
+  "rivista": "Genome Biology",
+  "vol": "17"
+ },
  "10.1186/s13059-017-1382-0": {
   "ok": true,
   "data": "2026-12-17",
@@ -7076,6 +7988,22 @@
   ],
   "rivista": "Molecular Systems Biology",
   "vol": "17"
+ },
+ "10.1534/g3.113.005777": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "the genomic and transcriptomic landscape of a hela cell line 2013 landry j j m pyl p t rausch t et al",
+  "registro": "Crossref",
+  "titolo": "The Genomic and Transcriptomic Landscape of a HeLa Cell Line",
+  "anni": [
+   2013,
+   2013,
+   2013,
+   2013
+  ],
+  "rivista": "G3 Genes|Genomes|Genetics",
+  "vol": "3",
+  "pagine": "1213-1224"
  },
  "10.1534/genetics.104.92940": {
   "ok": true,
