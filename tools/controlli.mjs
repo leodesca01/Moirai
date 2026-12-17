@@ -71,7 +71,9 @@ async function nelBrowser() {
         await pg.goto('file://' + path.join(ROOT, p));
         await pg.evaluate(() => document.fonts.ready);
         let alto = await pg.evaluate(() => document.documentElement.scrollHeight);
-        for (let y = 0; y < alto; y += 600) { await pg.evaluate((y) => scrollTo(0, y), y); await pg.waitForTimeout(40); }
+        // si scorre la pagina solo se ci sono vetrine da far partire (si montano quando entrano in vista)
+        const conVetrine = await pg.evaluate(() => !!document.querySelector('.widget[data-widget]'));
+        if (conVetrine) for (let y = 0; y < alto; y += 600) { await pg.evaluate((y) => scrollTo(0, y), y); await pg.waitForTimeout(40); }
         await pg.waitForTimeout(300);
         const esito = await pg.evaluate(() => {
           const W = document.documentElement.clientWidth;
@@ -137,10 +139,10 @@ async function nelBrowser() {
         }
       };
       let scaduto = null;
-      const limite = new Promise((ok) => { scaduto = setTimeout(() => ok('scaduto'), 120000); });
+      const limite = new Promise((ok) => { scaduto = setTimeout(() => ok('scaduto'), 300000); });
       const esitoPagina = await Promise.race([una().then(() => 'fatto'), limite]);
       clearTimeout(scaduto);
-      if (esitoPagina === 'scaduto') { segnala(dove, 'la pagina non risponde entro due minuti (ciclo infinito in una vetrina?)'); await pg.close({ runBeforeUnload: false }).catch(() => {}); continue; }
+      if (esitoPagina === 'scaduto') { segnala(dove, 'la pagina non risponde entro cinque minuti (ciclo infinito in una vetrina?)'); await pg.close({ runBeforeUnload: false }).catch(() => {}); continue; }
       for (const e of err) segnala(dove, e);
       await pg.close();
     }

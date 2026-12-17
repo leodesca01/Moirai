@@ -210,5 +210,5 @@ Rapporto finale, breve: parole, stazioni, vetrine, figure, fonti e DOI confermat
 - `M.zoom(svg, w, dopo)` imposta `--zoom` su un SVG fatto a mano con larghezza logica `w`, come fa `M.grafico`; il testo con classe `w-txt` o dentro `.w-asse` cresce di conseguenza. `dopo(z)` viene chiamata a ogni cambio, per spostare etichette se serve.
 - In `M.grafico` l'etichetta dell'asse y non viene più tagliata: quando lo zoom cresce il disegno si allunga verso l'alto (cambia il `viewBox`). Non serve più alzare `m.t` a mano.
 - Gli apici (10⁻⁸, 10¹⁰) prendono tutti lo stesso carattere (STIX Two Math, famiglia «Apici» in testa a tutte le pile): `M.sci` si può usare anche nelle letture.
-- `tools/controlli.mjs` dà al massimo due minuti a ogni pagina per larghezza: una vetrina bloccata (ciclo infinito) viene segnalata invece di fermare tutto.
+- `tools/controlli.mjs` dà al massimo cinque minuti a ogni pagina per larghezza (e scorre la pagina solo se ha vetrine): una vetrina bloccata (ciclo infinito) viene segnalata invece di fermare tutto.
 - Se il registro Crossref mette in testa un altro primo autore (per esempio un consorzio che nell'articolo è più in basso), si aggiunge alla fonte `autoreRegistro: 'Nome come nel registro'`: gli autori mostrati restano quelli giusti e il verificatore confronta con quel nome.
