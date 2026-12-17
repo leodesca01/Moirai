@@ -172,3 +172,24 @@ Regole:
 SVG in linea con `class="figura"` e solo le classi del vocabolario comune (in `css/moire.css`, alla voce «figure disegnate»): linee `fg fg2 fq fq2 fa`, campi `r1 r2 r3 rc ra rm rk rs`, tratti colorati `sa sm sk ss`, basi `A C G T U`, testi `tt ts ta tn`. Così la stessa figura funziona su carta, in una teca scura e appesa alla parete come firma della sala. Niente colori scritti a mano, niente caratteri incorporati, niente immagini raster, niente fotografie. `viewBox` largo 540–640 per la colonna, 920 per le figure `larga`, circa 520×520 per la firma. Le figure geometriche si generano con uno script in `tools/figure/NN.mjs`, così i numeri restano controllabili.
 
 Non si ridisegnano figure protette: si disegna da capo a partire dai dati o dalla geometria.
+
+## Il lavoro: come si porta in fondo una sala
+
+Il piano di ogni sala (taglio, stazioni con gli id pubblici, vetrine, figure, confini, fonti di partenza) è in `src/PIANO.md`. Gli id pubblici vanno creati con quel nome esatto: altre sale, la cronologia e l’ingresso puntano lì.
+
+Più sale si scrivono in parallelo nella stessa cartella. Chi scrive la sala NN tocca solo `src/sale/NN.html`, `src/sale/NN.data.mjs`, `src/widgets/NN-*.js`, `src/figure/NN-*.svg`, `tools/figure/NN.mjs` e, se serve, una libreria propria `src/js/lib/<nome>.js`. I file condivisi (`build.mjs`, `src/lib`, `src/css`, `src/js/moire.js`, `src/js/lib/stat.js`, `src/mostra.mjs`, `src/pagine`) non si toccano: un difetto o una mancanza si segnala nel rapporto finale. Niente commit: li fa il curatore.
+
+Ordine di lavoro, salvando su disco a ogni passo (un’interruzione non deve far perdere niente):
+
+1. `NN.data.mjs` con scheda, eventi, persone, fonti, glossario; `NN.html` con tutte le stazioni. `node build.mjs --sala=NN` fino a zero avvisi per la sala.
+2. I DOI: `NODE_USE_ENV_PROXY=1 node tools/verifica-doi.mjs --sala=NN --dettagli` finché sono tutti confermati (`--cerca="autore anno parole del titolo"` per trovarne uno). Le fonti senza DOI hanno editore, oppure `url` con `consultato`, oppure `pmid`.
+3. Vetrine e figure.
+4. `NODE_PATH=/opt/node-tools/node_modules node tools/controlli.mjs --sala=NN --foto=CARTELLA` e si guardano le immagini a 1280 e a 390 px: sovrapposizioni, etichette tagliate, vetrine che non si capiscono. Si ripete finché i controlli passano.
+
+Accuratezza prima del volume. Ogni data, numero e attribuzione si verifica su una fonte vista davvero: ricerca in rete, oppure `curl` su Crossref, Europe PMC e le pagine degli editori, tenendo solo le righe che servono. Un numero che non si riesce a verificare si dice in modo qualitativo o si toglie. Una vetrina «storici» o «reali» usa i dati veri della fonte citata; se non si recuperano con certezza diventa «simulati» e lo dichiara.
+
+Economia: non si rileggono per intero file grandi, non si stampano pagine web intere, le schermate si guardano una volta per larghezza e poi solo dove si è corretto.
+
+Chiavi condivise: prima di definire una persona, una fonte o una voce di glossario si cerca con `grep` in `src/sale/*.data.mjs` se esiste già, e si riusa quella chiave senza ridefinirla in modo diverso.
+
+Rapporto finale, breve: parole, stazioni, vetrine, figure, fonti e DOI confermati; id pubblici cambiati o aggiunti; fatti non verificati e come sono stati trattati; difetti nei file condivisi.
