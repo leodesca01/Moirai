@@ -166,7 +166,8 @@
     const R = { C: 13, N: 12, O: 12, H: 8 };
     // vista fissa: ruota in modo che il legame N–Cα–C del residuo centrale stia nel piano dello schermo
     function disegnaMol(A, esito) {
-      const o = A.CA1, ex = unit(sub(A.C1, A.N1)), t = sub(A.CB1, o);
+      const o = A.CA1, t = sub(A.CB1, o);
+      let ex = unit(sub(A.C1, A.N1));
       let ez = unit(cross(ex, sub(A.N1, o)));
       if (ez[0] * t[0] + ez[1] * t[1] + ez[2] * t[2] < 0) ez = ez.map((v) => -v);
       let ey = cross(ez, ex);
@@ -174,12 +175,16 @@
       const ra = 0.55, cr = Math.cos(ra), sr = Math.sin(ra);
       const ey2 = ey.map((v, k) => v * cr + ez[k] * sr), ez2 = ez.map((v, k) => -ey[k] * sr + v * cr);
       ey = ey2; ez = ez2;
+      // e una attorno all'asse verticale
+      const rb = 0.45, cb2 = Math.cos(rb), sb = Math.sin(rb);
+      const ex2 = ex.map((v, k) => v * cb2 + ez[k] * sb), ez3 = ez.map((v, k) => -ex[k] * sb + v * cb2);
+      ex = ex2; ez = ez3;
       const P = {};
       for (const n of NOMI) { const v = sub(A[n], o); P[n] = [v[0] * ex[0] + v[1] * ex[1] + v[2] * ex[2], v[0] * ey[0] + v[1] * ey[1] + v[2] * ey[2], v[0] * ez[0] + v[1] * ez[1] + v[2] * ez[2]]; }
       const sc = 31, X = (p) => WM / 2 + p[0] * sc, Y = (p) => HM / 2 - p[1] * sc;
       const vis = NOMI.filter((n) => !(st.gly && n === 'CB1'));
       const out = [];
-      for (const [a, b] of LEGAMI) if (vis.includes(a) && vis.includes(b)) out.push({ z: (P[a][2] + P[b][2]) / 2 - 0.01, el: s('line', { x1: X(P[a]), y1: Y(P[a]), x2: X(P[b]), y2: Y(P[b]), stroke: 'var(--w-fg2)', 'stroke-width': 3, 'stroke-linecap': 'round' }) });
+      for (const [a, b] of LEGAMI) if (vis.includes(a) && vis.includes(b)) out.push({ z: -99 + (P[a][2] + P[b][2]) / 2, el: s('line', { x1: X(P[a]), y1: Y(P[a]), x2: X(P[b]), y2: Y(P[b]), stroke: 'var(--w-fg2)', 'stroke-width': 3, 'stroke-linecap': 'round' }) });
       for (const n of vis) {
         const e = n[0], k = 1 + P[n][2] * 0.06;
         const gr = s('g');

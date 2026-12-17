@@ -78,14 +78,14 @@
 
     el.append(M.due(
       h('div', { class: 'lv-pal' }, M.palco(barra, ret),
-        h('p', { class: 'w-dida', html: 'In alto la barra arriva al tempo di una ricerca che prova le conformazioni una alla volta. In basso la catena sul reticolo: residui idrofobici pieni, polari vuoti; le linee tratteggiate sono i contatti tra idrofobici, ciascuno vale −1. La curva in basso a destra segue l’energia; la linea orizzontale è il minimo.' })),
+        h('p', { class: 'w-dida', html: 'In alto la barra arriva al tempo di una ricerca che prova le conformazioni una alla volta. In basso la catena sul reticolo: residui idrofobici pieni, polari vuoti; le linee tratteggiate sono i contatti tra idrofobici, ciascuno vale −1. La curva a destra segue l’energia; la linea tratteggiata è il minimo.' })),
       M.pannello(cn.el, ck.el, cv.el, letConto.el, h('hr', { class: 'lv-sep' }), csq.el, ct.el,
         h('div', { class: 'w-riga' }, bVia, M.bottone('Nuova estrazione', () => { st.seme++; nuova(); })),
         letRet.el, esito)),
       M.nota('Il conto in alto è esatto. Il Monte Carlo in basso usa un generatore a seme fisso; i minimi delle tre catene sono stati calcolati a parte per enumerazione completa.'));
 
     // stato della catena
-    let n, Hh, x, y, occ, E, r;
+    let n, Hh, x, y, occ, E, r, giro = null;
     const K = 4096, chiave = (a, b) => (a + 2048) * K + (b + 2048);
     const D = [[1, 0], [-1, 0], [0, 1], [0, -1]];
     const libero = (a, b) => !occ.has(chiave(a, b));
@@ -107,6 +107,7 @@
       r = M.rng(st.seme * 101 + n);
       E = energia(); st.mosse = 0; st.migliore = E; st.trovatoA = 0; st.traccia = [[0, E]];
       disegna(); racconta();
+      if (giro && !M.ridotto) avvia();
     }
     // mossa a trazione: i va in L, diagonale rispetto a sé e adiacente a j = i + dir; i - dir va in C, e il resto segue
     function trazione(i, dir) {
@@ -163,8 +164,9 @@
     function disegna() {
       let ax = Infinity, bx = -Infinity, ay = Infinity, by = -Infinity;
       for (let i = 0; i < n; i++) { ax = Math.min(ax, x[i]); bx = Math.max(bx, x[i]); ay = Math.min(ay, y[i]); by = Math.max(by, y[i]); }
-      const lato = Math.min(44, (WR - 40) / (bx - ax + 1), (HR - 40) / (by - ay + 1));
-      const ox = WR / 2 - ((ax + bx) / 2) * lato, oy = HR / 2 + ((ay + by) / 2) * lato;
+      const AW = WR - 220; // a destra resta lo spazio per la traccia dell'energia
+      const lato = Math.min(44, (AW - 30) / (bx - ax + 1), (HR - 40) / (by - ay + 1));
+      const ox = AW / 2 + 10 - ((ax + bx) / 2) * lato, oy = HR / 2 + ((ay + by) / 2) * lato;
       const X = (i) => ox + x[i] * lato, Y = (i) => oy - y[i] * lato;
       const pezzi = [];
       let d = '';
@@ -175,7 +177,7 @@
       for (let i = 0; i < n; i++) pezzi.push(s('circle', { cx: X(i), cy: Y(i), r: rr, fill: Hh[i] ? 'var(--w-fg)' : 'var(--w-bg)', stroke: Hh[i] ? 'var(--w-fg)' : 'var(--w-fg2)', 'stroke-width': 2 }));
       gCat.replaceChildren(...pezzi);
       // traccia dell'energia
-      const tx0 = WR - 190, tw = 176, ty0 = HR - 14, th = 70, emin = SEQ[st.seq].min;
+      const tx0 = WR - 196, tw = 180, ty0 = HR / 2 + 60, th = 120, emin = SEQ[st.seq].min;
       const T = st.traccia, tmax = Math.max(1, T[T.length - 1][0]);
       const TX = (m) => tx0 + (m / tmax) * tw, TY = (e) => ty0 - (e / emin) * th;
       let dt = '';
@@ -184,7 +186,8 @@
         s('line', { x1: tx0, x2: tx0 + tw, y1: TY(emin), y2: TY(emin), stroke: 'var(--w-fg2)', 'stroke-dasharray': '3 3' }),
         s('line', { x1: tx0, x2: tx0 + tw, y1: ty0, y2: ty0, stroke: 'var(--w-riga)' }),
         s('path', { d: dt, fill: 'none', stroke: 'var(--w-acc)', 'stroke-width': 2 }),
-        s('text', { class: 'w-txt', x: tx0 + tw, y: TY(emin) - 6, 'text-anchor': 'end', text: `minimo ${String(emin).replace('-', '−')}` }));
+        s('text', { class: 'w-txt', x: tx0 + tw, y: TY(emin) - 6, 'text-anchor': 'end', text: `minimo ${String(emin).replace('-', '−')}` }),
+        s('text', { class: 'w-txt', x: tx0, y: ty0 + 18, text: 'energia nel tempo' }));
       ret.setAttribute('aria-label', `Catena di ${n} residui sul reticolo, energia ${E}, minimo possibile ${emin}.`);
     }
     function racconta() {
@@ -196,7 +199,7 @@
       else if (!st.mosse) esito.innerHTML = `La catena parte distesa. Le sue conformazioni sul reticolo sono ${q.conf}; il minimo è ${String(q.min).replace('-', '−')}.`;
       else esito.innerHTML = st.T > 1.2 ? 'A questa temperatura i contatti si formano e si rompono di continuo: la catena non resta piegata.' : st.T < 0.2 ? 'A temperatura così bassa la catena accetta quasi solo mosse in discesa, e può restare ferma in una buca.' : 'La catena cerca: scende, a volte risale di un gradino, poi riprende a scendere.';
     }
-    const giro = M.anima(el, () => {
+    giro = M.anima(el, () => {
       const t0 = performance.now();
       do { for (let k = 0; k < 200; k++) passo(); } while (performance.now() - t0 < 8);
       st.traccia.push([st.mosse, E]);
@@ -207,6 +210,5 @@
     function avvia() { giro.via(); bVia.textContent = 'Ferma'; }
     function ferma() { giro.ferma(); bVia.textContent = 'Avvia'; }
     conto(); nuova();
-    if (!M.ridotto) avvia();
   });
 })();
