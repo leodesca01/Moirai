@@ -151,6 +151,21 @@
   ],
   "rivista": "Springer US"
  },
+ "10.1007/bf01633114": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "tabakmi brauch und lungencarcinom 1940 muller f h",
+  "registro": "Crossref",
+  "titolo": "Tabakmißbrauch und Lungencarcinom",
+  "anni": [
+   1940,
+   1940,
+   1940
+  ],
+  "rivista": "Zeitschrift für Krebsforschung",
+  "vol": "49",
+  "pagine": "57-85"
+ },
  "10.1007/bf01734359": {
   "ok": true,
   "data": "2026-12-17",
@@ -211,6 +226,21 @@
   "rivista": "Experientia",
   "vol": "6",
   "pagine": "201-209"
+ },
+ "10.1007/bf02257378": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "the alignment of sets of sequences and the construction of phyletic trees an integrated method 1984 hogeweg p hesper b",
+  "registro": "Crossref",
+  "titolo": "The alignment of sets of sequences and the construction of phyletic trees: An integrated method",
+  "anni": [
+   1984,
+   1984,
+   1984
+  ],
+  "rivista": "Journal of Molecular Evolution",
+  "vol": "20",
+  "pagine": "175-186"
  },
  "10.1007/bf02603120": {
   "ok": true,
@@ -353,6 +383,21 @@
   "vol": "19",
   "pagine": "1057-1070"
  },
+ "10.1016/0003-2697(81)90281-5": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "western blotting electrophoretic transfer of proteins from sodium dodecyl sulfate polyacrylamide gels to unmodified nitrocellulose and radiographic detection with antibody and radioiodinated protein a",
+  "registro": "Crossref",
+  "titolo": "“Western Blotting”: Electrophoretic transfer of proteins from sodium dodecyl sulfate-polyacrylamide gels to unmodified nitrocellulose and radiographic detection with antibody and radioiodinated protein A",
+  "anni": [
+   1981,
+   1981,
+   1981
+  ],
+  "rivista": "Analytical Biochemistry",
+  "vol": "112",
+  "pagine": "195-203"
+ },
  "10.1016/0003-9861(56)90185-0": {
   "ok": true,
   "data": "2026-12-16",
@@ -413,6 +458,66 @@
   "vol": "48",
   "pagine": "443-453"
  },
+ "10.1016/0022-2836(70)90149-x": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "a restriction enzyme from hemophilus influenzae i purification and general properties 1970 smith h o wilcox k w",
+  "registro": "Crossref",
+  "titolo": "A Restriction enzyme from Hemophilus influenzae",
+  "anni": [
+   1970,
+   1970,
+   1970
+  ],
+  "rivista": "Journal of Molecular Biology",
+  "vol": "51",
+  "pagine": "379-391"
+ },
+ "10.1016/0022-2836(70)90150-6": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "a restriction enzyme from hemophilus influenzae ii base sequence of the recognition site 1970 kelly t j smith h o",
+  "registro": "Crossref",
+  "titolo": "A restriction enzyme from Hemophilus influenzae",
+  "anni": [
+   1970,
+   1970,
+   1970
+  ],
+  "rivista": "Journal of Molecular Biology",
+  "vol": "51",
+  "pagine": "393-409"
+ },
+ "10.1016/0022-2836(71)90469-4": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "studies on polynucleotides xcvi repair replication of short synthetic dna s as catalyzed by dna polymerases 1971 kleppe k ohtsuka e kleppe r molineux i khorana h g",
+  "registro": "Crossref",
+  "titolo": "Studies on polynucleotides",
+  "anni": [
+   1971,
+   1971,
+   1971
+  ],
+  "rivista": "Journal of Molecular Biology",
+  "vol": "56",
+  "pagine": "341-361"
+ },
+ "10.1016/0022-2836(75)90213-2": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "a rapid method for determining sequences in dna by primed synthesis with dna polymerase 1975 sanger f coulson a r",
+  "registro": "Crossref",
+  "titolo": "A rapid method for determining sequences in DNA by primed synthesis with DNA polymerase",
+  "anni": [
+   1975,
+   1975,
+   1975
+  ],
+  "rivista": "Journal of Molecular Biology",
+  "vol": "94",
+  "pagine": "441-448"
+ },
  "10.1016/0022-2836(81)90087-5": {
   "ok": true,
   "data": "2026-12-17",
@@ -443,6 +548,21 @@
   "vol": "162",
   "pagine": "705-708"
  },
+ "10.1016/0022-2836(82)90546-0": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "nucleotide sequence of bacteriophage dna 1982 sanger f coulson a r hong g f hill d f petersen g b",
+  "registro": "Crossref",
+  "titolo": "Nucleotide sequence of bacteriophage λ DNA",
+  "anni": [
+   1982,
+   1982,
+   1982
+  ],
+  "rivista": "Journal of Molecular Biology",
+  "vol": "162",
+  "pagine": "729-773"
+ },
  "10.1016/0022-5193(65)90083-4": {
   "ok": true,
   "data": "2026-12-17",
@@ -457,6 +577,51 @@
   "rivista": "Journal of Theoretical Biology",
   "vol": "8",
   "pagine": "357-366"
+ },
+ "10.1016/0042-6822(64)90232-6": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "the participation of dna in rous sarcoma virus production 1964 temin h m",
+  "registro": "Crossref",
+  "titolo": "The participation of DNA in Rofs sarcoma virus production",
+  "anni": [
+   1964,
+   1964,
+   1964
+  ],
+  "rivista": "Virology",
+  "vol": "23",
+  "pagine": "486-494"
+ },
+ "10.1016/0092-8674(77)90180-5": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "an amazing sequence arrangement at the 5 ends of adenovirus 2 messenger rna 1977 chow l t gelinas r e broker t r roberts r j",
+  "registro": "Crossref",
+  "titolo": "An amazing sequence arrangement at the 5′ ends of adenovirus 2 messenger RNA",
+  "anni": [
+   1977,
+   1977,
+   1977
+  ],
+  "rivista": "Cell",
+  "vol": "12",
+  "pagine": "1-8"
+ },
+ "10.1016/0092-8674(93)90585-e": {
+  "ok": false,
+  "data": "2026-12-17",
+  "firma": "a novel gene containing a trinucleotide repeat that is expanded and unstable on huntington s disease chromosomes 1993 the huntington s disease collaborative research group",
+  "registro": "Crossref",
+  "titolo": "A novel gene containing a trinucleotide repeat that is expanded and unstable on Huntington's disease chromosomes",
+  "anni": [
+   1993,
+   1993,
+   1993
+  ],
+  "rivista": "Cell",
+  "vol": "72",
+  "pagine": "971-983"
  },
  "10.1016/0378-1119(88)90330-7": {
   "ok": true,
@@ -682,6 +847,21 @@
   "vol": "19",
   "pagine": "548-555"
  },
+ "10.1016/s0022-2836(75)80083-0": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "detection of specific sequences among dna fragments separated by gel electrophoresis 1975 southern e m",
+  "registro": "Crossref",
+  "titolo": "Detection of specific sequences among DNA fragments separated by gel electrophoresis",
+  "anni": [
+   1975,
+   1975,
+   1975
+  ],
+  "rivista": "Journal of Molecular Biology",
+  "vol": "98",
+  "pagine": "503-517"
+ },
  "10.1016/s0025-5564(99)00045-0": {
   "ok": true,
   "data": "2026-12-17",
@@ -696,6 +876,20 @@
   "rivista": "Mathematical Biosciences",
   "vol": "162",
   "pagine": "1-32"
+ },
+ "10.1016/s0076-6879(96)66029-7": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "local alignment statistics 1996 altschul s f gish w",
+  "registro": "Crossref",
+  "titolo": "[27] Local alignment statistics",
+  "anni": [
+   1996,
+   1996,
+   1996
+  ],
+  "rivista": "Methods in Enzymology",
+  "pagine": "460-480"
  },
  "10.1016/s0140-6736(01)41972-6": {
   "ok": true,
@@ -805,6 +999,38 @@
   "vol": "52",
   "pagine": "399-433"
  },
+ "10.1017/s0317167100045947": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "genetic linkage of the huntington s disease gene to a dna marker 1984 gusella j f",
+  "registro": "Crossref",
+  "titolo": "Genetic Linkage of the Huntington’s Disease Gene to a DNA Marker",
+  "anni": [
+   1984,
+   2015,
+   1984,
+   1984
+  ],
+  "rivista": "Canadian Journal of Neurological Sciences / Journal Canadien des Sciences Neurologiques",
+  "vol": "11",
+  "pagine": "421-425"
+ },
+ "10.1021/bi00740a018": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "detection of two restriction endonuclease activities in haemophilus parainfluenzae using analytical agarose ethidium bromide electrophoresis 1973 sharp p a sugden b sambrook j",
+  "registro": "Crossref",
+  "titolo": "Detection of two restriction endonuclease activities in Haemophilus parainfluenzae using analytical agarose-ethidium bromide electrophoresis",
+  "anni": [
+   1973,
+   2002,
+   1973,
+   1973
+  ],
+  "rivista": "Biochemistry",
+  "vol": "12",
+  "pagine": "3055-3063"
+ },
  "10.1021/ed076p378": {
   "ok": true,
   "data": "2026-12-16",
@@ -820,6 +1046,21 @@
   "rivista": "Journal of Chemical Education",
   "vol": "76",
   "pagine": "378"
+ },
+ "10.1023/a:1004394418084": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "emile zuckerkandl linus pauling and the molecular evolutionary clock 1959 1965 1998 morgan g j",
+  "registro": "Crossref",
+  "titolo": "Emile Zuckerkandl, Linus Pauling, and the Molecular Evolutionary Clock, 1959–1965",
+  "anni": [
+   1998,
+   1998,
+   1998
+  ],
+  "rivista": "Journal of the History of Biology",
+  "vol": "31",
+  "pagine": "155-178"
  },
  "10.1023/a:1004468625863": {
   "ok": true,
@@ -1049,6 +1290,21 @@
   "vol": "192",
   "pagine": "1227-1232"
  },
+ "10.1038/2171110a0": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "dna restriction enzyme from e coli 1968 meselson m yuan r",
+  "registro": "Crossref",
+  "titolo": "DNA Restriction Enzyme from E. coli",
+  "anni": [
+   1968,
+   1968,
+   1968
+  ],
+  "rivista": "Nature",
+  "vol": "217",
+  "pagine": "1110-1114"
+ },
  "10.1038/217624a0": {
   "ok": true,
   "data": "2026-12-17",
@@ -1080,6 +1336,36 @@
   "vol": "219",
   "pagine": "808-810"
  },
+ "10.1038/2261209a0": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "rna dependent dna polymerase in virions of rna tumour viruses 1970 baltimore d",
+  "registro": "Crossref",
+  "titolo": "Viral RNA-dependent DNA Polymerase: RNA-dependent DNA Polymerase in Virions of RNA Tumour Viruses",
+  "anni": [
+   1970,
+   1970,
+   1970
+  ],
+  "rivista": "Nature",
+  "vol": "226",
+  "pagine": "1209-1211"
+ },
+ "10.1038/2261211a0": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "rna dependent dna polymerase in virions of rous sarcoma virus 1970 temin h m mizutani s",
+  "registro": "Crossref",
+  "titolo": "Viral RNA-dependent DNA Polymerase: RNA-dependent DNA Polymerase in Virions of Rous Sarcoma Virus",
+  "anni": [
+   1970,
+   1970,
+   1970
+  ],
+  "rivista": "Nature",
+  "vol": "226",
+  "pagine": "1211-1213"
+ },
  "10.1038/227561a0": {
   "ok": true,
   "data": "2026-12-17",
@@ -1109,6 +1395,68 @@
   "rivista": "Nature",
   "vol": "248",
   "pagine": "787-788"
+ },
+ "10.1038/256495a0": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "continuous cultures of fused cells secreting antibody of predefined specificity 1975 kohler g milstein c",
+  "registro": "Crossref",
+  "titolo": "Continuous cultures of fused cells secreting antibody of predefined specificity",
+  "anni": [
+   1975,
+   1975,
+   1975,
+   1975
+  ],
+  "rivista": "Nature",
+  "vol": "256",
+  "pagine": "495-497"
+ },
+ "10.1038/260170a0": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "dna related to the transforming gene s of avian sarcoma viruses is present in normal avian dna 1976 stehelin d varmus h e bishop j m vogt p k",
+  "registro": "Crossref",
+  "titolo": "DNA related to the transforming gene(s) of avian sarcoma viruses is present in normal avian DNA",
+  "anni": [
+   1976,
+   1976,
+   1976
+  ],
+  "rivista": "Nature",
+  "vol": "260",
+  "pagine": "170-173"
+ },
+ "10.1038/265687a0": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "nucleotide sequence of bacteriophage x174 dna 1977 sanger f air g m barrell b g brown n l coulson a r fiddes j c hutchison c a slocombe p m smith m",
+  "registro": "Crossref",
+  "titolo": "Nucleotide sequence of bacteriophage φX174 DNA",
+  "anni": [
+   1977,
+   1977,
+   1977
+  ],
+  "rivista": "Nature",
+  "vol": "265",
+  "pagine": "687-695"
+ },
+ "10.1038/271501a0": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "why genes in pieces 1978 gilbert w",
+  "registro": "Crossref",
+  "titolo": "Why genes in pieces?",
+  "anni": [
+   1978,
+   1978,
+   1978,
+   1978
+  ],
+  "rivista": "Nature",
+  "vol": "271",
+  "pagine": "501-501"
  },
  "10.1038/282189a0": {
   "ok": true,
@@ -1155,6 +1503,21 @@
   "vol": "287",
   "pagine": "755-758"
  },
+ "10.1038/290457a0": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "sequence and organization of the human mitochondrial genome 1981 anderson s bankier a t barrell b g de bruijn m h l coulson a r drouin j eperon i c nierlich d p roe b a sanger f schreier p h smith a j",
+  "registro": "Crossref",
+  "titolo": "Sequence and organization of the human mitochondrial genome",
+  "anni": [
+   1981,
+   1981,
+   1981
+  ],
+  "rivista": "Nature",
+  "vol": "290",
+  "pagine": "457-465"
+ },
  "10.1038/304035a0": {
   "ok": true,
   "data": "2026-12-17",
@@ -1170,6 +1533,82 @@
   "rivista": "Nature",
   "vol": "304",
   "pagine": "35-39"
+ },
+ "10.1038/306234a0": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "a polymorphic dna marker genetically linked to huntington s disease 1983 gusella j f wexler n s conneally p m naylor s l anderson m a tanzi r e watkins p c ottina k wallace m r sakaguchi a y young a b",
+  "registro": "Crossref",
+  "titolo": "A polymorphic DNA marker genetically linked to Huntington's disease",
+  "anni": [
+   1983,
+   1983,
+   1983
+  ],
+  "rivista": "Nature",
+  "vol": "306",
+  "pagine": "234-238"
+ },
+ "10.1038/314067a0": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "hypervariable minisatellite regions in human dna 1985 jeffreys a j wilson v thein s l",
+  "registro": "Crossref",
+  "titolo": "Hypervariable ‘minisatellite’ regions in human DNA",
+  "anni": [
+   1985,
+   1985,
+   1985
+  ],
+  "rivista": "Nature",
+  "vol": "314",
+  "pagine": "67-73"
+ },
+ "10.1038/316076a0": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "individual specific fingerprints of human dna 1985 jeffreys a j wilson v thein s l",
+  "registro": "Crossref",
+  "titolo": "Individual-specific ‘fingerprints’ of human DNA",
+  "anni": [
+   1985,
+   1985,
+   1985
+  ],
+  "rivista": "Nature",
+  "vol": "316",
+  "pagine": "76-79"
+ },
+ "10.1038/317818a0": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "positive identification of an immigration test case using human dna fingerprints 1985 jeffreys a j brookfield j f y semeonoff r",
+  "registro": "Crossref",
+  "titolo": "Positive identification of an immigration test-case using human DNA fingerprints",
+  "anni": [
+   1985,
+   1985,
+   1985,
+   1985
+  ],
+  "rivista": "Nature",
+  "vol": "317",
+  "pagine": "818-819"
+ },
+ "10.1038/321674a0": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "fluorescence detection in automated dna sequence analysis 1986 smith l m sanders j z kaiser r j hughes p dodd c connell c r heiner c kent s b h hood l e",
+  "registro": "Crossref",
+  "titolo": "Fluorescence detection in automated DNA sequence analysis",
+  "anni": [
+   1986,
+   1986,
+   1986
+  ],
+  "rivista": "Nature",
+  "vol": "321",
+  "pagine": "674-679"
  },
  "10.1038/35048077": {
   "ok": true,
@@ -1276,6 +1715,22 @@
   "rivista": "Nature",
   "vol": "380",
   "pagine": "152-154"
+ },
+ "10.1038/455290a": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "meetings that changed the world asilomar 1975 dna modification secured 2008 berg p",
+  "registro": "Crossref",
+  "titolo": "Asilomar 1975: DNA modification secured",
+  "anni": [
+   2008,
+   2008,
+   2008,
+   2008
+  ],
+  "rivista": "Nature",
+  "vol": "455",
+  "pagine": "290-291"
  },
  "10.1038/514550a": {
   "ok": true,
@@ -1414,6 +1869,22 @@
   "vol": "431",
   "pagine": "931-945"
  },
+ "10.1038/nature14447": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "complex archaea that bridge the gap between prokaryotes and eukaryotes 2015 spang a saw j h j rgensen s l et al",
+  "registro": "Crossref",
+  "titolo": "Complex archaea that bridge the gap between prokaryotes and eukaryotes",
+  "anni": [
+   2015,
+   2015,
+   2015,
+   2015
+  ],
+  "rivista": "Nature",
+  "vol": "521",
+  "pagine": "173-179"
+ },
  "10.1038/s41437-020-00394-6": {
   "ok": true,
   "data": "2026-12-17",
@@ -1429,6 +1900,22 @@
   "rivista": "Heredity",
   "vol": "126",
   "pagine": "565-576"
+ },
+ "10.1038/s41586-023-06186-2": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "inference and reconstruction of the heimdallarchaeial ancestry of eukaryotes 2023 eme l tamarit d caceres e f et al",
+  "registro": "Crossref",
+  "titolo": "Inference and reconstruction of the heimdallarchaeial ancestry of eukaryotes",
+  "anni": [
+   2023,
+   2023,
+   2023,
+   2023
+  ],
+  "rivista": "Nature",
+  "vol": "618",
+  "pagine": "992-999"
  },
  "10.1038/s41586-023-06490-x": {
   "ok": true,
@@ -1490,6 +1977,21 @@
   "rivista": "New England Journal of Medicine",
   "vol": "337",
   "pagine": "1436-1440"
+ },
+ "10.1056/nejmp048180": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "the cutter incident 50 years later 2005 offit p a",
+  "registro": "Crossref",
+  "titolo": "The Cutter Incident, 50 Years Later",
+  "anni": [
+   2005,
+   2005,
+   2005
+  ],
+  "rivista": "New England Journal of Medicine",
+  "vol": "352",
+  "pagine": "1411-1412"
  },
  "10.1073/pnas.0307971100": {
   "ok": true,
@@ -1747,6 +2249,22 @@
   "vol": "56",
   "pagine": "1891-1898"
  },
+ "10.1073/pnas.68.12.2913": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "specific cleavage of simian virus 40 dna by restriction endonuclease of hemophilus influenzae 1971 danna k nathans d",
+  "registro": "Crossref",
+  "titolo": "Specific cleavage of simian virus 40 DNA by restriction endonuclease of\n                    <i>Hemophilus influenzae</i>",
+  "anni": [
+   1971,
+   2011,
+   1971,
+   1971
+  ],
+  "rivista": "Proceedings of the National Academy of Sciences",
+  "vol": "68",
+  "pagine": "2913-2917"
+ },
  "10.1073/pnas.69.1.4": {
   "ok": true,
   "data": "2026-12-17",
@@ -1763,6 +2281,70 @@
   "vol": "69",
   "pagine": "4-6"
  },
+ "10.1073/pnas.69.10.2904": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "biochemical method for inserting new genetic information into dna of simian virus 40 circular sv40 dna molecules containing lambda phage genes and the galactose operon of escherichia coli 1972 jackson",
+  "registro": "Crossref",
+  "titolo": "Biochemical Method for Inserting New Genetic Information into DNA of Simian Virus 40: Circular SV40 DNA Molecules Containing Lambda Phage Genes and the Galactose Operon of\n                    <i>Escherichia coli</i>",
+  "anni": [
+   1972,
+   1972,
+   1972,
+   1972
+  ],
+  "rivista": "Proceedings of the National Academy of Sciences",
+  "vol": "69",
+  "pagine": "2904-2909"
+ },
+ "10.1073/pnas.69.11.3448": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "dna nucleotide sequence restricted by the ri endonuclease 1972 hedgpeth j goodman h m boyer h w",
+  "registro": "Crossref",
+  "titolo": "DNA Nucleotide Sequence Restricted by the RI Endonuclease",
+  "anni": [
+   1972,
+   1972,
+   1972,
+   1972
+  ],
+  "rivista": "Proceedings of the National Academy of Sciences",
+  "vol": "69",
+  "pagine": "3448-3452"
+ },
+ "10.1073/pnas.70.11.3240": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "construction of biologically functional bacterial plasmids in vitro 1973 cohen s n chang a c y boyer h w helling r b",
+  "registro": "Crossref",
+  "titolo": "Construction of Biologically Functional Bacterial Plasmids\n                    <i>In Vitro</i>",
+  "anni": [
+   1973,
+   1973,
+   1973,
+   1973
+  ],
+  "rivista": "Proceedings of the National Academy of Sciences",
+  "vol": "70",
+  "pagine": "3240-3244"
+ },
+ "10.1073/pnas.72.6.1981": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "summary statement of the asilomar conference on recombinant dna molecules 1975 berg p baltimore d brenner s roblin r o singer m f",
+  "registro": "Crossref",
+  "titolo": "Summary statement of the Asilomar conference on recombinant DNA molecules.",
+  "anni": [
+   1975,
+   1975,
+   1975,
+   1975
+  ],
+  "rivista": "Proceedings of the National Academy of Sciences",
+  "vol": "72",
+  "pagine": "1981-1984"
+ },
  "10.1073/pnas.74.11.5088": {
   "ok": true,
   "data": "2026-12-17",
@@ -1778,6 +2360,70 @@
   "rivista": "Proceedings of the National Academy of Sciences",
   "vol": "74",
   "pagine": "5088-5090"
+ },
+ "10.1073/pnas.74.12.5463": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "dna sequencing with chain terminating inhibitors 1977 sanger f nicklen s coulson a r",
+  "registro": "Crossref",
+  "titolo": "DNA sequencing with chain-terminating inhibitors",
+  "anni": [
+   1977,
+   1977,
+   1977,
+   1977
+  ],
+  "rivista": "Proceedings of the National Academy of Sciences",
+  "vol": "74",
+  "pagine": "5463-5467"
+ },
+ "10.1073/pnas.74.2.560": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "a new method for sequencing dna 1977 maxam a m gilbert w",
+  "registro": "Crossref",
+  "titolo": "A new method for sequencing DNA.",
+  "anni": [
+   1977,
+   1977,
+   1977,
+   1977
+  ],
+  "rivista": "Proceedings of the National Academy of Sciences",
+  "vol": "74",
+  "pagine": "560-564"
+ },
+ "10.1073/pnas.74.8.3171": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "spliced segments at the 5 terminus of adenovirus 2 late mrna 1977 berget s m moore c sharp p a",
+  "registro": "Crossref",
+  "titolo": "Spliced segments at the 5′ terminus of adenovirus 2 late mRNA",
+  "anni": [
+   1977,
+   1977,
+   1977,
+   1977
+  ],
+  "rivista": "Proceedings of the National Academy of Sciences",
+  "vol": "74",
+  "pagine": "3171-3175"
+ },
+ "10.1073/pnas.76.1.106": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "expression in escherichia coli of chemically synthesized genes for human insulin 1979 goeddel d v kleid d g bolivar f heyneker h l yansura d g crea r hirose t kraszewski a itakura k riggs a d",
+  "registro": "Crossref",
+  "titolo": "Expression in Escherichia coli of chemically synthesized genes for human insulin.",
+  "anni": [
+   1979,
+   1979,
+   1979,
+   1979
+  ],
+  "rivista": "Proceedings of the National Academy of Sciences",
+  "vol": "76",
+  "pagine": "106-110"
  },
  "10.1073/pnas.76.1.200": {
   "ok": true,
@@ -2236,6 +2882,21 @@
   "vol": "52",
   "pagine": "203-224"
  },
+ "10.1093/biomet/62.2.269": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "partial likelihood 1975 cox d r",
+  "registro": "Crossref",
+  "titolo": "Partial likelihood",
+  "anni": [
+   1975,
+   1975,
+   1975
+  ],
+  "rivista": "Biometrika",
+  "vol": "62",
+  "pagine": "269-276"
+ },
  "10.1093/genetics/1.1.1": {
   "ok": true,
   "data": "2026-12-17",
@@ -2283,6 +2944,22 @@
   "rivista": "Genetics",
   "vol": "28",
   "pagine": "491-511"
+ },
+ "10.1093/ije/30.1.31": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "commentary schairer and schoniger s forgotten tobacco epidemiology and the nazi quest for racial purity 2001 proctor r n",
+  "registro": "Crossref",
+  "titolo": "Commentary: Schairer and Schöniger's forgotten tobacco epidemiology and the Nazi quest for racial purity",
+  "anni": [
+   2001,
+   2001,
+   2001,
+   2001
+  ],
+  "rivista": "International Journal of Epidemiology",
+  "vol": "30",
+  "pagine": "31-34"
  },
  "10.1093/jnci/11.6.1269": {
   "ok": true,
@@ -2368,6 +3045,37 @@
   "vol": "6",
   "pagine": "2601-2610"
  },
+ "10.1093/nar/gkm688": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "dna sequencing bench to bedside and beyond 2007 hutchison c a iii",
+  "registro": "Crossref",
+  "titolo": "DNA sequencing: bench to bedside and beyond",
+  "anni": [
+   2007,
+   2007,
+   2007
+  ],
+  "rivista": "Nucleic Acids Research",
+  "vol": "35",
+  "pagine": "6227-6237"
+ },
+ "10.1093/nar/gkt990": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "highlights of the dna cutters a short history of the restriction enzymes 2014 loenen w a m dryden d t f raleigh e a wilson g g murray n e",
+  "registro": "Crossref",
+  "titolo": "Highlights of the DNA cutters: a short history of the restriction enzymes",
+  "anni": [
+   2014,
+   2013,
+   2013,
+   2013
+  ],
+  "rivista": "Nucleic Acids Research",
+  "vol": "42",
+  "pagine": "3-19"
+ },
  "10.1093/oxfordjournals.aje.a115904": {
   "ok": true,
   "data": "2026-12-17",
@@ -2396,6 +3104,21 @@
    1987
   ],
   "rivista": "Molecular Biology and Evolution"
+ },
+ "10.1097/00000441-195506000-00001": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "evaluation of 1954 field trial of poliomyelitis vaccine synopsis of summary report 1955 francis t korns r f",
+  "registro": "Crossref",
+  "titolo": "EVALUATION OF 1954 FIELD TRIAL OF POLIOMYELITIS VACCINE: SYNOPSIS OF SUMMARY REPORT",
+  "anni": [
+   1955,
+   1955,
+   1955
+  ],
+  "rivista": "The American Journal of the Medical Sciences",
+  "vol": "229",
+  "pagine": "603-612"
  },
  "10.1098/rsbm.1963.0006": {
   "ok": true,
@@ -2757,6 +3480,22 @@
   "vol": "39",
   "pagine": "783-791"
  },
+ "10.1111/j.2517-6161.1958.tb00292.x": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "the regression analysis of binary sequences 1958 cox d r",
+  "registro": "Crossref",
+  "titolo": "The Regression Analysis of Binary Sequences",
+  "anni": [
+   1958,
+   2018,
+   1958,
+   1958
+  ],
+  "rivista": "Journal of the Royal Statistical Society Series B: Statistical Methodology",
+  "vol": "20",
+  "pagine": "215-232"
+ },
  "10.1111/j.2517-6161.1972.tb00899.x": {
   "ok": true,
   "data": "2026-12-17",
@@ -2924,6 +3663,21 @@
   "vol": "164",
   "pagine": "788-798"
  },
+ "10.1126/science.185.4148.303": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "potential biohazards of recombinant dna molecules 1974 berg p baltimore d boyer h w cohen s n davis r w hogness d s nathans d roblin r watson j d weissman s zinder n d",
+  "registro": "Crossref",
+  "titolo": "Potential Biohazards of Recombinant DNA Molecules",
+  "anni": [
+   1974,
+   1974,
+   1974
+  ],
+  "rivista": "Science",
+  "vol": "185",
+  "pagine": "303-303"
+ },
  "10.1126/science.2047873": {
   "ok": true,
   "data": "2026-12-17",
@@ -2938,6 +3692,51 @@
   "rivista": "Science",
   "vol": "252",
   "pagine": "1651-1656"
+ },
+ "10.1126/science.2448875": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "primer directed enzymatic amplification of dna with a thermostable dna polymerase 1988 saiki r k gelfand d h stoffel s scharf s j higuchi r horn g t mullis k b erlich h a",
+  "registro": "Crossref",
+  "titolo": "Primer-Directed Enzymatic Amplification of DNA with a Thermostable DNA Polymerase",
+  "anni": [
+   1988,
+   1988,
+   1988
+  ],
+  "rivista": "Science",
+  "vol": "239",
+  "pagine": "487-491"
+ },
+ "10.1126/science.2475911": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "identification of the cystic fibrosis gene cloning and characterization of complementary dna 1989 riordan j r rommens j m kerem b alon n rozmahel r grzelczak z zielenski j lok s plavsic n chou j l dru",
+  "registro": "Crossref",
+  "titolo": "Identification of the Cystic Fibrosis Gene: Cloning and Characterization of Complementary DNA",
+  "anni": [
+   1989,
+   1989,
+   1989
+  ],
+  "rivista": "Science",
+  "vol": "245",
+  "pagine": "1066-1073"
+ },
+ "10.1126/science.2570460": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "identification of the cystic fibrosis gene genetic analysis 1989 kerem b rommens j m buchanan j a markiewicz d cox t k chakravarti a buchwald m tsui l c",
+  "registro": "Crossref",
+  "titolo": "Identification of the Cystic Fibrosis Gene: Genetic Analysis",
+  "anni": [
+   1989,
+   1989,
+   1989
+  ],
+  "rivista": "Science",
+  "vol": "245",
+  "pagine": "1073-1080"
  },
  "10.1126/science.270.5244.1945": {
   "ok": true,
@@ -2983,6 +3782,21 @@
   "rivista": "Science",
   "vol": "277",
   "pagine": "1453-1462"
+ },
+ "10.1126/science.2772657": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "identification of the cystic fibrosis gene chromosome walking and jumping 1989 rommens j m iannuzzi m c kerem b drumm m l melmer g dean m rozmahel r cole j l kennedy d hidaka n zsiga m buchwald m rior",
+  "registro": "Crossref",
+  "titolo": "Identification of the Cystic Fibrosis Gene: Chromosome Walking and Jumping",
+  "anni": [
+   1989,
+   1989,
+   1989
+  ],
+  "rivista": "Science",
+  "vol": "245",
+  "pagine": "1059-1065"
  },
  "10.1126/science.2781285": {
   "ok": true,
@@ -3089,6 +3903,21 @@
   "vol": "227",
   "pagine": "1435-1441"
  },
+ "10.1126/science.2999980": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "enzymatic amplification of globin genomic sequences and restriction site analysis for diagnosis of sickle cell anemia 1985 saiki r k scharf s faloona f mullis k b horn g t erlich h a arnheim n",
+  "registro": "Crossref",
+  "titolo": "Enzymatic Amplification of β-Globin Genomic Sequences and Restriction Site Analysis for Diagnosis of Sickle Cell Anemia",
+  "anni": [
+   1985,
+   1985,
+   1985
+  ],
+  "rivista": "Science",
+  "vol": "230",
+  "pagine": "1350-1354"
+ },
  "10.1126/science.300.5625.1484": {
   "ok": false,
   "data": "2026-12-17",
@@ -3140,6 +3969,21 @@
   "vol": "231",
   "pagine": "1055-1056"
  },
+ "10.1126/science.412251": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "expression in escherichia coli of a chemically synthesized gene for the hormone somatostatin 1977 itakura k hirose t crea r riggs a d heyneker h l bolivar f boyer h w",
+  "registro": "Crossref",
+  "titolo": "Expression in\n            <i>Escherichia coli</i>\n            of a Chemically Synthesized Gene for the Hormone Somatostatin",
+  "anni": [
+   1977,
+   1977,
+   1977
+  ],
+  "rivista": "Science",
+  "vol": "198",
+  "pagine": "1056-1063"
+ },
  "10.1126/science.6304883": {
   "ok": true,
   "data": "2026-12-17",
@@ -3170,6 +4014,21 @@
   "vol": "66",
   "pagine": "84-87"
  },
+ "10.1126/science.6844921": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "human platelet derived growth factor pdgf amino terminal amino acid sequence 1983 antoniades h n hunkapiller m w",
+  "registro": "Crossref",
+  "titolo": "Human Platelet-Derived Growth Factor (PDGF): Amino-Terminal Amino Acid Sequence",
+  "anni": [
+   1983,
+   1983,
+   1983
+  ],
+  "rivista": "Science",
+  "vol": "220",
+  "pagine": "963-965"
+ },
  "10.1126/science.71.1828.44": {
   "ok": true,
   "data": "2026-12-17",
@@ -3184,6 +4043,21 @@
   "rivista": "Science",
   "vol": "71",
   "pagine": "44-46"
+ },
+ "10.1126/science.7280687": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "similar amino acid sequences chance or common ancestry 1981 doolittle r f",
+  "registro": "Crossref",
+  "titolo": "Similar Amino Acid Sequences: Chance or Common Ancestry?",
+  "anni": [
+   1981,
+   1981,
+   1981
+  ],
+  "rivista": "Science",
+  "vol": "214",
+  "pagine": "149-159"
  },
  "10.1126/science.7542800": {
   "ok": true,
@@ -3244,6 +4118,21 @@
   "rivista": "Journal of Bacteriology",
   "vol": "64",
   "pagine": "679-699"
+ },
+ "10.1128/jb.98.1.289-297.1969": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "thermus aquaticus gen n and sp n a nonsporulating extreme thermophile 1969 brock t d freeze h",
+  "registro": "Crossref",
+  "titolo": "<i>Thermus aquaticus</i>\n            gen. n. and sp. n., a Nonsporulating Extreme Thermophile",
+  "anni": [
+   1969,
+   1969,
+   1969
+  ],
+  "rivista": "Journal of Bacteriology",
+  "vol": "98",
+  "pagine": "289-297"
  },
  "10.1136/bmj.1.4877.1451": {
   "ok": true,
@@ -3383,9 +4272,9 @@
   "pagine": "295-300"
  },
  "10.1182/blood.v21.6.699.699": {
-  "ok": false,
+  "ok": true,
   "data": "2026-12-17",
-  "firma": "the effect of 6 mercaptopurine on the duration of steroid induced remissions in acute leukemia a model for evaluation of other potentially useful therapy 1963 freireich e j gehan e frei e schroeder l ",
+  "firma": "the effect of 6 mercaptopurine on the duration of steroid induced remissions in acute leukemia a model for evaluation of other potentially useful therapy 1963 acute leukemia group b freireich e j geha",
   "registro": "Crossref",
   "titolo": "The Effect of 6-Mercaptopurine on the Duration of Steroid-induced Remissions in Acute Leukemia: A Model for Evaluation of Other Potentially Useful Therapy",
   "anni": [
@@ -3396,6 +4285,21 @@
   "rivista": "Blood",
   "vol": "21",
   "pagine": "699-716"
+ },
+ "10.1186/1747-5333-1-7": {
+  "ok": false,
+  "data": "2026-12-17",
+  "firma": "the effects of business practices licensing and intellectual property on development and dissemination of the polymerase chain reaction case study 2006 fore j jr wiechers i r cook deegan r",
+  "registro": "Crossref",
+  "titolo": "",
+  "anni": [
+   2006,
+   2006,
+   2006
+  ],
+  "rivista": "Journal of Biomedical Discovery and Collaboration",
+  "vol": "1",
+  "pagine": "7"
  },
  "10.1214/08-sts256": {
   "ok": true,
@@ -3532,6 +4436,21 @@
   "vol": "7",
   "pagine": "e1002021"
  },
+ "10.1371/journal.pgen.1003344": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "problem solved an interview with sir edwin southern 2013 gitschier j",
+  "registro": "Crossref",
+  "titolo": "Problem Solved: An Interview with Sir Edwin Southern",
+  "anni": [
+   2013,
+   2013,
+   2013
+  ],
+  "rivista": "PLoS Genetics",
+  "vol": "9",
+  "pagine": "e1003344"
+ },
  "10.1515/bchm2.1924.135.5-6.203": {
   "ok": true,
   "data": "2026-12-17",
@@ -3625,6 +4544,21 @@
   "rivista": "Genetics and Molecular Biology",
   "vol": "22",
   "pagine": "261-272"
+ },
+ "10.2105/ajph.41.3.279": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "epidemiological approaches to heart disease the framingham study 1951 dawber t r meadors g f moore f e",
+  "registro": "Crossref",
+  "titolo": "Epidemiological Approaches to Heart Disease: The Framingham Study",
+  "anni": [
+   1951,
+   1951,
+   1951
+  ],
+  "rivista": "American Journal of Public Health and the Nations Health",
+  "vol": "41",
+  "pagine": "279-286"
  },
  "10.2307/1535510": {
   "ok": true,

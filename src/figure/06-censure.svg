@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 437" class="figura">
+<text class="tt" x="34" y="18">Ventun pazienti, una riga ciascuno</text>
+<circle class="ra" cx="39" cy="43" r="4.6"/><text class="ts" x="50" y="47">ricaduta</text>
+<circle class="rc" cx="141" cy="43" r="4.4"/><circle class="fg" cx="141" cy="43" r="4.4"/><text class="ts" x="152" y="47">ancora in remissione all’ultima osservazione: censurato</text>
+<path class="fq" d="M34 62V389"/><path class="fq" d="M109.6 62V389"/><path class="fq" d="M185.1 62V389"/><path class="fq" d="M260.7 62V389"/><path class="fq" d="M336.2 62V389"/><path class="fq" d="M411.8 62V389"/><path class="fq" d="M487.3 62V389"/><path class="fq" d="M562.9 62V389"/>
+<path class="fg2" d="M34 74H124.7"/><circle class="ra" cx="124.7" cy="74" r="4.6"/>
+<path class="fg2" d="M34 89H124.7"/><circle class="ra" cx="124.7" cy="89" r="4.6"/>
+<path class="fg2" d="M34 104H124.7"/><circle class="ra" cx="124.7" cy="104" r="4.6"/>
+<path class="fg2" d="M34 119H124.7"/><circle class="rc" cx="124.7" cy="119" r="4.4"/><circle class="fg" cx="124.7" cy="119" r="4.4"/>
+<path class="fg2" d="M34 134H139.8"/><circle class="ra" cx="139.8" cy="134" r="4.6"/>
+<path class="fg2" d="M34 149H170"/><circle class="rc" cx="170" cy="149" r="4.4"/><circle class="fg" cx="170" cy="149" r="4.4"/>
+<path class="fg2" d="M34 164H185.1"/><circle class="ra" cx="185.1" cy="164" r="4.6"/>
+<path class="fg2" d="M34 179H185.1"/><circle class="rc" cx="185.1" cy="179" r="4.4"/><circle class="fg" cx="185.1" cy="179" r="4.4"/>
+<path class="fg2" d="M34 194H200.2"/><circle class="rc" cx="200.2" cy="194" r="4.4"/><circle class="fg" cx="200.2" cy="194" r="4.4"/>
+<path class="fg2" d="M34 209H230.4"/><circle class="ra" cx="230.4" cy="209" r="4.6"/>
+<path class="fg2" d="M34 224H275.8"/><circle class="ra" cx="275.8" cy="224" r="4.6"/>
+<path class="fg2" d="M34 239H290.9"/><circle class="rc" cx="290.9" cy="239" r="4.4"/><circle class="fg" cx="290.9" cy="239" r="4.4"/>
+<path class="fg2" d="M34 254H321.1"/><circle class="rc" cx="321.1" cy="254" r="4.4"/><circle class="fg" cx="321.1" cy="254" r="4.4"/>
+<path class="fg2" d="M34 269H336.2"/><circle class="rc" cx="336.2" cy="269" r="4.4"/><circle class="fg" cx="336.2" cy="269" r="4.4"/>
+<path class="fg2" d="M34 284H366.4"/><circle class="ra" cx="366.4" cy="284" r="4.6"/>
+<path class="fg2" d="M34 299H381.6"/><circle class="ra" cx="381.6" cy="299" r="4.6"/>
+<path class="fg2" d="M34 314H411.8"/><circle class="rc" cx="411.8" cy="314" r="4.4"/><circle class="fg" cx="411.8" cy="314" r="4.4"/>
+<path class="fg2" d="M34 329H517.6"/><circle class="rc" cx="517.6" cy="329" r="4.4"/><circle class="fg" cx="517.6" cy="329" r="4.4"/>
+<path class="fg2" d="M34 344H517.6"/><circle class="rc" cx="517.6" cy="344" r="4.4"/><circle class="fg" cx="517.6" cy="344" r="4.4"/>
+<path class="fg2" d="M34 359H547.8"/><circle class="rc" cx="547.8" cy="359" r="4.4"/><circle class="fg" cx="547.8" cy="359" r="4.4"/>
+<path class="fg2" d="M34 374H562.9"/><circle class="rc" cx="562.9" cy="374" r="4.4"/><circle class="fg" cx="562.9" cy="374" r="4.4"/>
+<path class="fq2" d="M34 391H578M34 391v6M109.6 391v6M185.1 391v6M260.7 391v6M336.2 391v6M411.8 391v6M487.3 391v6M562.9 391v6"/>
+<text class="ts" x="34" y="412" text-anchor="middle">0</text><text class="ts" x="109.6" y="412" text-anchor="middle">5</text><text class="ts" x="185.1" y="412" text-anchor="middle">10</text><text class="ts" x="260.7" y="412" text-anchor="middle">15</text><text class="ts" x="336.2" y="412" text-anchor="middle">20</text><text class="ts" x="411.8" y="412" text-anchor="middle">25</text><text class="ts" x="487.3" y="412" text-anchor="middle">30</text><text class="ts" x="562.9" y="412" text-anchor="middle">35</text>
+<text class="ts" x="578" y="431" text-anchor="end">settimane di remissione</text>
+</svg>

@@ -50,7 +50,7 @@ const valore = (curva, t) => curva.reduce((s, [ti, si]) => (ti <= t ? si : s), 1
 <text class="ts" x="${f(X(30))}" y="${y0 + 22}" text-anchor="middle">30</text>
 <text class="ts" x="${x1 + 8}" y="${y0 + 44}" text-anchor="end">settimane in remissione</text>
 <text class="tt" x="${f(X(24.4))}" y="${f(Y(0.448) - 30)}">6-mercaptopurina</text>
-<text class="ta" x="${f(X(13.4))}" y="${f(Y(0.19) + 2)}">placebo</text>
+<text class="ta" x="${f(X(23.8))}" y="${f(Y(0.1))}">placebo</text>
 <path class="fg2" d="${[10, 20, 30].map((t) => `M${f(X(t))} ${y0}v6`).join('')}"/>
 </svg>
 `;
@@ -117,7 +117,7 @@ ${tac.map((t) => `<path class="fq" d="M${f(X(t))} ${yA - 12}V${yB}"/>`).join('')
 ${righe}
 <path class="fq2" d="M${x0} ${yB + 2}H${x1}${tac.map((t) => `M${f(X(t))} ${yB + 2}v6`).join('')}"/>
 ${tac.map((t) => `<text class="ts" x="${f(X(t))}" y="${yB + 23}" text-anchor="middle">${t}</text>`).join('')}
-<text class="ts" x="${x1}" y="${yB + 42}" text-anchor="end">settimane dall’inizio del trattamento</text>
+<text class="ts" x="${x1}" y="${yB + 42}" text-anchor="end">settimane di remissione</text>
 </svg>
 `;
   fs.writeFileSync(path.join(OUT, '06-censure.svg'), svg);

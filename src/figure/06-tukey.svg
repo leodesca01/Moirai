@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 344" class="figura">
+<text class="tt" x="0" y="18">Le stesse 21 durate, scritte e disegnate</text>
+<path class="fg2" d="M66 36V148"/>
+<text class="at" x="56" y="54" text-anchor="end">0</text><text class="at" x="78" y="54" style="letter-spacing:.5em">1122344</text>
+<text class="at" x="56" y="76" text-anchor="end">0</text><text class="at" x="78" y="76" style="letter-spacing:.5em">558888</text>
+<text class="at" x="56" y="98" text-anchor="end">1</text><text class="at" x="78" y="98" style="letter-spacing:.5em">1122</text>
+<text class="at" x="56" y="120" text-anchor="end">1</text><text class="at" x="78" y="120" style="letter-spacing:.5em">57</text>
+<text class="at" x="56" y="142" text-anchor="end">2</text><text class="at" x="78" y="142" style="letter-spacing:.5em">23</text>
+<text class="ta" x="290" y="54">Ramo e foglia: a sinistra le decine,</text>
+<text class="ta" x="290" y="73">a destra le unità. Ogni riga copre</text>
+<text class="ta" x="290" y="92">cinque valori; la riga «0 | 5588 88»</text>
+<text class="ta" x="290" y="111">dice due 5 e quattro 8. La sagoma è</text>
+<text class="ta" x="290" y="130">già un istogramma, e i numeri restano.</text>
+<circle class="r2" cx="61.5" cy="226" r="3.4"/><circle class="r2" cx="61.5" cy="217" r="3.4"/><circle class="r2" cx="83" cy="226" r="3.4"/><circle class="r2" cx="83" cy="217" r="3.4"/><circle class="r2" cx="104.5" cy="226" r="3.4"/><circle class="r2" cx="126" cy="226" r="3.4"/><circle class="r2" cx="126" cy="217" r="3.4"/><circle class="r2" cx="147.5" cy="226" r="3.4"/><circle class="r2" cx="147.5" cy="217" r="3.4"/><circle class="r2" cx="212" cy="226" r="3.4"/><circle class="r2" cx="212" cy="217" r="3.4"/><circle class="r2" cx="212" cy="208" r="3.4"/><circle class="r2" cx="212" cy="199" r="3.4"/><circle class="r2" cx="276.5" cy="226" r="3.4"/><circle class="r2" cx="276.5" cy="217" r="3.4"/><circle class="r2" cx="298" cy="226" r="3.4"/><circle class="r2" cx="298" cy="217" r="3.4"/><circle class="r2" cx="362.5" cy="226" r="3.4"/><circle class="r2" cx="405.5" cy="226" r="3.4"/><circle class="r2" cx="513" cy="226" r="3.4"/><circle class="r2" cx="534.5" cy="226" r="3.4"/>
+<path class="fg2" d="M61.5 255H126M298 255H534.5"/>
+<rect class="zu" x="126" y="240" width="172" height="30"/>
+<path class="fg sa" style="stroke-width:3" d="M212 240v30"/>
+<path class="fa" d="M61.5 275v10"/><text class="ts" x="61.5" y="298" text-anchor="middle">minimo</text><text class="at" x="61.5" y="316" text-anchor="middle">1</text><path class="fa" d="M126 275v10"/><text class="ts" x="126" y="298" text-anchor="middle">cerniera</text><text class="at" x="126" y="316" text-anchor="middle">4</text><path class="fa" d="M212 275v10"/><text class="ts" x="212" y="298" text-anchor="middle">mediana</text><text class="at" x="212" y="316" text-anchor="middle">8</text><path class="fa" d="M298 275v10"/><text class="ts" x="298" y="298" text-anchor="middle">cerniera</text><text class="at" x="298" y="316" text-anchor="middle">12</text><path class="fa" d="M534.5 275v10"/><text class="ts" x="534.5" y="298" text-anchor="middle">massimo</text><text class="at" x="534.5" y="316" text-anchor="middle">23</text>
+<text class="ta" x="600" y="194" text-anchor="end">Scatola e baffi: metà dei dati</text>
+<text class="ta" x="600" y="213" text-anchor="end">sta dentro la scatola.</text>
+</svg>

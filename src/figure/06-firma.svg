@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 520" class="figura">
+<path class="fq2" d="M64 50V446H500"/>
+<path class="fq" d="M64 256H492"/>
+<path class="fg2" style="stroke-width:5" d="M64 66H75.9V102.2H87.8V138.4H99.7V156.5H111.6V192.7H123.4V228.9H159.1V301.2H194.8V337.4H206.7V373.6H242.3V391.7H266.1V409.8H325.6V427.9H337.4V446H337.4"/>
+<path class="fg" style="stroke-width:7" d="M64 66H135.3V120.3H147.2V139.4H182.9V159.9H218.6V183.7H254.2V207.6H325.6V241.6H337.4V275.7H480.1"/>
+<path class="fg" style="stroke-width:3" d="M135.3 109.3v22M171 128.4v22M182.9 148.9v22M194.8 148.9v22M266.1 196.6v22M289.9 196.6v22M301.8 196.6v22M361.2 264.7v22M444.4 264.7v22M444.4 264.7v22M468.2 264.7v22M480.1 264.7v22"/>
+<text class="ts" x="54" y="70" text-anchor="end">1</text>
+<text class="ts" x="54" y="260" text-anchor="end">½</text>
+<text class="ts" x="54" y="450" text-anchor="end">0</text>
+<text class="ts" x="182.9" y="468" text-anchor="middle">10</text>
+<text class="ts" x="301.8" y="468" text-anchor="middle">20</text>
+<text class="ts" x="420.7" y="468" text-anchor="middle">30</text>
+<text class="ts" x="500" y="490" text-anchor="end">settimane in remissione</text>
+<text class="tt" x="354.1" y="245.8">6-mercaptopurina</text>
+<text class="ta" x="347" y="408">placebo</text>
+<path class="fg2" d="M182.9 446v6M301.8 446v6M420.7 446v6"/>
+</svg>
