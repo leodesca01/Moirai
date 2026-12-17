@@ -46,7 +46,7 @@
     sfondo.append(s('line', { x1: x0, x2: x1, y1: 92, y2: 92 }));
     tacche.forEach(([l, t], i) => {
       sfondo.append(s('line', { x1: XL(l), x2: XL(l), y1: 86, y2: 98 }));
-      sfondo.append(s('text', { x: XL(l), y: i === 1 ? 130 : 116, 'text-anchor': i === 0 ? 'start' : i === 4 ? 'end' : 'middle', text: t }));
+      sfondo.append(s('text', { x: i === 1 ? XL(l) - 6 : XL(l), y: i === 1 ? 136 : 116, 'text-anchor': i === 0 || i === 1 ? 'start' : i === 4 ? 'end' : 'middle', text: t }));
     });
     sfondo.append(s('text', { x: x0, y: 20, text: 'tempo della ricerca esaustiva, in scala logaritmica' }));
     const letConto = M.letture([{ id: 'c', etichetta: 'conformazioni' }, { id: 't', etichetta: 'tempo per provarle tutte' }, { id: 'u', etichetta: 'età dell’universo' }]);
@@ -67,7 +67,7 @@
     const st = { seq: 's20', seme: 1, T: 0.4, mosse: 0, migliore: 0, trovatoA: 0, traccia: [] };
     const csq = M.scelta({ etichetta: 'Catena', valore: 's20', opzioni: [{ v: 's20', t: '20 residui' }, { v: 's25', t: '25' }, { v: 's36', t: '36' }], su: (v) => { st.seq = v; nuova(); } });
     const ct = M.cursore({ etichetta: 'Temperatura T', min: 0.1, max: 2, passo: 0.05, valore: st.T, formato: (v) => num(v, 2), su: (v) => { st.T = v; } });
-    const WR = 640, HR = 400;
+    const WR = 640, HR = 340;
     const ret = s('svg', { viewBox: `0 0 ${WR} ${HR}`, role: 'img' });
     M.zoom(ret, WR);
     const gCat = s('g'), gTr = s('g');
@@ -78,7 +78,7 @@
 
     el.append(M.due(
       h('div', { class: 'lv-pal' }, M.palco(barra, ret),
-        h('p', { class: 'w-dida', html: 'In alto la barra arriva al tempo di una ricerca che prova le conformazioni una alla volta. In basso la catena sul reticolo: residui idrofobici scuri, polari chiari; le linee tratteggiate sono i contatti tra idrofobici, ciascuno vale −1. La curva in basso a destra segue l’energia; la linea orizzontale è il minimo.' })),
+        h('p', { class: 'w-dida', html: 'In alto la barra arriva al tempo di una ricerca che prova le conformazioni una alla volta. In basso la catena sul reticolo: residui idrofobici pieni, polari vuoti; le linee tratteggiate sono i contatti tra idrofobici, ciascuno vale −1. La curva in basso a destra segue l’energia; la linea orizzontale è il minimo.' })),
       M.pannello(cn.el, ck.el, cv.el, letConto.el, h('hr', { class: 'lv-sep' }), csq.el, ct.el,
         h('div', { class: 'w-riga' }, bVia, M.bottone('Nuova estrazione', () => { st.seme++; nuova(); })),
         letRet.el, esito)),
@@ -163,7 +163,7 @@
     function disegna() {
       let ax = Infinity, bx = -Infinity, ay = Infinity, by = -Infinity;
       for (let i = 0; i < n; i++) { ax = Math.min(ax, x[i]); bx = Math.max(bx, x[i]); ay = Math.min(ay, y[i]); by = Math.max(by, y[i]); }
-      const lato = Math.min(34, (WR - 40) / (bx - ax + 1), (HR - 40) / (by - ay + 1));
+      const lato = Math.min(44, (WR - 40) / (bx - ax + 1), (HR - 40) / (by - ay + 1));
       const ox = WR / 2 - ((ax + bx) / 2) * lato, oy = HR / 2 + ((ay + by) / 2) * lato;
       const X = (i) => ox + x[i] * lato, Y = (i) => oy - y[i] * lato;
       const pezzi = [];
@@ -172,7 +172,7 @@
       for (let i = 0; i < n; i++) if (Hh[i]) for (let j = i + 2; j < n; j++) if (Hh[j] && Math.abs(x[i] - x[j]) + Math.abs(y[i] - y[j]) === 1) pezzi.push(s('line', { x1: X(i), y1: Y(i), x2: X(j), y2: Y(j), stroke: 'var(--w-acc)', 'stroke-width': 2.5, 'stroke-dasharray': '4 4' }));
       pezzi.unshift(s('path', { d, fill: 'none', stroke: 'var(--w-fg2)', 'stroke-width': Math.max(2, lato * 0.16), 'stroke-linejoin': 'round' }));
       const rr = Math.max(4, lato * 0.3);
-      for (let i = 0; i < n; i++) pezzi.push(s('circle', { cx: X(i), cy: Y(i), r: rr, fill: Hh[i] ? 'var(--w-fg2)' : 'var(--w-bg)', stroke: Hh[i] ? 'var(--w-fg)' : 'var(--w-fg2)', 'stroke-width': 2 }));
+      for (let i = 0; i < n; i++) pezzi.push(s('circle', { cx: X(i), cy: Y(i), r: rr, fill: Hh[i] ? 'var(--w-fg)' : 'var(--w-bg)', stroke: Hh[i] ? 'var(--w-fg)' : 'var(--w-fg2)', 'stroke-width': 2 }));
       gCat.replaceChildren(...pezzi);
       // traccia dell'energia
       const tx0 = WR - 190, tw = 176, ty0 = HR - 14, th = 70, emin = SEQ[st.seq].min;
@@ -184,7 +184,7 @@
         s('line', { x1: tx0, x2: tx0 + tw, y1: TY(emin), y2: TY(emin), stroke: 'var(--w-fg2)', 'stroke-dasharray': '3 3' }),
         s('line', { x1: tx0, x2: tx0 + tw, y1: ty0, y2: ty0, stroke: 'var(--w-riga)' }),
         s('path', { d: dt, fill: 'none', stroke: 'var(--w-acc)', 'stroke-width': 2 }),
-        s('text', { class: 'w-txt', x: tx0 + tw, y: TY(emin) - 6, 'text-anchor': 'end', text: `minimo ${emin}` }));
+        s('text', { class: 'w-txt', x: tx0 + tw, y: TY(emin) - 6, 'text-anchor': 'end', text: `minimo ${String(emin).replace('-', '−')}` }));
       ret.setAttribute('aria-label', `Catena di ${n} residui sul reticolo, energia ${E}, minimo possibile ${emin}.`);
     }
     function racconta() {

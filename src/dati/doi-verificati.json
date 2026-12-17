@@ -29,6 +29,111 @@
   "vol": "158",
   "pagine": "1266"
  },
+ "10.1001/jama.1992.03490170092032": {
+  "ok": false,
+  "data": "2026-12-17",
+  "firma": "evidence based medicine a new approach to teaching the practice of medicine 1992 evidence based medicine working group",
+  "registro": "Crossref",
+  "titolo": "Evidence-Based Medicine: A New Approach to Teaching the Practice of Medicine",
+  "anni": [
+   1992,
+   1992,
+   1992
+  ],
+  "rivista": "JAMA",
+  "vol": "268",
+  "pagine": "2420"
+ },
+ "10.1001/jama.1996.03540080059030": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "improving the quality of reporting of randomized controlled trials the consort statement 1996 begg c cho m eastwood s et al",
+  "registro": "Crossref",
+  "titolo": "Improving the Quality of Reporting of Randomized Controlled Trials: The CONSORT Statement",
+  "anni": [
+   1996,
+   1996,
+   1996
+  ],
+  "rivista": "JAMA",
+  "vol": "276",
+  "pagine": "637"
+ },
+ "10.1001/jama.2024.19662": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "expanded newborn screening using genome sequencing for early actionable conditions 2025 ziegler a koval burt c kay d m et al",
+  "registro": "Crossref",
+  "titolo": "Expanded Newborn Screening Using Genome Sequencing for Early Actionable Conditions",
+  "anni": [
+   2025,
+   2025,
+   2025
+  ],
+  "rivista": "JAMA",
+  "vol": "333",
+  "pagine": "232"
+ },
+ "10.1001/jama.2025.13350": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "transparent reporting of observational studies emulating a target trial the target statement 2025 cashin a g hansford h j hernan m a et al",
+  "registro": "Crossref",
+  "titolo": "Transparent Reporting of Observational Studies Emulating a Target Trial—The TARGET Statement",
+  "anni": [
+   2025,
+   2025,
+   2025
+  ],
+  "rivista": "JAMA",
+  "vol": "334",
+  "pagine": "1084"
+ },
+ "10.1001/jama.2025.7707": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "characterization of research grant terminations at the national institutes of health 2025 liu m kadakia k t patel v r et al",
+  "registro": "Crossref",
+  "titolo": "Characterization of Research Grant Terminations at the National Institutes of Health",
+  "anni": [
+   2025,
+   2025,
+   2025
+  ],
+  "rivista": "JAMA",
+  "vol": "334",
+  "pagine": "534"
+ },
+ "10.1001/jama.288.3.321": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "risks and benefits of estrogen plus progestin in healthy postmenopausal women principal results from the women s health initiative randomized controlled trial 2002 writing group for the women s health",
+  "registro": "Crossref",
+  "titolo": "Risks and Benefits of Estrogen Plus Progestin in Healthy Postmenopausal Women: Principal Results From the Women's Health Initiative Randomized Controlled Trial",
+  "anni": [
+   2002,
+   2002,
+   2002
+  ],
+  "rivista": "JAMA: The Journal of the American Medical Association",
+  "vol": "288",
+  "pagine": "321-333"
+ },
+ "10.1001/jamainternmed.2021.2626": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "external validation of a widely implemented proprietary sepsis prediction model in hospitalized patients 2021 wong a otles e donnelly j p et al",
+  "registro": "Crossref",
+  "titolo": "External Validation of a Widely Implemented Proprietary Sepsis Prediction Model in Hospitalized Patients",
+  "anni": [
+   2021,
+   2021,
+   2021
+  ],
+  "rivista": "JAMA Internal Medicine",
+  "vol": "181",
+  "pagine": "1065"
+ },
  "10.1002/(sici)1097-0134(199707)28:3<405::aid-prot10>3.0.co;2-l": {
   "ok": true,
   "data": "2026-12-17",
@@ -186,6 +291,22 @@
   "vol": "2",
   "pagine": "151-153"
  },
+ "10.1002/sim.3680": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "the bugs project evolution critique and future directions 2009 lunn d spiegelhalter d thomas a best n",
+  "registro": "Crossref",
+  "titolo": "The BUGS project: Evolution, critique and future directions",
+  "anni": [
+   2009,
+   2009,
+   2009,
+   2009
+  ],
+  "rivista": "Statistics in Medicine",
+  "vol": "28",
+  "pagine": "3049-3067"
+ },
  "10.1006/jmbi.1993.1413": {
   "ok": true,
   "data": "2026-12-17",
@@ -245,6 +366,20 @@
   "rivista": "Journal of Molecular Biology",
   "vol": "268",
   "pagine": "209-225"
+ },
+ "10.1007/978-1-4612-2544-7_5": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "wavelab and reproducible research 1995 buckheit j b donoho d l",
+  "registro": "Crossref",
+  "titolo": "WaveLab and Reproducible Research",
+  "anni": [
+   1995,
+   1995,
+   1995
+  ],
+  "rivista": "Lecture Notes in Statistics",
+  "pagine": "55-81"
  },
  "10.1007/978-1-4899-4541-9": {
   "ok": true,
@@ -410,6 +545,21 @@
   "rivista": "CHANCE",
   "vol": "22",
   "pagine": "6-13"
+ },
+ "10.1007/s00239-004-0046-3": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "intervening sequences of regularly spaced prokaryotic repeats derive from foreign genetic elements 2005 mojica f j m diez villasenor c garcia martinez j soria e",
+  "registro": "Crossref",
+  "titolo": "Intervening Sequences of Regularly Spaced Prokaryotic Repeats Derive from Foreign Genetic Elements",
+  "anni": [
+   2005,
+   2005,
+   2005
+  ],
+  "rivista": "Journal of Molecular Evolution",
+  "vol": "60",
+  "pagine": "174-182"
  },
  "10.1007/s00418-024-02279-9": {
   "ok": true,
@@ -747,6 +897,21 @@
   "vol": "12",
   "pagine": "1-8"
  },
+ "10.1016/0092-8674(87)90646-5": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "site directed mutagenesis by gene targeting in mouse embryo derived stem cells 1987 thomas k r capecchi m r",
+  "registro": "Crossref",
+  "titolo": "Site-directed mutagenesis by gene targeting in mouse embryo-derived stem cells",
+  "anni": [
+   1987,
+   1987,
+   1987
+  ],
+  "rivista": "Cell",
+  "vol": "51",
+  "pagine": "503-512"
+ },
  "10.1016/0092-8674(93)90529-y": {
   "ok": true,
   "data": "2026-12-17",
@@ -792,6 +957,51 @@
   "vol": "72",
   "pagine": "971-983"
  },
+ "10.1016/0097-8485(93)85004-v": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "genmark parallel gene recognition for both dna strands 1993 borodovsky m mcininch j",
+  "registro": "Crossref",
+  "titolo": "GENMARK: Parallel gene recognition for both DNA strands",
+  "anni": [
+   1993,
+   1993,
+   1993
+  ],
+  "rivista": "Computers &amp; Chemistry",
+  "vol": "17",
+  "pagine": "123-133"
+ },
+ "10.1016/0197-2456(86)90046-2": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "meta analysis in clinical trials 1986 dersimonian r laird n",
+  "registro": "Crossref",
+  "titolo": "Meta-analysis in clinical trials",
+  "anni": [
+   1986,
+   1986,
+   1986
+  ],
+  "rivista": "Controlled Clinical Trials",
+  "vol": "7",
+  "pagine": "177-188"
+ },
+ "10.1016/0270-0255(86)90088-6": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "a new approach to causal inference in mortality studies with a sustained exposure period application to control of the healthy worker survivor effect 1986 robins j",
+  "registro": "Crossref",
+  "titolo": "A new approach to causal inference in mortality studies with a sustained exposure period—application to control of the healthy worker survivor effect",
+  "anni": [
+   1986,
+   1986,
+   1986
+  ],
+  "rivista": "Mathematical Modelling",
+  "vol": "7",
+  "pagine": "1393-1512"
+ },
  "10.1016/0378-1119(88)90330-7": {
   "ok": true,
   "data": "2026-12-17",
@@ -806,6 +1016,21 @@
   "rivista": "Gene",
   "vol": "73",
   "pagine": "237-244"
+ },
+ "10.1016/0378-1119(92)90691-h": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "primary structure of the aequorea victoria green fluorescent protein 1992 prasher d c eckenrode v k ward w w prendergast f g cormier m j",
+  "registro": "Crossref",
+  "titolo": "Primary structure of the Aequorea victoria green-fluorescent protein",
+  "anni": [
+   1992,
+   1992,
+   1992
+  ],
+  "rivista": "Gene",
+  "vol": "111",
+  "pagine": "229-233"
  },
  "10.1016/0888-7543(88)90007-9": {
   "ok": true,
@@ -897,6 +1122,36 @@
   "vol": "101",
   "pagine": "5-22"
  },
+ "10.1016/j.cell.2006.07.024": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "induction of pluripotent stem cells from mouse embryonic and adult fibroblast cultures by defined factors 2006 takahashi k yamanaka s",
+  "registro": "Crossref",
+  "titolo": "Induction of Pluripotent Stem Cells from Mouse Embryonic and Adult Fibroblast Cultures by Defined Factors",
+  "anni": [
+   2006,
+   2006,
+   2006
+  ],
+  "rivista": "Cell",
+  "vol": "126",
+  "pagine": "663-676"
+ },
+ "10.1016/j.cell.2007.11.019": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "induction of pluripotent stem cells from adult human fibroblasts by defined factors 2007 takahashi k tanabe k ohnuki m narita m ichisaka t tomoda k yamanaka s",
+  "registro": "Crossref",
+  "titolo": "Induction of Pluripotent Stem Cells from Adult Human Fibroblasts by Defined Factors",
+  "anni": [
+   2007,
+   2007,
+   2007
+  ],
+  "rivista": "Cell",
+  "vol": "131",
+  "pagine": "861-872"
+ },
  "10.1016/j.cell.2015.04.044": {
   "ok": true,
   "data": "2026-12-17",
@@ -941,6 +1196,21 @@
   "rivista": "Cell",
   "vol": "162",
   "pagine": "184-197"
+ },
+ "10.1016/j.cell.2015.12.041": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "the heroes of crispr 2016 lander e s",
+  "registro": "Crossref",
+  "titolo": "The Heroes of CRISPR",
+  "anni": [
+   2016,
+   2016,
+   2016
+  ],
+  "rivista": "Cell",
+  "vol": "164",
+  "pagine": "18-28"
  },
  "10.1016/j.cell.2016.11.038": {
   "ok": true,
@@ -1002,6 +1272,21 @@
   "vol": "177",
   "pagine": "1888-1902.e21"
  },
+ "10.1016/j.cell.2019.10.033": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "screening human embryos for polygenic traits has limited utility 2019 karavani e zuk o zeevi d et al",
+  "registro": "Crossref",
+  "titolo": "Screening Human Embryos for Polygenic Traits Has Limited Utility",
+  "anni": [
+   2019,
+   2019,
+   2019
+  ],
+  "rivista": "Cell",
+  "vol": "179",
+  "pagine": "1424-1435.e8"
+ },
  "10.1016/j.cell.2020.04.035": {
   "ok": true,
   "data": "2026-12-17",
@@ -1062,6 +1347,36 @@
   "vol": "186",
   "pagine": "1103-1114"
  },
+ "10.1016/j.cell.2024.11.015": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "how to build the virtual cell with artificial intelligence priorities and opportunities 2024 bunne c roohani y rosen y et al",
+  "registro": "Crossref",
+  "titolo": "How to build the virtual cell with artificial intelligence: Priorities and opportunities",
+  "anni": [
+   2024,
+   2024,
+   2024
+  ],
+  "rivista": "Cell",
+  "vol": "187",
+  "pagine": "7045-7063"
+ },
+ "10.1016/j.cell.2025.06.008": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "virtual cell challenge toward a turing test for the virtual cell 2025 roohani y h hua t j tung p y et al",
+  "registro": "Crossref",
+  "titolo": "Virtual Cell Challenge: Toward a Turing test for the virtual cell",
+  "anni": [
+   2025,
+   2025,
+   2025
+  ],
+  "rivista": "Cell",
+  "vol": "188",
+  "pagine": "3370-3374"
+ },
  "10.1016/j.celrep.2012.08.003": {
   "ok": true,
   "data": "2026-12-17",
@@ -1091,6 +1406,21 @@
   "rivista": "Cell Systems",
   "vol": "8",
   "pagine": "281-291.e9"
+ },
+ "10.1016/j.cortex.2012.12.016": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "registered reports a new publishing initiative at cortex 2013 chambers c d",
+  "registro": "Crossref",
+  "titolo": "Registered Reports: A new publishing initiative at Cortex",
+  "anni": [
+   2013,
+   2013,
+   2013
+  ],
+  "rivista": "Cortex",
+  "vol": "49",
+  "pagine": "609-610"
  },
  "10.1016/j.cub.2013.11.060": {
   "ok": true,
@@ -1122,6 +1452,51 @@
   "vol": "25",
   "pagine": "R526-R532"
  },
+ "10.1016/j.gim.2023.101052": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "clinical utility of polygenic risk scores for embryo selection a points to consider statement of the american college of medical genetics and genomics acmg 2024 grebe t a khushf g greally j m et al",
+  "registro": "Crossref",
+  "titolo": "Clinical utility of polygenic risk scores for embryo selection: A points to consider statement of the American College of Medical Genetics and Genomics (ACMG)",
+  "anni": [
+   2024,
+   2024,
+   2024
+  ],
+  "rivista": "Genetics in Medicine",
+  "vol": "26",
+  "pagine": "101052"
+ },
+ "10.1016/j.gim.2025.101402": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "calibration of additional computational tools expands clingen recommendation options for variant classification with pp3 bp4 criteria 2025 bergquist t stenton s l nadeau e a w et al",
+  "registro": "Crossref",
+  "titolo": "Calibration of additional computational tools expands ClinGen recommendation options for variant classification with PP3/BP4 criteria",
+  "anni": [
+   2025,
+   2025,
+   2025
+  ],
+  "rivista": "Genetics in Medicine",
+  "vol": "27",
+  "pagine": "101402"
+ },
+ "10.1016/j.immuni.2005.06.008": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "suppression of rna recognition by toll like receptors the impact of nucleoside modification and the evolutionary origin of rna 2005 kariko k buckstein m ni h weissman d",
+  "registro": "Crossref",
+  "titolo": "Suppression of RNA Recognition by Toll-like Receptors: The Impact of Nucleoside Modification and the Evolutionary Origin of RNA",
+  "anni": [
+   2005,
+   2005,
+   2005
+  ],
+  "rivista": "Immunity",
+  "vol": "23",
+  "pagine": "165-175"
+ },
  "10.1016/j.je.2016.12.005": {
   "ok": true,
   "data": "2026-12-17",
@@ -1136,6 +1511,51 @@
   "rivista": "Journal of Epidemiology",
   "vol": "27",
   "pagine": "S2-S8"
+ },
+ "10.1016/j.patter.2023.100804": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "leakage and the reproducibility crisis in machine learning based science 2023 kapoor s narayanan a",
+  "registro": "Crossref",
+  "titolo": "Leakage and the reproducibility crisis in machine-learning-based science",
+  "anni": [
+   2023,
+   2023,
+   2023
+  ],
+  "rivista": "Patterns",
+  "vol": "4",
+  "pagine": "100804"
+ },
+ "10.1016/j.tim.2016.06.005": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "on the origin of crispr cas technology from prokaryotes to mammals 2016 mojica f j m montoliu l",
+  "registro": "Crossref",
+  "titolo": "On the Origin of CRISPR-Cas Technology: From Prokaryotes to Mammals",
+  "anni": [
+   2016,
+   2016,
+   2016
+  ],
+  "rivista": "Trends in Microbiology",
+  "vol": "24",
+  "pagine": "811-820"
+ },
+ "10.1016/j.ymgme.2003.08.016": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "fatal systemic inflammatory response syndrome in a ornithine transcarbamylase deficient patient following adenoviral gene transfer 2003 raper s e chirmule n lee f s wivel n a bagg a gao g p wilson j m",
+  "registro": "Crossref",
+  "titolo": "Fatal systemic inflammatory response syndrome in a ornithine transcarbamylase deficient patient following adenoviral gene transfer",
+  "anni": [
+   2003,
+   2003,
+   2003
+  ],
+  "rivista": "Molecular Genetics and Metabolism",
+  "vol": "80",
+  "pagine": "148-158"
  },
  "10.1016/s0006-3495(71)86192-1": {
   "ok": true,
@@ -1451,6 +1871,21 @@
   "vol": "327",
   "pagine": "507-508"
  },
+ "10.1016/s0140-6736(88)92833-4": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "randomised trial of intravenous streptokinase oral aspirin both or neither among 17 187 cases of suspected acute myocardial infarction isis 2 1988 isis 2 collaborative group",
+  "registro": "Crossref",
+  "titolo": "RANDOMISED TRIAL OF INTRAVENOUS STREPTOKINASE, ORAL ASPIRIN, BOTH, OR NEITHER AMONG 17 187 CASES OF SUSPECTED ACUTE MYOCARDIAL INFARCTION: ISIS-2",
+  "anni": [
+   1988,
+   1988,
+   1988
+  ],
+  "rivista": "The Lancet",
+  "vol": "332",
+  "pagine": "349-360"
+ },
  "10.1016/s0140-6736(97)02174-0": {
   "ok": true,
   "data": "2026-12-17",
@@ -1655,6 +2090,36 @@
   "vol": "45",
   "pagine": "5-32"
  },
+ "10.1037/a0021524": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "feeling the future experimental evidence for anomalous retroactive influences on cognition and affect 2011 bem d j",
+  "registro": "Crossref",
+  "titolo": "Feeling the future: Experimental evidence for anomalous retroactive influences on cognition and affect.",
+  "anni": [
+   2011,
+   2011,
+   2011
+  ],
+  "rivista": "Journal of Personality and Social Psychology",
+  "vol": "100",
+  "pagine": "407-425"
+ },
+ "10.1037/h0037350": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "estimating causal effects of treatments in randomized and nonrandomized studies 1974 rubin d b",
+  "registro": "Crossref",
+  "titolo": "Estimating causal effects of treatments in randomized and nonrandomized studies.",
+  "anni": [
+   1974,
+   1974,
+   1974
+  ],
+  "rivista": "Journal of Educational Psychology",
+  "vol": "66",
+  "pagine": "688-701"
+ },
  "10.1038/015492a0": {
   "ok": true,
   "data": "2026-12-17",
@@ -1838,6 +2303,21 @@
   "rivista": "Nature",
   "vol": "182",
   "pagine": "596-596"
+ },
+ "10.1038/185416a0": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "structure of haemoglobin a three dimensional fourier synthesis at 5 5 a resolution obtained by x ray analysis 1960 perutz m f rossmann m g cullis a f muirhead h will g north a c t",
+  "registro": "Crossref",
+  "titolo": "Structure of Hæmoglobin: A Three-Dimensional Fourier Synthesis at 5.5-Å. Resolution, Obtained by X-Ray Analysis",
+  "anni": [
+   1960,
+   1960,
+   1960
+  ],
+  "rivista": "Nature",
+  "vol": "185",
+  "pagine": "416-422"
  },
  "10.1038/185422a0": {
   "ok": true,
@@ -2250,6 +2730,21 @@
   "vol": "321",
   "pagine": "674-679"
  },
+ "10.1038/330576a0": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "targetted correction of a mutant hprt gene in mouse embryonic stem cells 1987 doetschman t gregg r g maeda n hooper m l melton d w thompson s smithies o",
+  "registro": "Crossref",
+  "titolo": "Targetted correction of a mutant HPRT gene in mouse embryonic stem cells",
+  "anni": [
+   1987,
+   1987,
+   1987
+  ],
+  "rivista": "Nature",
+  "vol": "330",
+  "pagine": "576-578"
+ },
  "10.1038/340245a0": {
   "ok": true,
   "data": "2026-12-17",
@@ -2294,6 +2789,36 @@
   "rivista": "Nature",
   "vol": "403",
   "pagine": "623-627"
+ },
+ "10.1038/35002125": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "a synthetic oscillatory network of transcriptional regulators 2000 elowitz m b leibler s",
+  "registro": "Crossref",
+  "titolo": "A synthetic oscillatory network of transcriptional regulators",
+  "anni": [
+   2000,
+   2000,
+   2000
+  ],
+  "rivista": "Nature",
+  "vol": "403",
+  "pagine": "335-338"
+ },
+ "10.1038/35002131": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "construction of a genetic toggle switch in escherichia coli 2000 gardner t s cantor c r collins j j",
+  "registro": "Crossref",
+  "titolo": "Construction of a genetic toggle switch in Escherichia coli",
+  "anni": [
+   2000,
+   2000,
+   2000
+  ],
+  "rivista": "Nature",
+  "vol": "403",
+  "pagine": "339-342"
  },
  "10.1038/35021093": {
   "ok": true,
@@ -2402,6 +2927,21 @@
   "vol": "411",
   "pagine": "41-42"
  },
+ "10.1038/35078107": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "duplexes of 21 nucleotide rnas mediate rna interference in cultured mammalian cells 2001 elbashir s m harborth j lendeckel w yalcin a weber k tuschl t",
+  "registro": "Crossref",
+  "titolo": "Duplexes of 21-nucleotide RNAs mediate RNA interference in cultured mammalian cells",
+  "anni": [
+   2001,
+   2001,
+   2001
+  ],
+  "rivista": "Nature",
+  "vol": "411",
+  "pagine": "494-498"
+ },
  "10.1038/35888": {
   "ok": true,
   "data": "2026-12-17",
@@ -2462,6 +3002,21 @@
   "vol": "380",
   "pagine": "152-154"
  },
+ "10.1038/385810a0": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "viable offspring derived from fetal and adult mammalian cells 1997 wilmut i schnieke a e mcwhir j kind a j campbell k h s",
+  "registro": "Crossref",
+  "titolo": "Viable offspring derived from fetal and adult mammalian cells",
+  "anni": [
+   1997,
+   1997,
+   1997
+  ],
+  "rivista": "Nature",
+  "vol": "385",
+  "pagine": "810-813"
+ },
  "10.1038/415530a": {
   "ok": true,
   "data": "2026-12-17",
@@ -2508,6 +3063,22 @@
   "rivista": "Nature",
   "vol": "478",
   "pagine": "440-440"
+ },
+ "10.1038/483531a": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "raise standards for preclinical cancer research 2012 begley c g ellis l m",
+  "registro": "Crossref",
+  "titolo": "Raise standards for preclinical cancer research",
+  "anni": [
+   2012,
+   2012,
+   2012,
+   2012
+  ],
+  "rivista": "Nature",
+  "vol": "483",
+  "pagine": "531-533"
  },
  "10.1038/500141a": {
   "ok": true,
@@ -2647,6 +3218,70 @@
   "rivista": "British Journal of Cancer",
   "vol": "35",
   "pagine": "1-39"
+ },
+ "10.1038/clpt.2009.68": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "i spy 2 an adaptive breast cancer trial design in the setting of neoadjuvant chemotherapy 2009 barker a d sigman c c kelloff g j hylton n m berry d a esserman l j",
+  "registro": "Crossref",
+  "titolo": "I-SPY 2: An Adaptive Breast Cancer Trial Design in the Setting of Neoadjuvant Chemotherapy",
+  "anni": [
+   2009,
+   2009,
+   2009,
+   2009
+  ],
+  "rivista": "Clinical Pharmacology &amp; Therapeutics",
+  "vol": "86",
+  "pagine": "97-100"
+ },
+ "10.1038/d41586-019-00726-5": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "adopt a moratorium on heritable genome editing 2019 lander e s baylis f zhang f charpentier e berg p et al",
+  "registro": "Crossref",
+  "titolo": "Adopt a moratorium on heritable genome editing",
+  "anni": [
+   2019,
+   2019,
+   2019,
+   2019
+  ],
+  "rivista": "Nature",
+  "vol": "567",
+  "pagine": "165-168"
+ },
+ "10.1038/d41586-019-00857-9": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "scientists rise up against statistical significance 2019 amrhein v greenland s mcshane b",
+  "registro": "Crossref",
+  "titolo": "Scientists rise up against statistical significance",
+  "anni": [
+   2019,
+   2019,
+   2019,
+   2019
+  ],
+  "rivista": "Nature",
+  "vol": "567",
+  "pagine": "305-307"
+ },
+ "10.1038/d41586-020-00001-y": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "what crispr baby prison sentences mean for research 2020 cyranoski d",
+  "registro": "Crossref",
+  "titolo": "What CRISPR-baby prison sentences mean for research",
+  "anni": [
+   2020,
+   2020,
+   2020,
+   2020
+  ],
+  "rivista": "Nature",
+  "vol": "577",
+  "pagine": "154-155"
  },
  "10.1038/d41586-023-01313-5": {
   "ok": true,
@@ -3018,6 +3653,22 @@
   "vol": "468",
   "pagine": "1053-1060"
  },
+ "10.1038/nature09886": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "crispr rna maturation by trans encoded small rna and host factor rnase iii 2011 deltcheva e chylinski k sharma c m gonzales k chao y pirzada z a eckert m r vogel j charpentier e",
+  "registro": "Crossref",
+  "titolo": "CRISPR RNA maturation by trans-encoded small RNA and host factor RNase III",
+  "anni": [
+   2011,
+   2011,
+   2011,
+   2011
+  ],
+  "rivista": "Nature",
+  "vol": "471",
+  "pagine": "602-607"
+ },
  "10.1038/nature11234": {
   "ok": true,
   "data": "2026-12-17",
@@ -3049,6 +3700,22 @@
   "rivista": "Nature",
   "vol": "489",
   "pagine": "57-74"
+ },
+ "10.1038/nature12051": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "high level semi synthetic production of the potent antimalarial artemisinin 2013 paddon c j westfall p j pitera d j et al",
+  "registro": "Crossref",
+  "titolo": "High-level semi-synthetic production of the potent antimalarial artemisinin",
+  "anni": [
+   2013,
+   2013,
+   2013,
+   2013
+  ],
+  "rivista": "Nature",
+  "vol": "496",
+  "pagine": "528-532"
  },
  "10.1038/nature12517": {
   "ok": true,
@@ -3178,6 +3845,22 @@
   "vol": "530",
   "pagine": "228-232"
  },
+ "10.1038/nature17946": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "programmable editing of a target base in genomic dna without double stranded dna cleavage 2016 komor a c kim y b packer m s zuris j a liu d r",
+  "registro": "Crossref",
+  "titolo": "Programmable editing of a target base in genomic DNA without double-stranded DNA cleavage",
+  "anni": [
+   2016,
+   2016,
+   2016,
+   2016
+  ],
+  "rivista": "Nature",
+  "vol": "533",
+  "pagine": "420-424"
+ },
  "10.1038/nature19057": {
   "ok": true,
   "data": "2026-12-17",
@@ -3193,6 +3876,22 @@
   "rivista": "Nature",
   "vol": "536",
   "pagine": "285-291"
+ },
+ "10.1038/nature24644": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "programmable base editing of a t to g c in genomic dna without dna cleavage 2017 gaudelli n m komor a c rees h a packer m s badran a h bryson d i liu d r",
+  "registro": "Crossref",
+  "titolo": "Programmable base editing of A•T to G•C in genomic DNA without DNA cleavage",
+  "anni": [
+   2017,
+   2017,
+   2017,
+   2017
+  ],
+  "rivista": "Nature",
+  "vol": "551",
+  "pagine": "464-471"
  },
  "10.1038/nature750": {
   "ok": true,
@@ -3274,6 +3973,22 @@
   "vol": "32",
   "pagine": "381-386"
  },
+ "10.1038/nbt.3117": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "guide seq enables genome wide profiling of off target cleavage by crispr cas nucleases 2015 tsai s q zheng z nguyen n t et al",
+  "registro": "Crossref",
+  "titolo": "GUIDE-seq enables genome-wide profiling of off-target cleavage by CRISPR-Cas nucleases",
+  "anni": [
+   2015,
+   2014,
+   2014,
+   2014
+  ],
+  "rivista": "Nature Biotechnology",
+  "vol": "33",
+  "pagine": "187-197"
+ },
  "10.1038/nbt.3192": {
   "ok": true,
   "data": "2026-12-17",
@@ -3305,6 +4020,22 @@
   "rivista": "Nature Biotechnology",
   "vol": "34",
   "pagine": "518-524"
+ },
+ "10.1038/nbt.3439": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "a crispr cas9 gene drive system targeting female reproduction in the malaria mosquito vector anopheles gambiae 2016 hammond a galizi r kyrou k et al",
+  "registro": "Crossref",
+  "titolo": "A CRISPR-Cas9 gene drive system targeting female reproduction in the malaria mosquito vector Anopheles gambiae",
+  "anni": [
+   2016,
+   2016,
+   2016,
+   2016
+  ],
+  "rivista": "Nature Biotechnology",
+  "vol": "34",
+  "pagine": "78-83"
  },
  "10.1038/nbt.3519": {
   "ok": true,
@@ -3733,6 +4464,22 @@
   "vol": "4",
   "pagine": "207-214"
  },
+ "10.1038/nn1525": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "millisecond timescale genetically targeted optical control of neural activity 2005 boyden e s zhang f bamberg e nagel g deisseroth k",
+  "registro": "Crossref",
+  "titolo": "Millisecond-timescale, genetically targeted optical control of neural activity",
+  "anni": [
+   2005,
+   2005,
+   2005,
+   2005
+  ],
+  "rivista": "Nature Neuroscience",
+  "vol": "8",
+  "pagine": "1263-1268"
+ },
  "10.1038/nprot.2017.149": {
   "ok": true,
   "data": "2026-12-17",
@@ -3765,6 +4512,22 @@
   "vol": "11",
   "pagine": "733-739"
  },
+ "10.1038/s41431-021-01000-x": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "the use of polygenic risk scores in pre implantation genetic testing an unproven unethical practice 2022 forzano f antonova o clarke a et al",
+  "registro": "Crossref",
+  "titolo": "The use of polygenic risk scores in pre-implantation genetic testing: an unproven, unethical practice",
+  "anni": [
+   2022,
+   2021,
+   2021,
+   2021
+  ],
+  "rivista": "European Journal of Human Genetics",
+  "vol": "30",
+  "pagine": "493-495"
+ },
  "10.1038/s41437-020-00394-6": {
   "ok": true,
   "data": "2026-12-17",
@@ -3795,6 +4558,20 @@
   "rivista": "Nature Communications",
   "vol": "10"
  },
+ "10.1038/s41467-022-28419-0": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "mark release recapture experiment in burkina faso demonstrates reduced fitness and dispersal of genetically modified sterile malaria mosquitoes 2022 yao f a millogo a a epopa p s et al",
+  "registro": "Crossref",
+  "titolo": "Mark-release-recapture experiment in Burkina Faso demonstrates reduced fitness and dispersal of genetically-modified sterile malaria mosquitoes",
+  "anni": [
+   2022,
+   2022,
+   2022
+  ],
+  "rivista": "Nature Communications",
+  "vol": "13"
+ },
  "10.1038/s41467-023-43458-x": {
   "ok": true,
   "data": "2026-12-17",
@@ -3822,6 +4599,21 @@
   ],
   "rivista": "Nature Communications",
   "vol": "16"
+ },
+ "10.1038/s41562-017-0189-z": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "redefine statistical significance 2018 benjamin d j berger j o johannesson m et al",
+  "registro": "Crossref",
+  "titolo": "Redefine statistical significance",
+  "anni": [
+   2017,
+   2017,
+   2017
+  ],
+  "rivista": "Nature Human Behaviour",
+  "vol": "2",
+  "pagine": "6-10"
  },
  "10.1038/s41576-023-00586-w": {
   "ok": true,
@@ -3934,6 +4726,22 @@
   "rivista": "Nature",
   "vol": "570",
   "pagine": "523-527"
+ },
+ "10.1038/s41586-019-1711-4": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "search and replace genome editing without double strand breaks or donor dna 2019 anzalone a v randolph p b davis j r et al",
+  "registro": "Crossref",
+  "titolo": "Search-and-replace genome editing without double-strand breaks or donor DNA",
+  "anni": [
+   2019,
+   2019,
+   2019,
+   2019
+  ],
+  "rivista": "Nature",
+  "vol": "576",
+  "pagine": "149-157"
  },
  "10.1038/s41586-019-1923-7": {
   "ok": true,
@@ -4079,6 +4887,38 @@
   "vol": "613",
   "pagine": "508-518"
  },
+ "10.1038/s41586-023-05896-x": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "a draft human pangenome reference 2023 liao w w asri m ebler j et al",
+  "registro": "Crossref",
+  "titolo": "A draft human pangenome reference",
+  "anni": [
+   2023,
+   2023,
+   2023,
+   2023
+  ],
+  "rivista": "Nature",
+  "vol": "617",
+  "pagine": "312-324"
+ },
+ "10.1038/s41586-023-06139-9": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "transfer learning enables predictions in network biology 2023 theodoris c v xiao l chopra a et al",
+  "registro": "Crossref",
+  "titolo": "Transfer learning enables predictions in network biology",
+  "anni": [
+   2023,
+   2023,
+   2023,
+   2023
+  ],
+  "rivista": "Nature",
+  "vol": "618",
+  "pagine": "616-624"
+ },
  "10.1038/s41586-023-06186-2": {
   "ok": true,
   "data": "2026-12-17",
@@ -4110,6 +4950,22 @@
   "rivista": "Nature",
   "vol": "620",
   "pagine": "1089-1100"
+ },
+ "10.1038/s41586-023-06457-y": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "the complete sequence of a human y chromosome 2023 rhie a nurk s cechova m et al",
+  "registro": "Crossref",
+  "titolo": "The complete sequence of a human Y chromosome",
+  "anni": [
+   2023,
+   2023,
+   2023,
+   2023
+  ],
+  "rivista": "Nature",
+  "vol": "621",
+  "pagine": "344-354"
  },
  "10.1038/s41586-023-06490-x": {
   "ok": true,
@@ -4143,6 +4999,38 @@
   "vol": "630",
   "pagine": "493-500"
  },
+ "10.1038/s41586-025-08816-3": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "complete sequencing of ape genomes 2025 yoo d rhie a hebbar p et al",
+  "registro": "Crossref",
+  "titolo": "Complete sequencing of ape genomes",
+  "anni": [
+   2025,
+   2025,
+   2025,
+   2025
+  ],
+  "rivista": "Nature",
+  "vol": "641",
+  "pagine": "401-418"
+ },
+ "10.1038/s41586-025-09272-9": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "whole genome sequencing of 490 640 uk biobank participants 2025 uk biobank whole genome sequencing consortium",
+  "registro": "Crossref",
+  "titolo": "Whole-genome sequencing of 490,640 UK Biobank participants",
+  "anni": [
+   2025,
+   2025,
+   2025,
+   2025
+  ],
+  "rivista": "Nature",
+  "vol": "645",
+  "pagine": "692-701"
+ },
  "10.1038/s41586-025-09721-5": {
   "ok": true,
   "data": "2026-12-17",
@@ -4158,6 +5046,70 @@
   "rivista": "Nature",
   "vol": "649",
   "pagine": "183-193"
+ },
+ "10.1038/s41586-025-10014-0": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "advancing regulatory variant effect prediction with alphagenome 2026 avsec z latysheva n cheng j et al",
+  "registro": "Crossref",
+  "titolo": "Advancing regulatory variant effect prediction with AlphaGenome",
+  "anni": [
+   2026,
+   2026,
+   2026,
+   2026
+  ],
+  "rivista": "Nature",
+  "vol": "649",
+  "pagine": "1206-1218"
+ },
+ "10.1038/s41586-026-10644-y": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "accelerating scientific discovery with co scientist 2026 gottweis j weng w h daryin a et al",
+  "registro": "Crossref",
+  "titolo": "Accelerating scientific discovery with Co-Scientist",
+  "anni": [
+   2026,
+   2026,
+   2026,
+   2026
+  ],
+  "rivista": "Nature",
+  "vol": "655",
+  "pagine": "487-496"
+ },
+ "10.1038/s41586-026-10652-y": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "a multi agent system for automating scientific discovery 2026 ghareeb a e chang b mitchener l et al",
+  "registro": "Crossref",
+  "titolo": "A multi-agent system for automating scientific discovery",
+  "anni": [
+   2026,
+   2026,
+   2026,
+   2026
+  ],
+  "rivista": "Nature",
+  "vol": "655",
+  "pagine": "497-505"
+ },
+ "10.1038/s41587-019-0217-9": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "accurate circular consensus long read sequencing improves variant detection and assembly of a human genome 2019 wenger a m peluso p rowell w j et al",
+  "registro": "Crossref",
+  "titolo": "Accurate circular consensus long-read sequencing improves variant detection and assembly of a human genome",
+  "anni": [
+   2019,
+   2019,
+   2019,
+   2019
+  ],
+  "rivista": "Nature Biotechnology",
+  "vol": "37",
+  "pagine": "1155-1162"
  },
  "10.1038/s41587-019-0379-5": {
   "ok": true,
@@ -4239,6 +5191,54 @@
   "vol": "52",
   "pagine": "242-243"
  },
+ "10.1038/s41588-020-0669-3": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "guidelines for human gene nomenclature 2020 bruford e a braschi b denny p et al",
+  "registro": "Crossref",
+  "titolo": "Guidelines for human gene nomenclature",
+  "anni": [
+   2020,
+   2020,
+   2020,
+   2020
+  ],
+  "rivista": "Nature Genetics",
+  "vol": "52",
+  "pagine": "754-758"
+ },
+ "10.1038/s41588-023-01524-6": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "benchmarking of deep neural networks for predicting personal gene expression from dna sequence highlights shortcomings 2023 sasse a ng b spiro a e et al",
+  "registro": "Crossref",
+  "titolo": "Benchmarking of deep neural networks for predicting personal gene expression from DNA sequence highlights shortcomings",
+  "anni": [
+   2023,
+   2023,
+   2023,
+   2023
+  ],
+  "rivista": "Nature Genetics",
+  "vol": "55",
+  "pagine": "2060-2064"
+ },
+ "10.1038/s41588-023-01574-w": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "personal transcriptome variation is poorly explained by current genomic deep learning models 2023 huang c shuai r w baokar p et al",
+  "registro": "Crossref",
+  "titolo": "Personal transcriptome variation is poorly explained by current genomic deep learning models",
+  "anni": [
+   2023,
+   2023,
+   2023,
+   2023
+  ],
+  "rivista": "Nature Genetics",
+  "vol": "55",
+  "pagine": "2056-2059"
+ },
  "10.1038/s41591-020-1061-7": {
   "ok": true,
   "data": "2026-12-17",
@@ -4270,6 +5270,22 @@
   "rivista": "Nature Medicine",
   "vol": "26",
   "pagine": "1509-1511"
+ },
+ "10.1038/s41591-021-01351-4": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "partial recovery of visual function in a blind patient after optogenetic therapy 2021 sahel j a boulanger scemama e pagot c et al",
+  "registro": "Crossref",
+  "titolo": "Partial recovery of visual function in a blind patient after optogenetic therapy",
+  "anni": [
+   2021,
+   2021,
+   2021,
+   2021
+  ],
+  "rivista": "Nature Medicine",
+  "vol": "27",
+  "pagine": "1223-1229"
  },
  "10.1038/s41592-018-0046-7": {
   "ok": true,
@@ -4367,6 +5383,22 @@
   "vol": "18",
   "pagine": "9-14"
  },
+ "10.1038/s41592-021-01252-x": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "effective gene expression prediction from sequence by integrating long range interactions 2021 avsec z agarwal v visentin d et al",
+  "registro": "Crossref",
+  "titolo": "Effective gene expression prediction from sequence by integrating long-range interactions",
+  "anni": [
+   2021,
+   2021,
+   2021,
+   2021
+  ],
+  "rivista": "Nature Methods",
+  "vol": "18",
+  "pagine": "1196-1203"
+ },
  "10.1038/s41592-021-01336-8": {
   "ok": true,
   "data": "2026-12-17",
@@ -4399,6 +5431,22 @@
   "vol": "21",
   "pagine": "110-116"
  },
+ "10.1038/s41592-025-02772-6": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "deep learning based gene perturbation effect prediction does not yet outperform simple linear baselines 2025 ahlmann eltze c huber w anders s",
+  "registro": "Crossref",
+  "titolo": "Deep-learning-based gene perturbation effect prediction does not yet outperform simple linear baselines",
+  "anni": [
+   2025,
+   2025,
+   2025,
+   2025
+  ],
+  "rivista": "Nature Methods",
+  "vol": "22",
+  "pagine": "1657-1661"
+ },
  "10.1038/s41598-019-41695-z": {
   "ok": true,
   "data": "2026-12-17",
@@ -4427,6 +5475,22 @@
   "rivista": "Biochemical Journal",
   "vol": "49",
   "pagine": "463-481"
+ },
+ "10.1046/j.1365-2958.2002.02839.x": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "identification of genes that are associated with dna repeats in prokaryotes 2002 jansen r van embden j d a gaastra w schouls l m",
+  "registro": "Crossref",
+  "titolo": "Identification of genes that are associated with DNA repeats in prokaryotes",
+  "anni": [
+   2002,
+   2002,
+   2002,
+   2002
+  ],
+  "rivista": "Molecular Microbiology",
+  "vol": "43",
+  "pagine": "1565-1575"
  },
  "10.1051/jcp/1968650044": {
   "ok": true,
@@ -4459,6 +5523,21 @@
   "vol": "274",
   "pagine": "1354-1360"
  },
+ "10.1056/nejm199103213241201": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "mortality and morbidity in patients receiving encainide flecainide or placebo the cardiac arrhythmia suppression trial 1991 echt d s liebson p r mitchell l b et al",
+  "registro": "Crossref",
+  "titolo": "Mortality and Morbidity in Patients Receiving Encainide, Flecainide, or Placebo: The Cardiac Arrhythmia Suppression Trial",
+  "anni": [
+   1991,
+   1991,
+   1991
+  ],
+  "rivista": "New England Journal of Medicine",
+  "vol": "324",
+  "pagine": "781-788"
+ },
  "10.1056/nejm199711133372006": {
   "ok": true,
   "data": "2026-12-17",
@@ -4473,6 +5552,36 @@
   "rivista": "New England Journal of Medicine",
   "vol": "337",
   "pagine": "1436-1440"
+ },
+ "10.1056/nejmc2112090": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "ultrarapid nanopore genome sequencing in a critical care setting 2022 gorzynski j e goenka s d shafin k et al",
+  "registro": "Crossref",
+  "titolo": "Ultrarapid Nanopore Genome Sequencing in a Critical Care Setting",
+  "anni": [
+   2022,
+   2022,
+   2022
+  ],
+  "rivista": "New England Journal of Medicine",
+  "vol": "386",
+  "pagine": "700-702"
+ },
+ "10.1056/nejme048225": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "clinical trial registration a statement from the international committee of medical journal editors 2004 de angelis c drazen j m frizelle f a et al",
+  "registro": "Crossref",
+  "titolo": "Clinical Trial Registration: A Statement from the International Committee of Medical Journal Editors",
+  "anni": [
+   2004,
+   2004,
+   2004
+  ],
+  "rivista": "New England Journal of Medicine",
+  "vol": "351",
+  "pagine": "1250-1251"
  },
  "10.1056/nejmoa041588": {
   "ok": true,
@@ -4504,6 +5613,36 @@
   "vol": "354",
   "pagine": "1264-1272"
  },
+ "10.1056/nejmoa0802905": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "long term control of hiv by ccr5 delta32 delta32 stem cell transplantation 2009 hutter g nowak d mossner m et al",
+  "registro": "Crossref",
+  "titolo": "Long-Term Control of HIV by\n                    <i>CCR5</i>\n                    Delta32/Delta32 Stem-Cell Transplantation",
+  "anni": [
+   2009,
+   2009,
+   2009
+  ],
+  "rivista": "New England Journal of Medicine",
+  "vol": "360",
+  "pagine": "692-698"
+ },
+ "10.1056/nejmoa1407222": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "chimeric antigen receptor t cells for sustained remissions in leukemia 2014 maude s l frey n shaw p a et al",
+  "registro": "Crossref",
+  "titolo": "Chimeric Antigen Receptor T Cells for Sustained Remissions in Leukemia",
+  "anni": [
+   2014,
+   2014,
+   2014
+  ],
+  "rivista": "New England Journal of Medicine",
+  "vol": "371",
+  "pagine": "1507-1517"
+ },
  "10.1056/nejmoa1602253": {
   "ok": true,
   "data": "2026-12-17",
@@ -4533,6 +5672,201 @@
   "rivista": "New England Journal of Medicine",
   "vol": "376",
   "pagine": "1713-1722"
+ },
+ "10.1056/nejmoa1702752": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "nusinersen versus sham control in infantile onset spinal muscular atrophy 2017 finkel r s mercuri e darras b t et al",
+  "registro": "Crossref",
+  "titolo": "Nusinersen versus Sham Control in Infantile-Onset Spinal Muscular Atrophy",
+  "anni": [
+   2017,
+   2017,
+   2017
+  ],
+  "rivista": "New England Journal of Medicine",
+  "vol": "377",
+  "pagine": "1723-1732"
+ },
+ "10.1056/nejmoa1706198": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "single dose gene replacement therapy for spinal muscular atrophy 2017 mendell j r al zaidy s shell r et al",
+  "registro": "Crossref",
+  "titolo": "Single-Dose Gene-Replacement Therapy for Spinal Muscular Atrophy",
+  "anni": [
+   2017,
+   2017,
+   2017
+  ],
+  "rivista": "New England Journal of Medicine",
+  "vol": "377",
+  "pagine": "1713-1722"
+ },
+ "10.1056/nejmoa1709866": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "tisagenlecleucel in children and young adults with b cell lymphoblastic leukemia 2018 maude s l laetsch t w buechner j et al",
+  "registro": "Crossref",
+  "titolo": "Tisagenlecleucel in Children and Young Adults with B-Cell Lymphoblastic Leukemia",
+  "anni": [
+   2018,
+   2018,
+   2018
+  ],
+  "rivista": "New England Journal of Medicine",
+  "vol": "378",
+  "pagine": "439-448"
+ },
+ "10.1056/nejmoa1716153": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "patisiran an rnai therapeutic for hereditary transthyretin amyloidosis 2018 adams d gonzalez duarte a o riordan w d et al",
+  "registro": "Crossref",
+  "titolo": "Patisiran, an RNAi Therapeutic, for Hereditary Transthyretin Amyloidosis",
+  "anni": [
+   2018,
+   2018,
+   2018
+  ],
+  "rivista": "New England Journal of Medicine",
+  "vol": "379",
+  "pagine": "11-21"
+ },
+ "10.1056/nejmoa1813279": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "patient customized oligonucleotide therapy for a rare genetic disease 2019 kim j hu c moufawad el achkar c et al",
+  "registro": "Crossref",
+  "titolo": "Patient-Customized Oligonucleotide Therapy for a Rare Genetic Disease",
+  "anni": [
+   2019,
+   2019,
+   2019
+  ],
+  "rivista": "New England Journal of Medicine",
+  "vol": "381",
+  "pagine": "1644-1652"
+ },
+ "10.1056/nejmoa2021436": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "dexamethasone in hospitalized patients with covid 19 2021 recovery collaborative group horby p lim w s emberson j r et al",
+  "registro": "Crossref",
+  "titolo": "Dexamethasone in Hospitalized Patients with Covid-19",
+  "anni": [
+   2021,
+   2021,
+   2021
+  ],
+  "rivista": "New England Journal of Medicine",
+  "vol": "384",
+  "pagine": "693-704"
+ },
+ "10.1056/nejmoa2022926": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "effect of hydroxychloroquine in hospitalized patients with covid 19 2020 recovery collaborative group horby p mafham m linsell l et al",
+  "registro": "Crossref",
+  "titolo": "Effect of Hydroxychloroquine in Hospitalized Patients with Covid-19",
+  "anni": [
+   2020,
+   2020,
+   2020
+  ],
+  "rivista": "New England Journal of Medicine",
+  "vol": "383",
+  "pagine": "2030-2040"
+ },
+ "10.1056/nejmoa2034577": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "safety and efficacy of the bnt162b2 mrna covid 19 vaccine 2020 polack f p thomas s j kitchin n et al",
+  "registro": "Crossref",
+  "titolo": "Safety and Efficacy of the BNT162b2 mRNA Covid-19 Vaccine",
+  "anni": [
+   2020,
+   2020,
+   2020
+  ],
+  "rivista": "New England Journal of Medicine",
+  "vol": "383",
+  "pagine": "2603-2615"
+ },
+ "10.1056/nejmoa2035389": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "efficacy and safety of the mrna 1273 sars cov 2 vaccine 2021 baden l r el sahly h m essink b et al",
+  "registro": "Crossref",
+  "titolo": "Efficacy and Safety of the mRNA-1273 SARS-CoV-2 Vaccine",
+  "anni": [
+   2021,
+   2021,
+   2021
+  ],
+  "rivista": "New England Journal of Medicine",
+  "vol": "384",
+  "pagine": "403-416"
+ },
+ "10.1056/nejmoa2107454": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "crispr cas9 in vivo gene editing for transthyretin amyloidosis 2021 gillmore j d gane e taubel j et al",
+  "registro": "Crossref",
+  "titolo": "CRISPR-Cas9 In Vivo Gene Editing for Transthyretin Amyloidosis",
+  "anni": [
+   2021,
+   2021,
+   2021
+  ],
+  "rivista": "New England Journal of Medicine",
+  "vol": "385",
+  "pagine": "493-502"
+ },
+ "10.1056/nejmoa2309676": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "exagamglogene autotemcel for severe sickle cell disease 2024 frangoul h locatelli f sharma a et al",
+  "registro": "Crossref",
+  "titolo": "Exagamglogene Autotemcel for Severe Sickle Cell Disease",
+  "anni": [
+   2024,
+   2024,
+   2024
+  ],
+  "rivista": "New England Journal of Medicine",
+  "vol": "390",
+  "pagine": "1649-1662"
+ },
+ "10.1056/nejmoa2504747": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "patient specific in vivo gene editing to treat a rare genetic disease 2025 musunuru k grandinette s a wang x et al",
+  "registro": "Crossref",
+  "titolo": "Patient-Specific In Vivo Gene Editing to Treat a Rare Genetic Disease",
+  "anni": [
+   2025,
+   2025,
+   2025
+  ],
+  "rivista": "New England Journal of Medicine",
+  "vol": "392",
+  "pagine": "2235-2243"
+ },
+ "10.1056/nejmoa2509807": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "prime editing for p47phox deficient chronic granulomatous disease 2026 gori j l haddad e frangoul h et al",
+  "registro": "Crossref",
+  "titolo": "Prime Editing for p47\n                    <sup>phox</sup>\n                    -Deficient Chronic Granulomatous Disease",
+  "anni": [
+   2026,
+   2026,
+   2026
+  ],
+  "rivista": "New England Journal of Medicine",
+  "vol": "394",
+  "pagine": "1195-1203"
  },
  "10.1056/nejmp048180": {
   "ok": true,
@@ -4578,6 +5912,36 @@
   "rivista": "New England Journal of Medicine",
   "vol": "375",
   "pagine": "655-665"
+ },
+ "10.1056/nejmsr2105065": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "problems with using polygenic scores to select embryos 2021 turley p meyer m n wang n et al",
+  "registro": "Crossref",
+  "titolo": "Problems with Using Polygenic Scores to Select Embryos",
+  "anni": [
+   2021,
+   2021,
+   2021
+  ],
+  "rivista": "New England Journal of Medicine",
+  "vol": "385",
+  "pagine": "78-86"
+ },
+ "10.1063/1.1699114": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "equation of state calculations by fast computing machines 1953 metropolis n rosenbluth a w rosenbluth m n teller a h teller e",
+  "registro": "Crossref",
+  "titolo": "Equation of State Calculations by Fast Computing Machines",
+  "anni": [
+   1953,
+   1953,
+   1953
+  ],
+  "rivista": "The Journal of Chemical Physics",
+  "vol": "21",
+  "pagine": "1087-1092"
  },
  "10.1073/pnas.0307971100": {
   "ok": true,
@@ -4770,6 +6134,21 @@
   "rivista": "Proceedings of the National Academy of Sciences",
   "vol": "108"
  },
+ "10.1073/pnas.1208507109": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "cas9 crrna ribonucleoprotein complex mediates specific dna cleavage for adaptive immunity in bacteria 2012 gasiunas g barrangou r horvath p siksnys v",
+  "registro": "Crossref",
+  "titolo": "Cas9–crRNA ribonucleoprotein complex mediates specific DNA cleavage for adaptive immunity in bacteria",
+  "anni": [
+   2012,
+   2012,
+   2012,
+   2012
+  ],
+  "rivista": "Proceedings of the National Academy of Sciences",
+  "vol": "109"
+ },
  "10.1073/pnas.1221376110": {
   "ok": true,
   "data": "2026-12-17",
@@ -4817,6 +6196,21 @@
   "rivista": "Proceedings of the National Academy of Sciences",
   "vol": "98",
   "pagine": "9748-9753"
+ },
+ "10.1073/pnas.2420092122": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "the entities enabling scientific fraud at scale are large resilient and growing rapidly 2025 richardson r a k hong s s byrne j a stoeger t amaral l a n",
+  "registro": "Crossref",
+  "titolo": "The entities enabling scientific fraud at scale are large, resilient, and growing rapidly",
+  "anni": [
+   2025,
+   2025,
+   2025,
+   2025
+  ],
+  "rivista": "Proceedings of the National Academy of Sciences",
+  "vol": "122"
  },
  "10.1073/pnas.27.11.499": {
   "ok": true,
@@ -5410,6 +6804,22 @@
   "vol": "93",
   "pagine": "13770-13773"
  },
+ "10.1073/pnas.93.3.1156": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "hybrid restriction enzymes zinc finger fusions to fok i cleavage domain 1996 kim y g cha j chandrasegaran s",
+  "registro": "Crossref",
+  "titolo": "Hybrid restriction enzymes: zinc finger fusions to Fok I cleavage domain.",
+  "anni": [
+   1996,
+   1996,
+   1996,
+   1996
+  ],
+  "rivista": "Proceedings of the National Academy of Sciences",
+  "vol": "93",
+  "pagine": "1156-1160"
+ },
  "10.1073/pnas.95.25.14863": {
   "ok": true,
   "data": "2026-12-17",
@@ -5441,6 +6851,22 @@
   "vol": "294",
   "pagine": "2249-2255"
  },
+ "10.1080/00031305.2016.1154108": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "the asa s statement on p values context process and purpose 2016 wasserstein r l lazar n a",
+  "registro": "Crossref",
+  "titolo": "The ASA Statement on\n                    <i>p</i>\n                    -Values: Context, Process, and Purpose",
+  "anni": [
+   2016,
+   2016,
+   2016,
+   2016
+  ],
+  "rivista": "The American Statistician",
+  "vol": "70",
+  "pagine": "129-133"
+ },
  "10.1080/00033793600200111": {
   "ok": true,
   "data": "2026-12-17",
@@ -5471,6 +6897,21 @@
   "rivista": "Journal of the American Statistical Association",
   "vol": "53",
   "pagine": "457-481"
+ },
+ "10.1080/01621459.1990.10476213": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "sampling based approaches to calculating marginal densities 1990 gelfand a e smith a f m",
+  "registro": "Crossref",
+  "titolo": "Sampling-Based Approaches to Calculating Marginal Densities",
+  "anni": [
+   1990,
+   1990,
+   1990
+  ],
+  "rivista": "Journal of the American Statistical Association",
+  "vol": "85",
+  "pagine": "398-409"
  },
  "10.1080/01621459.1993.10476404": {
   "ok": true,
@@ -5787,6 +7228,22 @@
   "vol": "1",
   "pagine": "9-19"
  },
+ "10.1093/aje/kwv254": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "using big data to emulate a target trial when a randomized trial is not available 2016 hernan m a robins j m",
+  "registro": "Crossref",
+  "titolo": "Using Big Data to Emulate a Target Trial When a Randomized Trial Is Not Available: Table 1.",
+  "anni": [
+   2016,
+   2016,
+   2016,
+   2016
+  ],
+  "rivista": "American Journal of Epidemiology",
+  "vol": "183",
+  "pagine": "758-764"
+ },
  "10.1093/aje/kwx246": {
   "ok": true,
   "data": "2026-12-17",
@@ -5977,6 +7434,21 @@
   "vol": "52",
   "pagine": "203-224"
  },
+ "10.1093/biomet/57.1.97": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "monte carlo sampling methods using markov chains and their applications 1970 hastings w k",
+  "registro": "Crossref",
+  "titolo": "Monte Carlo sampling methods using Markov chains and their applications",
+  "anni": [
+   1970,
+   1970,
+   1970
+  ],
+  "rivista": "Biometrika",
+  "vol": "57",
+  "pagine": "97-109"
+ },
  "10.1093/biomet/62.2.269": {
   "ok": true,
   "data": "2026-12-17",
@@ -5991,6 +7463,36 @@
   "rivista": "Biometrika",
   "vol": "62",
   "pagine": "269-276"
+ },
+ "10.1093/biomet/70.1.41": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "the central role of the propensity score in observational studies for causal effects 1983 rosenbaum p r rubin d b",
+  "registro": "Crossref",
+  "titolo": "The central role of the propensity score in observational studies for causal effects",
+  "anni": [
+   1983,
+   1983,
+   1983
+  ],
+  "rivista": "Biometrika",
+  "vol": "70",
+  "pagine": "41-55"
+ },
+ "10.1093/biomet/82.4.669": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "causal diagrams for empirical research 1995 pearl j",
+  "registro": "Crossref",
+  "titolo": "Causal diagrams for empirical research",
+  "anni": [
+   1995,
+   1995,
+   1995
+  ],
+  "rivista": "Biometrika",
+  "vol": "82",
+  "pagine": "669-688"
  },
  "10.1093/biostatistics/4.2.249": {
   "ok": true,
@@ -6022,6 +7524,22 @@
   "rivista": "Biostatistics",
   "vol": "25",
   "pagine": "270-287"
+ },
+ "10.1093/biostatistics/kxt007": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "an estimate of the science wise false discovery rate and application to the top medical literature 2014 jager l r leek j t",
+  "registro": "Crossref",
+  "titolo": "An estimate of the science-wise false discovery rate and application to the top medical literature",
+  "anni": [
+   2014,
+   2013,
+   2013,
+   2013
+  ],
+  "rivista": "Biostatistics",
+  "vol": "15",
+  "pagine": "1-12"
  },
  "10.1093/gbe/evt028": {
   "ok": true,
@@ -6296,6 +7814,22 @@
   "vol": "51",
   "pagine": "D977-D985"
  },
+ "10.1093/nar/gkaf1060": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "database resources of the national center for biotechnology information in 2026 2026 sayers e w bolton e e fine a m et al",
+  "registro": "Crossref",
+  "titolo": "Database resources of the National Center for Biotechnology Information in 2026",
+  "anni": [
+   2026,
+   2025,
+   2025,
+   2025
+  ],
+  "rivista": "Nucleic Acids Research",
+  "vol": "54",
+  "pagine": "D20-D27"
+ },
  "10.1093/nar/gkg091": {
   "ok": true,
   "data": "2026-12-17",
@@ -6433,6 +7967,21 @@
   "vol": "229",
   "pagine": "603-612"
  },
+ "10.1097/ede.0b013e3181875e61": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "observational studies analyzed like randomized experiments an application to postmenopausal hormone therapy and coronary heart disease 2008 hernan m a alonso a logan r et al",
+  "registro": "Crossref",
+  "titolo": "Observational Studies Analyzed Like Randomized Experiments: An Application to Postmenopausal Hormone Therapy and Coronary Heart Disease",
+  "anni": [
+   2008,
+   2008,
+   2008
+  ],
+  "rivista": "Epidemiology",
+  "vol": "19",
+  "pagine": "766-779"
+ },
  "10.1097/gim.0b013e3182088158": {
   "ok": true,
   "data": "2026-12-17",
@@ -6494,6 +8043,22 @@
   "vol": "31",
   "pagine": "151-162"
  },
+ "10.1098/rspb.2002.2319": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "site specific selfish genes as tools for the control and genetic engineering of natural populations 2003 burt a",
+  "registro": "Crossref",
+  "titolo": "Site-specific selfish genes as tools for the control and genetic engineering of natural populations",
+  "anni": [
+   2003,
+   2003,
+   2003,
+   2003
+  ],
+  "rivista": "Proceedings of the Royal Society of London. Series B: Biological Sciences",
+  "vol": "270",
+  "pagine": "921-928"
+ },
  "10.1098/rspl.1888.0082": {
   "ok": true,
   "data": "2026-12-17",
@@ -6553,6 +8118,21 @@
   "rivista": "Philosophical Transactions of the Royal Society of London. Series A, Mathematical and Physical Sciences",
   "vol": "236",
   "pagine": "333-380"
+ },
+ "10.1099/mic.0.28048-0": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "clustered regularly interspaced short palindrome repeats crisprs have spacers of extrachromosomal origin 2005 bolotin a quinquis b sorokin a ehrlich s d",
+  "registro": "Crossref",
+  "titolo": "Clustered regularly interspaced short palindrome repeats (CRISPRs) have spacers of extrachromosomal origin",
+  "anni": [
+   2005,
+   2005,
+   2005
+  ],
+  "rivista": "Microbiology",
+  "vol": "151",
+  "pagine": "2551-2561"
  },
  "10.1101/gr.074492.107": {
   "ok": true,
@@ -6729,6 +8309,21 @@
   "rivista": "Acta Crystallographica Section A Foundations of Crystallography",
   "vol": "64",
   "pagine": "88-95"
+ },
+ "10.1107/s0108767389007695": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "commission on biological macromolecules 1989 international union of crystallography commission on biological macromolecules",
+  "registro": "Crossref",
+  "titolo": "Commission on Biological Macromolecules",
+  "anni": [
+   1989,
+   1989,
+   1989
+  ],
+  "rivista": "Acta Crystallographica Section A Foundations of Crystallography",
+  "vol": "45",
+  "pagine": "658-658"
  },
  "10.1107/s0365110x52000228": {
   "ok": true,
@@ -7054,6 +8649,21 @@
   "vol": "296",
   "pagine": "1459-1462"
  },
+ "10.1126/science.1088547": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "lmo2 associated clonal t cell proliferation in two patients after gene therapy for scid x1 2003 hacein bey abina s von kalle c schmidt m et al",
+  "registro": "Crossref",
+  "titolo": "<i>LMO2</i>\n                    -Associated Clonal T Cell Proliferation in Two Patients after Gene Therapy for SCID-X1",
+  "anni": [
+   2003,
+   2003,
+   2003
+  ],
+  "rivista": "Science",
+  "vol": "302",
+  "pagine": "415-419"
+ },
  "10.1126/science.1089427": {
   "ok": true,
   "data": "2026-12-17",
@@ -7129,6 +8739,21 @@
   "vol": "308",
   "pagine": "385-389"
  },
+ "10.1126/science.1138140": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "crispr provides acquired resistance against viruses in prokaryotes 2007 barrangou r fremaux c deveau h richards m boyaval p moineau s romero d a horvath p",
+  "registro": "Crossref",
+  "titolo": "CRISPR Provides Acquired Resistance Against Viruses in Prokaryotes",
+  "anni": [
+   2007,
+   2007,
+   2007
+  ],
+  "rivista": "Science",
+  "vol": "315",
+  "pagine": "1709-1712"
+ },
  "10.1126/science.1141319": {
   "ok": true,
   "data": "2026-12-17",
@@ -7159,6 +8784,21 @@
   "vol": "320",
   "pagine": "1344-1349"
  },
+ "10.1126/science.1159689": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "small crispr rnas guide antiviral defense in prokaryotes 2008 brouns s j j jore m m lundgren m et al",
+  "registro": "Crossref",
+  "titolo": "Small CRISPR RNAs Guide Antiviral Defense in Prokaryotes",
+  "anni": [
+   2008,
+   2008,
+   2008
+  ],
+  "rivista": "Science",
+  "vol": "321",
+  "pagine": "960-964"
+ },
  "10.1126/science.1162986": {
   "ok": true,
   "data": "2026-12-17",
@@ -7173,6 +8813,21 @@
   "rivista": "Science",
   "vol": "323",
   "pagine": "133-138"
+ },
+ "10.1126/science.1165771": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "crispr interference limits horizontal gene transfer in staphylococci by targeting dna 2008 marraffini l a sontheimer e j",
+  "registro": "Crossref",
+  "titolo": "CRISPR Interference Limits Horizontal Gene Transfer in Staphylococci by Targeting DNA",
+  "anni": [
+   2008,
+   2008,
+   2008
+  ],
+  "rivista": "Science",
+  "vol": "322",
+  "pagine": "1843-1845"
  },
  "10.1126/science.1181369": {
   "ok": true,
@@ -7219,6 +8874,36 @@
   "vol": "328",
   "pagine": "710-722"
  },
+ "10.1126/science.1190719": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "creation of a bacterial cell controlled by a chemically synthesized genome 2010 gibson d g glass j i lartigue c et al",
+  "registro": "Crossref",
+  "titolo": "Creation of a Bacterial Cell Controlled by a Chemically Synthesized Genome",
+  "anni": [
+   2010,
+   2010,
+   2010
+  ],
+  "rivista": "Science",
+  "vol": "329",
+  "pagine": "52-56"
+ },
+ "10.1126/science.1213847": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "reproducible research in computational science 2011 peng r d",
+  "registro": "Crossref",
+  "titolo": "Reproducible Research in Computational Science",
+  "anni": [
+   2011,
+   2011,
+   2011
+  ],
+  "rivista": "Science",
+  "vol": "334",
+  "pagine": "1226-1227"
+ },
  "10.1126/science.1219021": {
   "ok": true,
   "data": "2026-12-17",
@@ -7234,6 +8919,21 @@
   "vol": "338",
   "pagine": "1042-1046"
  },
+ "10.1126/science.1225829": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "a programmable dual rna guided dna endonuclease in adaptive bacterial immunity 2012 jinek m chylinski k fonfara i hauer m doudna j a charpentier e",
+  "registro": "Crossref",
+  "titolo": "A Programmable Dual-RNA–Guided DNA Endonuclease in Adaptive Bacterial Immunity",
+  "anni": [
+   2012,
+   2012,
+   2012
+  ],
+  "rivista": "Science",
+  "vol": "337",
+  "pagine": "816-821"
+ },
  "10.1126/science.1229566": {
   "ok": true,
   "data": "2026-12-17",
@@ -7248,6 +8948,66 @@
   "rivista": "Science",
   "vol": "339",
   "pagine": "321-324"
+ },
+ "10.1126/science.1231143": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "multiplex genome engineering using crispr cas systems 2013 cong l ran f a cox d lin s barretto r habib n hsu p d wu x jiang w marraffini l a zhang f",
+  "registro": "Crossref",
+  "titolo": "Multiplex Genome Engineering Using CRISPR/Cas Systems",
+  "anni": [
+   2013,
+   2013,
+   2013
+  ],
+  "rivista": "Science",
+  "vol": "339",
+  "pagine": "819-823"
+ },
+ "10.1126/science.1232033": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "rna guided human genome engineering via cas9 2013 mali p yang l esvelt k m aach j guell m dicarlo j e norville j e church g m",
+  "registro": "Crossref",
+  "titolo": "RNA-Guided Human Genome Engineering via Cas9",
+  "anni": [
+   2013,
+   2013,
+   2013
+  ],
+  "rivista": "Science",
+  "vol": "339",
+  "pagine": "823-826"
+ },
+ "10.1126/science.1246981": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "genetic screens in human cells using the crispr cas9 system 2014 wang t wei j j sabatini d m lander e s",
+  "registro": "Crossref",
+  "titolo": "Genetic Screens in Human Cells Using the CRISPR-Cas9 System",
+  "anni": [
+   2014,
+   2014,
+   2014
+  ],
+  "rivista": "Science",
+  "vol": "343",
+  "pagine": "80-84"
+ },
+ "10.1126/science.1247005": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "genome scale crispr cas9 knockout screening in human cells 2014 shalem o sanjana n e hartenian e et al",
+  "registro": "Crossref",
+  "titolo": "Genome-Scale CRISPR-Cas9 Knockout Screening in Human Cells",
+  "anni": [
+   2014,
+   2014,
+   2014
+  ],
+  "rivista": "Science",
+  "vol": "343",
+  "pagine": "84-87"
  },
  "10.1126/science.1251652": {
   "ok": true,
@@ -7458,6 +9218,21 @@
   "rivista": "Science",
   "vol": "270",
   "pagine": "467-470"
+ },
+ "10.1126/science.270.5235.475": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "t lymphocyte directed gene therapy for ada scid initial trial results after 4 years 1995 blaese r m culver k w miller a d carter c s fleisher t clerici m shearer g chang l chiang y tolstoshev p greenb",
+  "registro": "Crossref",
+  "titolo": "T Lymphocyte-Directed Gene Therapy for ADA\n            <sup>−</sup>\n            SCID: Initial Trial Results After 4 Years",
+  "anni": [
+   1995,
+   1995,
+   1995
+  ],
+  "rivista": "Science",
+  "vol": "270",
+  "pagine": "475-480"
  },
  "10.1126/science.270.5244.1945": {
   "ok": true,
@@ -7885,6 +9660,21 @@
   "vol": "269",
   "pagine": "496-512"
  },
+ "10.1126/science.8303295": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "green fluorescent protein as a marker for gene expression 1994 chalfie m tu y euskirchen g ward w w prasher d c",
+  "registro": "Crossref",
+  "titolo": "Green Fluorescent Protein as a Marker for Gene Expression",
+  "anni": [
+   1994,
+   1994,
+   1994
+  ],
+  "rivista": "Science",
+  "vol": "263",
+  "pagine": "802-805"
+ },
  "10.1126/science.8310287": {
   "ok": true,
   "data": "2026-12-17",
@@ -7915,6 +9705,21 @@
   "vol": "97",
   "pagine": "137-138"
  },
+ "10.1126/science.aaa5945": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "the mutagenic chain reaction a method for converting heterozygous to homozygous mutations 2015 gantz v m bier e",
+  "registro": "Crossref",
+  "titolo": "The mutagenic chain reaction: A method for converting heterozygous to homozygous mutations",
+  "anni": [
+   2015,
+   2015,
+   2015
+  ],
+  "rivista": "Science",
+  "vol": "348",
+  "pagine": "442-444"
+ },
  "10.1126/science.aaa6090": {
   "ok": true,
   "data": "2026-12-17",
@@ -7928,6 +9733,34 @@
   ],
   "rivista": "Science",
   "vol": "348"
+ },
+ "10.1126/science.aac4716": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "estimating the reproducibility of psychological science 2015 open science collaboration",
+  "registro": "Crossref",
+  "titolo": "Estimating the reproducibility of psychological science",
+  "anni": [
+   2015,
+   2015,
+   2015
+  ],
+  "rivista": "Science",
+  "vol": "349"
+ },
+ "10.1126/science.aad6253": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "design and synthesis of a minimal bacterial genome 2016 hutchison c a iii chuang r y noskov v n et al",
+  "registro": "Crossref",
+  "titolo": "Design and synthesis of a minimal bacterial genome",
+  "anni": [
+   2016,
+   2016,
+   2016
+  ],
+  "rivista": "Science",
+  "vol": "351"
  },
  "10.1126/science.aaf2403": {
   "ok": true,
@@ -8076,6 +9909,50 @@
   "vol": "379",
   "pagine": "1123-1130"
  },
+ "10.1126/science.adg7492": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "accurate proteome wide missense variant effect prediction with alphamissense 2023 cheng j novati g pan j et al",
+  "registro": "Crossref",
+  "titolo": "Accurate proteome-wide missense variant effect prediction with AlphaMissense",
+  "anni": [
+   2023,
+   2023,
+   2023
+  ],
+  "rivista": "Science",
+  "vol": "381"
+ },
+ "10.1126/science.adi6000": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "prediction powered inference 2023 angelopoulos a n bates s fannjiang c jordan m i zrnic t",
+  "registro": "Crossref",
+  "titolo": "Prediction-powered inference",
+  "anni": [
+   2023,
+   2023,
+   2023
+  ],
+  "rivista": "Science",
+  "vol": "382",
+  "pagine": "669-674"
+ },
+ "10.1126/science.ads0018": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "simulating 500 million years of evolution with a language model 2025 hayes t rao r akin h et al",
+  "registro": "Crossref",
+  "titolo": "Simulating 500 million years of evolution with a language model",
+  "anni": [
+   2025,
+   2025,
+   2025
+  ],
+  "rivista": "Science",
+  "vol": "387",
+  "pagine": "850-858"
+ },
  "10.1126/science.adu2454": {
   "ok": true,
   "data": "2026-12-17",
@@ -8089,6 +9966,35 @@
   ],
   "rivista": "Science",
   "vol": "388"
+ },
+ "10.1126/scitranslmed.aaj2013": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "molecular remission of infant b all after infusion of universal talen gene edited car t cells 2017 qasim w zhan h samarasinghe s et al",
+  "registro": "Crossref",
+  "titolo": "Molecular remission of infant B-ALL after infusion of universal TALEN gene-edited CAR T cells",
+  "anni": [
+   2017,
+   2017,
+   2017
+  ],
+  "rivista": "Science Translational Medicine",
+  "vol": "9"
+ },
+ "10.1128/jb.169.12.5429-5433.1987": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "nucleotide sequence of the iap gene responsible for alkaline phosphatase isozyme conversion in escherichia coli and identification of the gene product 1987 ishino y shinagawa h makino k amemura m naka",
+  "registro": "Crossref",
+  "titolo": "Nucleotide sequence of the iap gene, responsible for alkaline phosphatase isozyme conversion in Escherichia coli, and identification of the gene product",
+  "anni": [
+   1987,
+   1987,
+   1987
+  ],
+  "rivista": "Journal of Bacteriology",
+  "vol": "169",
+  "pagine": "5429-5433"
  },
  "10.1128/jb.63.3.399-406.1952": {
   "ok": true,
@@ -8134,6 +10040,50 @@
   "rivista": "Journal of Bacteriology",
   "vol": "98",
   "pagine": "289-297"
+ },
+ "10.1128/mbio.00809-16": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "the prevalence of inappropriate image duplication in biomedical research publications 2016 bik e m casadevall a fang f c",
+  "registro": "Crossref",
+  "titolo": "The Prevalence of Inappropriate Image Duplication in Biomedical Research Publications",
+  "anni": [
+   2016,
+   2016,
+   2016
+  ],
+  "rivista": "mBio",
+  "vol": "7"
+ },
+ "10.1136/bmj-2023-078378": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "tripod ai statement updated guidance for reporting clinical prediction models that use regression or machine learning methods 2024 collins g s moons k g m dhiman p et al",
+  "registro": "Crossref",
+  "titolo": "TRIPOD+AI statement: updated guidance for reporting clinical prediction models that use regression or machine learning methods",
+  "anni": [
+   2024,
+   2024,
+   2024
+  ],
+  "rivista": "BMJ",
+  "vol": "385",
+  "pagine": "e078378"
+ },
+ "10.1136/bmj-2024-081123": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "consort 2025 statement updated guideline for reporting randomised trials 2025 hopewell s chan a w collins g s et al",
+  "registro": "Crossref",
+  "titolo": "CONSORT 2025 statement: updated guideline for reporting randomised trials",
+  "anni": [
+   2025,
+   2025,
+   2025
+  ],
+  "rivista": "BMJ",
+  "vol": "389",
+  "pagine": "e081123"
  },
  "10.1136/bmj.1.4877.1451": {
   "ok": true,
@@ -8181,6 +10131,38 @@
   "vol": "2",
   "pagine": "739-748"
  },
+ "10.1136/bmj.312.7023.71": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "evidence based medicine what it is and what it isn t 1996 sackett d l rosenberg w m c gray j a m haynes r b richardson w s",
+  "registro": "Crossref",
+  "titolo": "Evidence based medicine: what it is and what it isn't",
+  "anni": [
+   1996,
+   1996,
+   1996,
+   1996
+  ],
+  "rivista": "BMJ",
+  "vol": "312",
+  "pagine": "71-72"
+ },
+ "10.1136/bmj.315.7109.629": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "bias in meta analysis detected by a simple graphical test 1997 egger m davey smith g schneider m minder c",
+  "registro": "Crossref",
+  "titolo": "Bias in meta-analysis detected by a simple, graphical test",
+  "anni": [
+   1997,
+   1997,
+   1997,
+   1997
+  ],
+  "rivista": "BMJ",
+  "vol": "315",
+  "pagine": "629-634"
+ },
  "10.1136/bmj.317.7167.1220": {
   "ok": true,
   "data": "2026-12-17",
@@ -8227,6 +10209,20 @@
   "vol": "328",
   "pagine": "1519"
  },
+ "10.1136/bmj.h4320": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "restoring study 329 efficacy and harms of paroxetine and imipramine in treatment of major depression in adolescence 2015 le noury j nardo j m healy d et al",
+  "registro": "Crossref",
+  "titolo": "Restoring Study 329: efficacy and harms of paroxetine and imipramine in treatment of major depression in adolescence",
+  "anni": [
+   2015,
+   2015,
+   2015
+  ],
+  "rivista": "BMJ",
+  "pagine": "h4320"
+ },
  "10.1145/1461518.1461546": {
   "ok": true,
   "data": "2026-12-17",
@@ -8272,6 +10268,53 @@
   "vol": "58",
   "pagine": "295-300"
  },
+ "10.1177/0956797611417632": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "false positive psychology undisclosed flexibility in data collection and analysis allows presenting anything as significant 2011 simmons j p nelson l d simonsohn u",
+  "registro": "Crossref",
+  "titolo": "False-Positive Psychology: Undisclosed Flexibility in Data Collection and Analysis Allows Presenting Anything as Significant",
+  "anni": [
+   2011,
+   2011,
+   2011,
+   2011
+  ],
+  "rivista": "Psychological Science",
+  "vol": "22",
+  "pagine": "1359-1366"
+ },
+ "10.1177/2515245917747646": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "many analysts one data set making transparent how variations in analytic choices affect results 2018 silberzahn r uhlmann e l martin d p et al",
+  "registro": "Crossref",
+  "titolo": "Many Analysts, One Data Set: Making Transparent How Variations in Analytic Choices Affect Results",
+  "anni": [
+   2018,
+   2018,
+   2018,
+   2018
+  ],
+  "rivista": "Advances in Methods and Practices in Psychological Science",
+  "vol": "1",
+  "pagine": "337-356"
+ },
+ "10.1177/25152459211007467": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "an excess of positive results comparing the standard psychology literature with registered reports 2021 scheel a m schijen m r m j lakens d",
+  "registro": "Crossref",
+  "titolo": "An Excess of Positive Results: Comparing the Standard Psychology Literature With Registered Reports",
+  "anni": [
+   2021,
+   2021,
+   2021,
+   2021
+  ],
+  "rivista": "Advances in Methods and Practices in Psychological Science",
+  "vol": "4"
+ },
  "10.1182/blood.v21.6.699.699": {
   "ok": true,
   "data": "2026-12-17",
@@ -8287,6 +10330,20 @@
   "vol": "21",
   "pagine": "699-716"
  },
+ "10.1186/1471-2105-5-80": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "mistaken identifiers gene name errors can be introduced inadvertently when using excel in bioinformatics 2004 zeeberg b r riss j kane d w et al",
+  "registro": "Crossref",
+  "titolo": "Mistaken Identifiers: Gene name errors can be introduced inadvertently when using Excel in bioinformatics",
+  "anni": [
+   2004,
+   2004,
+   2004
+  ],
+  "rivista": "BMC Bioinformatics",
+  "vol": "5"
+ },
  "10.1186/1747-5333-1-7": {
   "ok": false,
   "data": "2026-12-17",
@@ -8301,6 +10358,20 @@
   "rivista": "Journal of Biomedical Discovery and Collaboration",
   "vol": "1",
   "pagine": "7"
+ },
+ "10.1186/cvm-1-1-025": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "debate subgroup analyses in clinical trials fun to look at but don t believe them 2000 sleight p",
+  "registro": "Crossref",
+  "titolo": "Debate: Subgroup analyses in clinical trials: fun to look at - but don't believe them!",
+  "anni": [
+   2000,
+   2000,
+   2000
+  ],
+  "rivista": "Trials",
+  "vol": "1"
  },
  "10.1186/gb-2004-5-10-r80": {
   "ok": true,
@@ -8402,6 +10473,21 @@
   "rivista": "Genome Biology",
   "vol": "15"
  },
+ "10.1186/s13059-016-1044-7": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "gene name errors are widespread in the scientific literature 2016 ziemann m eren y el osta a",
+  "registro": "Crossref",
+  "titolo": "Gene name errors are widespread in the scientific literature",
+  "anni": [
+   2016,
+   2016,
+   2016,
+   2016
+  ],
+  "rivista": "Genome Biology",
+  "vol": "17"
+ },
  "10.1186/s13059-016-1103-0": {
   "ok": true,
   "data": "2026-12-17",
@@ -8461,6 +10547,51 @@
   ],
   "rivista": "Genome Biology",
   "vol": "20"
+ },
+ "10.1186/s13059-025-03574-x": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "zero shot evaluation reveals limitations of single cell foundation models 2025 kedzierska k z crawford l amini a p lu a x",
+  "registro": "Crossref",
+  "titolo": "Zero-shot evaluation reveals limitations of single-cell foundation models",
+  "anni": [
+   2025,
+   2025,
+   2025
+  ],
+  "rivista": "Genome Biology",
+  "vol": "26"
+ },
+ "10.1186/s13063-019-3173-2": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "compare a prospective cohort study correcting and monitoring 58 misreported trials in real time 2019 goldacre b drysdale h dale a et al",
+  "registro": "Crossref",
+  "titolo": "COMPare: a prospective cohort study correcting and monitoring 58 misreported trials in real time",
+  "anni": [
+   2019,
+   2019,
+   2019,
+   2019
+  ],
+  "rivista": "Trials",
+  "vol": "20"
+ },
+ "10.1207/s15327957pspr0203_4": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "harking hypothesizing after the results are known 1998 kerr n l",
+  "registro": "Crossref",
+  "titolo": "HARKing: Hypothesizing After the Results are Known",
+  "anni": [
+   1998,
+   1998,
+   1998,
+   1998
+  ],
+  "rivista": "Personality and Social Psychology Review",
+  "vol": "2",
+  "pagine": "196-217"
  },
  "10.1214/08-sts256": {
   "ok": true,
@@ -8536,6 +10667,21 @@
   "rivista": "The Annals of Statistics",
   "vol": "7",
   "pagine": "1-26"
+ },
+ "10.1214/ss/1009213726": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "statistical modeling the two cultures 2001 breiman l",
+  "registro": "Crossref",
+  "titolo": "Statistical Modeling: The Two Cultures (with comments and a rejoinder by the author)",
+  "anni": [
+   2001,
+   2001,
+   2001
+  ],
+  "rivista": "Statistical Science",
+  "vol": "16",
+  "pagine": "199-231"
  },
  "10.1214/ss/1030037906": {
   "ok": true,
@@ -8687,6 +10833,51 @@
   "vol": "9",
   "pagine": "e1003344"
  },
+ "10.1371/journal.pmed.0020124": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "why most published research findings are false 2005 ioannidis j p a",
+  "registro": "Crossref",
+  "titolo": "Why Most Published Research Findings Are False",
+  "anni": [
+   2005,
+   2005,
+   2005
+  ],
+  "rivista": "PLoS Medicine",
+  "vol": "2",
+  "pagine": "e124"
+ },
+ "10.1371/journal.pmed.0040168": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "why most published research findings are false problems in the analysis 2007 goodman s greenland s",
+  "registro": "Crossref",
+  "titolo": "Why Most Published Research Findings Are False: Problems in the Analysis",
+  "anni": [
+   2007,
+   2007,
+   2007
+  ],
+  "rivista": "PLoS Medicine",
+  "vol": "4",
+  "pagine": "e168"
+ },
+ "10.1371/journal.pmed.1001484": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "global burden of sickle cell anaemia in children under five 2010 2050 modelling based on demographics excess mortality and interventions 2013 piel f b hay s i gupta s weatherall d j williams t n",
+  "registro": "Crossref",
+  "titolo": "Global Burden of Sickle Cell Anaemia in Children under Five, 2010–2050: Modelling Based on Demographics, Excess Mortality, and Interventions",
+  "anni": [
+   2013,
+   2013,
+   2013
+  ],
+  "rivista": "PLoS Medicine",
+  "vol": "10",
+  "pagine": "e1001484"
+ },
  "10.1371/journal.pmed.1001779": {
   "ok": true,
   "data": "2026-12-17",
@@ -8731,6 +10922,21 @@
   "rivista": "PLOS ONE",
   "vol": "18",
   "pagine": "e0282689"
+ },
+ "10.1511/2014.111.460": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "the statistical crisis in science 2014 gelman a loken e",
+  "registro": "Crossref",
+  "titolo": "The Statistical Crisis in Science",
+  "anni": [
+   2014,
+   2014,
+   2014
+  ],
+  "rivista": "American Scientist",
+  "vol": "102",
+  "pagine": "460"
  },
  "10.1515/bchm2.1924.135.5-6.203": {
   "ok": true,
@@ -8856,6 +11062,33 @@
   "rivista": "Genetics and Molecular Biology",
   "vol": "22",
   "pagine": "261-272"
+ },
+ "10.17226/13297": {
+  "ok": false,
+  "data": "2026-12-17",
+  "firma": "evolution of translational omics lessons learned and the path forward 2012 institute of medicine",
+  "registro": "Crossref",
+  "titolo": "Evolution of Translational Omics: Lessons Learned and the Path Forward",
+  "anni": [
+   2012,
+   2012,
+   2012
+  ],
+  "rivista": "National Academies Press"
+ },
+ "10.18637/jss.v076.i01": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "stan a probabilistic programming language 2017 carpenter b gelman a hoffman m d et al",
+  "registro": "Crossref",
+  "titolo": "<i>Stan</i>\n                    : A Probabilistic Programming Language",
+  "anni": [
+   2017,
+   2017,
+   2017
+  ],
+  "rivista": "Journal of Statistical Software",
+  "vol": "76"
  },
  "10.2105/ajph.41.3.279": {
   "ok": true,
@@ -9020,6 +11253,32 @@
   ],
   "rivista": "arXiv"
  },
+ "10.48550/arxiv.2503.00096": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "bixbench a comprehensive benchmark for llm based agents in computational biology 2025 mitchener l laurent j m andonian a et al",
+  "registro": "doi.org",
+  "titolo": "BixBench: a Comprehensive Benchmark for LLM-based Agents in Computational Biology",
+  "anni": [
+   2025
+  ],
+  "rivista": "arXiv"
+ },
+ "10.7326/0003-4819-125-7-199610010-00011": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "surrogate end points in clinical trials are we being misled 1996 fleming t r demets d l",
+  "registro": "Crossref",
+  "titolo": "Surrogate End Points in Clinical Trials: Are We Being Misled?",
+  "anni": [
+   1996,
+   1996,
+   1996
+  ],
+  "rivista": "Annals of Internal Medicine",
+  "vol": "125",
+  "pagine": "605-613"
+ },
  "10.7326/0003-4819-55-1-33": {
   "ok": true,
   "data": "2026-12-17",
@@ -9035,6 +11294,20 @@
   "vol": "55",
   "pagine": "33-50"
  },
+ "10.7554/elife.03401": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "concerning rna guided gene drives for the alteration of wild populations 2014 esvelt k m smidler a l catteruccia f church g m",
+  "registro": "Crossref",
+  "titolo": "Concerning RNA-guided gene drives for the alteration of wild populations",
+  "anni": [
+   2014,
+   2014,
+   2014
+  ],
+  "rivista": "eLife",
+  "vol": "3"
+ },
  "10.7554/elife.27041": {
   "ok": true,
   "data": "2026-12-17",
@@ -9048,5 +11321,19 @@
   ],
   "rivista": "eLife",
   "vol": "6"
+ },
+ "10.7554/elife.71601": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "investigating the replicability of preclinical cancer biology 2021 errington t m mathur m soderberg c k et al",
+  "registro": "Crossref",
+  "titolo": "Investigating the replicability of preclinical cancer biology",
+  "anni": [
+   2021,
+   2021,
+   2021
+  ],
+  "rivista": "eLife",
+  "vol": "10"
  }
 }
