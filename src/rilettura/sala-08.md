@@ -1,0 +1,15 @@
+# Sala VIII. Tagliare, copiare, leggere: seconda lettura
+
+Seconda lettura del 17 dicembre 2026. Controllati tutti i 24 eventi (i 5 di livello 1 compresi), le schede delle 27 persone e circa 75 affermazioni del testo, con i numeri dei riquadri «Per esperti» e delle vetrine. Fonti viste: gli abstract di Saiki 1985 (220.000 volte, meno di un microgrammo) e Saiki 1988 (fino a 2.000 basi, una molecola in \(10^5\) cellule), Gusella 1983; Gusella 1984 (testo completo: famiglia americana con quattordici malati, genealogia venezuelana di oltre 4.000 persone); Fore 2006 (testo completo su Europe PMC: aprile 1983 sulla strada per Mendocino, primo esperimento l'8 settembre 1983, premio di 10.000 dollari e dollaro simbolico, verdetto del 28 febbraio 1991, 300 milioni da Hoffmann-La Roche); Hutchison 2007 (testo completo: ϕX174 di 5.386 basi; primo gene letto con il 370A dal gruppo di Venter ai NIH, Gocayne et al. 1987); le interviste di Gitschier a Southern (2013: lo sgabello e la frase su Botstein) e a Jeffreys (2009: il caso di immigrazione); Loenen 2014 (Arber 1965, enzimi purificati nel 1968); la pagina della Lasker Foundation su Cohen (la tavola calda vicino a Waikiki, panini e birra; Chang e Hsu nel 1971; DNA di stafilococco e di rana); Marks 2015 (risposta della NRDC e frase di Milstein su Thatcher, riforma delle regole); la pagina NSF sull'insulina (Genentech 1976, Humulin ottobre 1982); per Feldman 2007 i riassunti che riportano 468 licenziatari e 255 milioni fino al 2001; le sequenze GenBank di lambda (J02459.1) e pBR322 (J01749.1).
+
+Ricontrollati con un calcolo: sulla sequenza di lambda, 48.502 basi e GC 0,499; EcoRI 5 siti, BamHI 5, PstI 28; media attesa 11,84; Poisson \(\Pr(X\le5)=0{,}022\) e \(\Pr(X\ge28)=4{,}5\times10^{-5}\); mediana \(4096\ln2\approx2.839\). Il PIC massimo di 0,375 per due alleli; \(Z(0)=0{,}301\,n\); \(0{,}25^{15}=9{,}3\times10^{-10}\); la formula di Balding e Nichols con \(p=0{,}05\) e \(\theta=0{,}03\) (0,0113 contro 0,005); \(1{,}9^{30}=2{,}3\times10^8\); pendenza −3,32; il limite \((1-E)/(1+E)\) e il coefficiente di variazione 0,23. Il sito EcoRI di pBR322 sta a cavallo dell'origine (posizione 4359): la vetrina lo tratta correttamente.
+
+Dai punti segnalati: la formula del PIC è quella standard di Botstein et al. 1980; ϕX174 «circa 5.375» nel 1977 e 5.386 dopo le correzioni è confermato da Hutchison 2007. Le quattro morti recenti (Baltimore, Bishop, Botstein, Smith) erano già state ricontrollate dal curatore e non sono state riaperte. Berg 2008 non si apre (accesso a pagamento): i circa 140 partecipanti di Asilomar e le date coincidono con le altre fonti.
+
+## Correzioni
+
+- Nota «Le mani in laboratorio»: «Leslie Hsu, uno studente di medicina» → «Leslie Hsu, una studentessa di medicina»; anche nella scheda di Annie Chang («con lo studente» → «con la studentessa»). La pagina della Lasker Foundation parla di Hsu al femminile («She originally applied for a short-term secretarial position»).
+
+## Reso qualitativo o tolto
+
+Niente.

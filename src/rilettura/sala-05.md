@@ -21,3 +21,6 @@ Dai punti segnalati: i nomi di Astrachan (Lazarus), Golomb (Solomon), Gordon (Ba
 ## Da sapere
 
 - Il conteggio sul filtro (0,49, coppia AA quasi zero, 1,92 picomoli) e i numeri di Holley (1 g, 200 g, 140 kg, tre anni) sono giusti, ma vengono dalle Nobel Lecture di Nirenberg e di Holley, mentre la sala cita `nobel1968`, la pagina riassuntiva del premio. Converrebbe citare le due lezioni.
+
+## Dopo la seconda lettura
+- Su indicazione della seconda lettura, il curatore ha aggiunto come fonti le Nobel Lecture di Nirenberg (`nirenberg1968`) e di Holley (`holley1968`), da cui vengono i numeri del saggio sul filtro (0,49 e 1,92 picomoli) e della purificazione del tRNA dell'alanina (1 g, 200 g, 140 kg), prima attribuiti alla pagina riassuntiva del premio.
