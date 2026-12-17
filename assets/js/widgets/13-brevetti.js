@@ -42,7 +42,7 @@
   const CORSIE = ['California, Vienna, Charpentier', 'Broad Institute, MIT, Harvard', 'Uffici e tribunali americani', 'Europa e mercato'];
 
   M.widget('13-brevetti', (el) => {
-    const W = 640, Hh = 300, ml = 20, mr = 20, mt = 34, mb = 30;
+    const W = 640, Hh = 300, ml = 26, mr = 20, mt = 34, mb = 30;
     const X = (t) => ml + ((t - 2012) / (2027 - 2012)) * (W - ml - mr);
     const Y = (c) => mt + 18 + c * 58;
     const svg = s('svg', { viewBox: `0 0 ${W} ${Hh}`, role: 'img', 'aria-label': 'Linea del tempo del contenzioso sul brevetto di CRISPR-Cas9 dal 2012 al 2026, su quattro corsie: California, Broad, uffici e tribunali americani, Europa e mercato.' });
@@ -56,15 +56,15 @@
     }
     const nomiCorsie = CORSIE.map((n, c) => {
       svg.append(s('line', { x1: ml, x2: W - mr, y1: Y(c), y2: Y(c), stroke: 'var(--w-riga)' }));
-      const t = s('text', { x: ml + 2, y: Y(c) - 15, class: 'w-txt', fill: 'var(--w-fg2)', text: n });
+      const t = s('text', { x: ml + 2, y: Y(c) - 14, class: 'w-txt', fill: 'var(--w-fg2)', text: n });
       svg.append(t);
       return t;
     });
     const colori = ['var(--calc-l)', 'var(--mol-l)', 'var(--w-acc)', 'var(--mis-l)'];
-    // due eventi a pochi giorni di distanza nella stessa corsia (dicembre 2012 e gennaio 2013): un pallino sale e
-    // l'altro scende di un raggio, così si vedono e si cliccano tutti e due
-    const sopra = EV.map(() => 0);
-    EV.forEach((e, i) => { const j = i - 1; if (j >= 0 && EV[j].c === e.c && X(e.t) - X(EV[j].t) < 14 && !sopra[j]) { sopra[j] = -1; sopra[i] = 1; } });
+    // due eventi a pochi giorni di distanza nella stessa corsia (dicembre 2012 e gennaio 2013): i pallini si
+    // scostano di lato di un raggio ciascuno, nell'ordine delle date, così si vedono e si cliccano tutti e due
+    const scosta = EV.map(() => 0);
+    EV.forEach((e, i) => { const j = i - 1; if (j >= 0 && EV[j].c === e.c && X(e.t) - X(EV[j].t) < 14 && !scosta[j]) { scosta[j] = -1; scosta[i] = 1; } });
     EV.forEach((e, i) => {
       const p = s('circle', { cx: X(e.t), cy: Y(e.c), r: 6.5, fill: colori[e.c], stroke: 'var(--w-bg)', 'stroke-width': 2, style: { cursor: 'pointer' }, on: { click: () => scegli(i) } });
       p.append(s('title', { text: `${e.q}: ${e.titolo}` }));
@@ -77,10 +77,10 @@
     const disponi = () => {
       punti.forEach((p, k) => {
         p.setAttribute('r', raggio(k).toFixed(1));
-        p.setAttribute('cy', (Y(EV[k].c) + sopra[k] * (6.5 * Math.min(z, 1.5) + 0.5)).toFixed(1));
+        p.setAttribute('cx', (X(EV[k].t) + scosta[k] * (6.5 * Math.min(z, 1.5) + 1)).toFixed(1));
         p.setAttribute('stroke', k === sel ? 'var(--w-fg)' : 'var(--w-bg)');
       });
-      nomiCorsie.forEach((t, c) => t.setAttribute('y', (Y(c) - 8 - 7 * z).toFixed(1)));
+      nomiCorsie.forEach((t, c) => t.setAttribute('y', (Y(c) - 8 - 6 * z).toFixed(1)));
     };
     M.zoom(svg, W, (v) => { z = v; disponi(); });
 
@@ -92,10 +92,10 @@
       svg.append(punti[i]); // il pallino scelto passa davanti agli altri
       bott.forEach((b, k) => b.setAttribute('aria-pressed', k === i ? 'true' : 'false'));
       // l'elenco scorre fino alla voce scelta, senza muovere la pagina
-      const b = bott[i], l = b.closest('.bv-lista');
-      if (l && l.clientHeight) {
-        if (b.offsetTop < l.scrollTop) l.scrollTop = b.offsetTop;
-        else if (b.offsetTop + b.offsetHeight > l.scrollTop + l.clientHeight) l.scrollTop = b.offsetTop + b.offsetHeight - l.clientHeight;
+      const rb = bott[i].getBoundingClientRect(), rl = lista.getBoundingClientRect();
+      if (rl.height) {
+        if (rb.top < rl.top) lista.scrollTop -= rl.top - rb.top;
+        else if (rb.bottom > rl.bottom) lista.scrollTop += rb.bottom - rl.bottom;
       }
     }
     const lista = h('ul', { class: 'bv-lista' }, ...EV.map((e, i) => {

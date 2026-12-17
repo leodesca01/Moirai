@@ -22,6 +22,7 @@
 .pz-tab th,.pz-tab td{padding:5px 8px;border-bottom:1px solid var(--w-riga);text-align:right}
 .pz-tab th:first-child,.pz-tab td:first-child{text-align:left}
 .pz-tab th{font-weight:500;color:var(--w-fg2)}
+@media(max-width:520px){.pz-tab{font-size:12.5px}.pz-tab th,.pz-tab td{padding:5px 4px}}
 `);
 
   const PAESI = [
@@ -41,6 +42,8 @@
   };
   const milioni = (v) => (v >= 1e9 ? `${num(v / 1e9, 1)} miliardi` : `${num(v / 1e6, v >= 1e7 ? 0 : 1)} milioni`);
   const dollari = (v) => `${v >= 1e6 ? milioni(v) : num(Math.round(v))} $`;
+  // nella tabella stretta il simbolo del dollaro non va a capo da solo
+  const tieni = (t) => t.replace(/ \$$/, '\u00a0$');
 
   M.widget('13-prezzo', (el) => {
     const st = { stima: 'lancet2010', quota: 0.1, prezzo: 2200000 };
@@ -55,20 +58,20 @@
         const budget = p.gov * p.pop;
         return { ...p, nati: nati[p.id], costo, budget, rapp: costo / budget };
       });
-      const g = M.grafico({ w: 640, h: 230, m: { t: 14, r: 22, b: 52, l: 92 }, x: { dom: [0.01, 1000], log: true, tacche: [0.01, 0.1, 1, 10, 100], etichetta: 'costo ÷ spesa pubblica sanitaria annua', fmt: (v) => `${num(v, v < 0.1 ? 2 : v < 1 ? 1 : 0)}×` }, y: { dom: [0, 3], tacche: [] }, titolo: 'Costo annuo di curare una parte dei nati con anemia falciforme, in multipli della spesa pubblica sanitaria annua del paese' });
+      const g = M.grafico({ w: 640, h: 242, m: { t: 26, r: 22, b: 52, l: 104 }, x: { dom: [0.01, 1000], log: true, tacche: [0.01, 0.1, 1, 10, 100], etichetta: 'costo ÷ spesa pubblica sanitaria annua', fmt: (v) => `${num(v, v < 0.1 ? 2 : v < 1 ? 1 : 0)}×` }, y: { dom: [0, 3], tacche: [] }, titolo: 'Costo annuo di curare una parte dei nati con anemia falciforme, in multipli della spesa pubblica sanitaria annua del paese' });
       g.g.append(s('line', { x1: g.X(1), x2: g.X(1), y1: g.m.t, y2: g.Y(0), stroke: 'var(--w-acc)', 'stroke-width': 1.4, 'stroke-dasharray': '4 3' }));
-      g.g.append(s('text', { x: g.X(1) + 5, y: g.m.t + 11, class: 'w-txt', fill: 'var(--w-acc)', text: 'tutta la spesa pubblica' }));
+      g.g.append(s('text', { x: g.X(1) + 5, y: g.m.t - 6, class: 'w-txt', fill: 'var(--w-acc)', text: 'tutta la spesa pubblica' }));
       righe.forEach((r, i) => {
         const y0 = g.Y(3 - i) + 14, alt = 30;
         g.g.append(s('rect', { x: g.X(0.01), y: y0, width: Math.max(1, g.X(Math.max(r.rapp, 0.01)) - g.X(0.01)), height: alt, fill: 'var(--mol-l)', opacity: 0.85 }));
         g.g.append(s('text', { x: g.m.l - 8, y: y0 + alt / 2 + 4, 'text-anchor': 'end', class: 'w-txt', fill: 'var(--w-fg)', text: r.nome }));
-        g.g.append(s('text', { x: Math.min(g.X(Math.max(r.rapp, 0.01)) + 6, g.w - 70), y: y0 + alt / 2 + 4, class: 'w-txt', fill: 'var(--w-fg)', text: `${num(r.rapp, r.rapp < 10 ? 1 : 0)}×` }));
+        g.g.append(s('text', { x: Math.min(g.X(Math.max(r.rapp, 0.01)) + 6, g.w - 66), y: y0 + alt / 2 + 4, class: 'w-txt', fill: 'var(--w-fg)', text: `${num(r.rapp, r.rapp < 10 ? 1 : 0)}×` }));
       });
       g.svg.setAttribute('aria-label', righe.map((r) => `${r.nome}: ${num(r.rapp, 1)} volte la spesa pubblica sanitaria annua`).join('; '));
       box.replaceChildren(g.svg);
       const t = h('table', { class: 'pz-tab' },
         h('thead', {}, h('tr', {}, h('th', { text: 'Paese' }), h('th', { text: 'Nati all’anno' }), h('th', { text: 'Costo annuo' }), h('th', { text: 'Spesa pubblica annua' }))),
-        h('tbody', {}, ...righe.map((r) => h('tr', {}, h('td', { text: r.nome }), h('td', { text: num(r.nati) }), h('td', { text: dollari(r.costo) }), h('td', { text: dollari(r.budget) })))));
+        h('tbody', {}, ...righe.map((r) => h('tr', {}, h('td', { text: r.nome }), h('td', { text: num(r.nati) }), h('td', { text: tieni(dollari(r.costo)) }), h('td', { text: tieni(dollari(r.budget)) })))));
       tab.replaceChildren(t);
       const n = righe[0];
       esito.innerHTML = `Curare il <b>${num(100 * st.quota)}%</b> dei nati di un anno in ${n.nome} costerebbe <b>${dollari(n.costo)}</b>, <b>${num(n.rapp, n.rapp < 10 ? 1 : 0)} volte</b> la spesa pubblica sanitaria annua del paese. Un solo trattamento a ${dollari(st.prezzo)} equivale a ${num(Math.round(st.prezzo / n.gov))} anni di spesa pubblica sanitaria di una persona in ${n.nome}, ${num(st.prezzo / ALTRI[1].gov, 1)} negli Stati Uniti.`;

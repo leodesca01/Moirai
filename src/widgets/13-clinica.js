@@ -16,8 +16,21 @@
 .cl-tab th{font-weight:500;color:var(--w-fg2);font-size:12.5px}
 .cl-tab td:first-child{white-space:nowrap}
 .cl-tab td.n,.cl-tab th.n{text-align:right;font-variant-numeric:tabular-nums}
-.cl-sc{overflow-x:auto}
+.cl-sc{overflow-x:auto;margin-top:16px}
 .cl-sc table{min-width:560px}
+/* sul telefono ogni terapia diventa una scheda: nome e listino sulla prima riga, poi data e autorità, malattia, pazienti */
+@media(max-width:620px){
+.cl-sc table{min-width:0}
+.cl-tab thead{display:none}
+.cl-tab,.cl-tab tbody,.cl-tab td{display:block}
+.cl-tab tr{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:10px;padding:10px 0;border-bottom:1px solid var(--w-riga)}
+.cl-tab tbody tr:first-child{border-top:1px solid var(--w-riga)}
+.cl-tab td{grid-column:1/-1;border:0;padding:1px 0;text-align:left}
+.cl-tab td:first-child{grid-column:1;grid-row:1}
+.cl-tab td.n{grid-column:2;grid-row:1;text-align:right;white-space:nowrap}
+.cl-tab td:nth-child(2){font-size:13px;color:var(--w-fg2)}
+.cl-tab td[data-l]::before{content:attr(data-l) ': ';font-size:13px;color:var(--w-fg2)}
+}
 .cl-pt{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px}
 .cl-esito{font-size:15.5px;line-height:1.45;margin:0}
 `);
@@ -57,8 +70,8 @@
     function aggiorna() {
       const vis = R.filter((r) => stato.tipo === 'tutti' || r.tp === stato.tipo);
       const con = vis.filter((r) => r.p != null);
-      const alt = Math.max(150, 62 + con.length * 22);
-      const g = M.grafico({ w: 640, h: alt, m: { t: 12, r: 24, b: 46, l: 104 }, x: { dom: [1e5, 1e7], log: true, etichetta: 'prezzo di listino negli Stati Uniti (dollari)', fmt: (v) => (v >= 1e6 ? `${num(v / 1e6)} M` : `${num(v / 1e3)} mila`) }, y: { dom: [0, Math.max(con.length, 1)], tacche: [] }, titolo: 'Prezzo di listino negli Stati Uniti delle terapie approvate' });
+      const alt = Math.max(158, 70 + con.length * 24);
+      const g = M.grafico({ w: 640, h: alt, m: { t: 12, r: 24, b: 54, l: 116 }, x: { dom: [1e5, 1e7], log: true, etichetta: 'prezzo di listino negli Stati Uniti (dollari)', fmt: (v) => (v >= 1e6 ? `${num(v / 1e6)} M` : `${num(v / 1e3)} mila`) }, y: { dom: [0, Math.max(con.length, 1)], tacche: [] }, titolo: 'Prezzo di listino negli Stati Uniti delle terapie approvate' });
       con.forEach((r, i) => {
         const y = g.Y(con.length - i - 0.5);
         g.g.append(s('line', { x1: g.X(1e5), x2: g.X(r.p), y1: y, y2: y, stroke: 'var(--w-riga)' }));
@@ -75,8 +88,8 @@
           h('td', { html: `<i class="cl-pt" style="background:${TIPI[r.tp].c}"></i><b>${r.nome}</b>` }),
           h('td', { text: `${r.d}, ${r.au}` }),
           h('td', { text: r.mal + (r.nota ? `. ${r.nota}` : '') }),
-          h('td', { text: r.nt }),
-          h('td', { class: 'n', text: r.p == null ? '—' : `${r.p >= 1e6 ? num(r.p / 1e6, r.p % 1e5 ? 3 : 1) + ' M$' : num(r.p) + ' $'}` })))));
+          h('td', { 'data-l': 'Pazienti dello studio', text: r.nt }),
+          h('td', { class: 'n', 'data-l': 'Listino (USA)', text: r.p == null ? '—' : `${r.p >= 1e6 ? num(r.p / 1e6, r.p % 1e5 ? 3 : 1) + ' M$' : num(r.p) + ' $'}` })))));
       tab.replaceChildren(t);
       const ns = vis.filter((r) => r.n != null).map((r) => r.n).sort((x, y) => x - y);
       const med = ns.length ? (ns.length % 2 ? ns[(ns.length - 1) / 2] : (ns[ns.length / 2 - 1] + ns[ns.length / 2]) / 2) : null;

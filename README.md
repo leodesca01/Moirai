@@ -33,6 +33,8 @@ Le pagine nella radice sono generate: non si modificano a mano. Tutto nasce da `
 src/
   LEGGIMI.md        come si scrive una sala (voce, formato, schema dei dati, regole)
   PIANO.md          il piano delle diciassette sale
+  RILETTURA.md      i punti che gli autori hanno dichiarato non verificati
+  rilettura/        l'esito della seconda lettura, sala per sala: fonti viste, correzioni
   mostra.mjs        il registro: sale, colori, fili
   sale/NN.html      il testo di una sala
   sale/NN.data.mjs  scheda, eventi, persone, fonti, glossario della sala
@@ -64,7 +66,7 @@ Serve Node 22 o successivo. Le formule sono composte in MathML al momento della 
 
 Il testo di una sala è in `src/sale/NN.html`, i suoi dati in `src/sale/NN.data.mjs`. Dopo la correzione si rilancia `node build.mjs`. Una fonte nuova va aggiunta ai dati della sala con il suo DOI e verificata con `tools/verifica-doi.mjs`.
 
-I limiti dichiarati della mostra sono in `metodo.html`. Il più importante: testi, figure e codice sono stati prodotti da un sistema di intelligenza artificiale e non sono stati riletti da specialisti. Le fonti sono lì perché si possa controllare.
+I limiti dichiarati della mostra sono in `metodo.html`. Il più importante: testi, figure e codice sono stati prodotti da un sistema di intelligenza artificiale e non sono stati riletti da specialisti. Ogni sala ha avuto una seconda lettura indipendente, fatta da un'altra istanza che non l'aveva scritta: l'esito, con le fonti viste e le correzioni, è in `src/rilettura/`. Le fonti sono lì perché si possa controllare.
 
 ## Caratteri
 
