@@ -13,7 +13,7 @@
 
   M.stile('16-credere', `
 .cr-pal{display:grid;gap:8px}
-.cr-leg{display:flex;flex-wrap:wrap;gap:6px 16px;font:500 13px/1.3 var(--mono);color:var(--w-fg2);margin:0;padding:0;list-style:none}
+.cr-leg{display:flex;flex-wrap:wrap;gap:6px 16px;font:500 13px/1.3 var(--mono);color:var(--w-fg2);margin:0 0 10px;padding:0;list-style:none}
 .cr-leg li{display:flex;align-items:center;gap:6px}
 .cr-leg i{display:inline-block;width:12px;height:12px;border-radius:50%}
 .cr-esito{font-size:16px;line-height:1.45;margin:0}
@@ -118,7 +118,7 @@
       if (a < 1e-6 && u > 0) extra = ' La soglia severa non protegge dalla distorsione: con u > 0 i falsi positivi crescono come u·(1 − α).';
       else if (a < 1e-6) extra = ' Con una soglia così severa e nessuna distorsione i falsi positivi quasi scompaiono; prova ad alzare u di un centesimo.';
       else if (R < 0.01) extra = ' Quando le ipotesi vere sono rare, quasi tutti i positivi vengono dal caso o dalla distorsione.';
-      esito.innerHTML = `Il valore predittivo positivo è <b>${num(100 * v, 1)}%</b>: ${quanti}.${extra}`;
+      esito.innerHTML = `Il valore predittivo positivo è <b>${num(100 * v, v < 0.01 ? 2 : 1)}%</b>: ${quanti}.${extra}`;
     }
     aggiorna();
   });

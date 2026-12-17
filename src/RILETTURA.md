@@ -1,6 +1,6 @@
 # Seconda lettura: i punti segnalati da chi ha scritto le sale
 
-Elenco dei fatti che gli autori delle sale hanno dichiarato non verificati su una fonte vista direttamente, o verificati solo su fonti secondarie. Chi fa la seconda lettura parte da qui, poi controlla a campione il resto della sala (date, cifre, attribuzioni, citazioni tra virgolette, fatti recenti).
+Elenco dei fatti che gli autori delle sale hanno dichiarato non verificati su una fonte vista direttamente, o verificati solo su fonti secondarie. Chi fa la seconda lettura parte da qui, poi controlla a campione il resto della sala (date, cifre, attribuzioni, citazioni tra virgolette, fatti recenti). L'esito di ogni sala sta in `src/rilettura/sala-NN.md`: che cosa è stato controllato, su quale fonte, che cosa è stato corretto o tolto.
 
 ## I. Il carattere e il nucleo
 - Lettera di Bateson del 18 aprile 1905 (parola «genetics»): confermata solo da Wikipedia e da una pagina di Cambridge che non risponde a curl.

@@ -96,7 +96,7 @@ const normale = (r) => Math.sqrt(-2 * Math.log(1 - r())) * Math.cos(2 * Math.PI 
   // a destra si «pubblicano» tutti gli studi grandi e, tra i piccoli, quasi solo quelli con effetto favorevole e significativo
   const r2 = rng(7);
   const pubblicati = studi.filter((s) => s.es < 0.2 || s.z < -1.96 || (s.stima < vero && r2() < 0.5));
-  const W = 920, H = 360, mT = 44, mB = 58, larg = 380;
+  const W = 920, H = 390, mT = 78, mB = 58, larg = 380;
   const pann = [{ x0: 70, tit: 'Tutti gli studi', dati: studi }, { x0: 520, tit: 'Mancano i piccoli sfavorevoli', dati: pubblicati }];
   let c = '';
   for (const p of pann) {
@@ -105,12 +105,12 @@ const normale = (r) => Math.sqrt(-2 * Math.log(1 - r())) * Math.cos(2 * Math.PI 
     // media pesata (effetto fisso) degli studi del pannello
     let sw = 0, swy = 0; for (const s of p.dati) { const w = 1 / s.es ** 2; sw += w; swy += w * s.stima; }
     const media = swy / sw;
-    c += `<text class="tt" x="${p.x0}" y="24">${p.tit}</text>`;
+    c += `<text class="tt" x="${p.x0 - 50}" y="20">${p.tit}</text>`;
     c += `<path class="fq2" d="M${p.x0} ${H - mB}H${p.x0 + larg}M${p.x0} ${H - mB}V${mT - 6}"/>`;
     for (const v of [-1.5, -1, -0.5, 0, 0.5]) c += `<path class="fq2" d="M${f(X(v))} ${H - mB}v6"/><text class="ts" x="${f(X(v))}" y="${H - mB + 22}" text-anchor="middle">${String(v).replace('.', ',').replace('-', '−')}</text>`;
     for (const v of [5, 10, 15]) c += `<path class="fq2" d="M${p.x0} ${f(Y(v))}h-6"/><text class="ts" x="${p.x0 - 10}" y="${f(Y(v) + 4)}" text-anchor="end">${v}</text>`;
     c += `<text class="ts" x="${p.x0 + larg}" y="${H - 10}" text-anchor="end">effetto stimato (log odds ratio)</text>`;
-    c += `<text class="ts" x="${p.x0 - 10}" y="${mT - 16}">precisione</text>`;
+    c += `<text class="ts" x="${p.x0 - 50}" y="${mT - 30}">precisione (1 / errore standard)</text>`;
     // imbuto attorno all'effetto vero: vero ± 1,96 · ES, con ES = 1/precisione
     const sx = [], dx = [];
     for (let prec = 15; prec >= 1.4; prec -= 0.4) { sx.push(`${f(X(vero - 1.96 / prec))} ${f(Y(prec))}`); dx.push(`${f(X(vero + 1.96 / prec))} ${f(Y(prec))}`); }

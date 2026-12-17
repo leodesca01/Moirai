@@ -99,9 +99,10 @@
       G.zonaCI.setAttribute('x', g.X(cl(lo))); G.zonaCI.setAttribute('width', Math.max(0, g.X(cl(hi)) - g.X(cl(lo))));
       G.zonaCI.setAttribute('y', g.m.t); G.zonaCI.setAttribute('height', g.Y(0) - g.m.t);
       const vedo30 = dom[0] < 0.3;
-      G.soglia.setAttribute('visibility', vedo30 ? 'visible' : 'hidden'); G.sogliaT.setAttribute('visibility', vedo30 ? 'visible' : 'hidden');
-      G.soglia.setAttribute('x1', g.X(0.3)); G.soglia.setAttribute('x2', g.X(0.3)); G.soglia.setAttribute('y1', g.m.t); G.soglia.setAttribute('y2', g.Y(0));
-      G.sogliaT.setAttribute('x', g.X(0.3) - 6); G.sogliaT.setAttribute('y', g.m.t + 14);
+      const x30 = vedo30 ? g.X(0.3) : g.m.l + 120;
+      G.soglia.setAttribute('display', vedo30 ? 'inline' : 'none'); G.sogliaT.setAttribute('display', vedo30 ? 'inline' : 'none');
+      G.soglia.setAttribute('x1', x30); G.soglia.setAttribute('x2', x30); G.soglia.setAttribute('y1', g.m.t); G.soglia.setAttribute('y2', g.Y(0));
+      G.sogliaT.setAttribute('x', x30 - 6); G.sogliaT.setAttribute('y', g.m.t + 14);
       const p30 = S.pBeta(thDi(0.3), a, b);
       // intervallo esatto di Clopper–Pearson per θ, condizionato al totale dei casi
       const n = xv + xp;

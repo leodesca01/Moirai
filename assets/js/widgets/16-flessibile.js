@@ -87,7 +87,7 @@
     const barre1 = s('g'), rif1 = s('g');
     g1.g.append(barre1, rif1);
     // tra i significativi: classi di 0,01
-    const g2 = M.grafico({ w: 640, h: 230, m: { t: 18, r: 16, b: 50, l: 62 }, x: { dom: [0, 0.05], etichetta: 'valore p, solo i significativi', tacche: [0, 0.01, 0.02, 0.03, 0.04, 0.05], fmt: (v) => (v ? num(v, 2) : '0') }, y: { dom: [0, 80], etichetta: '% dei significativi', tacche: [0, 20, 40, 60, 80] }, titolo: 'Distribuzione dei valori p significativi' });
+    const g2 = M.grafico({ w: 640, h: 230, m: { t: 18, r: 30, b: 50, l: 62 }, x: { dom: [0, 0.05], etichetta: 'valore p, solo i significativi', tacche: [0, 0.01, 0.02, 0.03, 0.04, 0.05], fmt: (v) => (v ? num(v, 2) : '0') }, y: { dom: [0, 80], etichetta: '% dei significativi', tacche: [0, 20, 40, 60, 80] }, titolo: 'Distribuzione dei valori p significativi' });
     const barre2 = s('g'), rif2 = s('g');
     g2.g.append(barre2, rif2);
 
