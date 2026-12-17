@@ -114,10 +114,10 @@ const freccia = (x1, y1, x2, y2, cls = 'fg2') => {
   const tubi = [
     { x: 100, cresce: true, a: 'terreno', b: 'completo' },
     { x: 214, cresce: false, a: 'terreno', b: 'minimo' },
-    { x: 334, cresce: false, a: '+ amminoacidi', b: '' },
-    { x: 424, cresce: false, a: '+ vitamina B1', b: '' },
-    { x: 514, cresce: true, a: '+ vitamina B6', b: '' },
-    { x: 604, cresce: false, a: '+ altre', b: 'vitamine' },
+    { x: 334, cresce: false, a: 'amminoacidi', b: '' },
+    { x: 424, cresce: false, a: 'vitamina B1', b: '' },
+    { x: 514, cresce: true, a: 'vitamina B6', b: '' },
+    { x: 604, cresce: false, a: 'altre', b: 'vitamine' },
   ];
   for (const t of tubi) {
     s += provetta(t.x, Y, t.cresce);
@@ -156,7 +156,7 @@ const freccia = (x1, y1, x2, y2, cls = 'fg2') => {
   [[-34, 8, 20], [-14, 12, -15], [6, 10, 10], [26, 12, -25], [-24, -2, 160], [16, -4, 200]].forEach(([dx, dy, rot]) => { s += fago(xs[3] + dx, Y + dy, 0.55, true, rot); });
   // 5. scoppio
   s += `<rect class="fq" x="${xs[4] - 52}" y="${Y - 24}" width="104" height="48" rx="24"/>`;
-  [[-40, -30, -20], [-12, -40, 10], [20, -34, 30], [46, -18, 60], [-50, 6, -70], [-22, 4, 15], [8, 10, -10], [38, 14, 100], [-34, 40, 200], [0, 46, 170], [32, 44, 150]].forEach(([dx, dy, rot]) => { s += fago(xs[4] + dx, Y + dy, 0.55, true, rot); });
+  [[-40, -30, -20], [-12, -40, 10], [20, -34, 30], [46, -18, 60], [-46, 16, -70], [-22, 2, 15], [8, 10, -10], [38, 14, 100], [-34, 40, 200], [0, 46, 170], [32, 44, 150]].forEach(([dx, dy, rot]) => { s += fago(xs[4] + dx, Y + dy, 0.55, true, rot); });
   for (let i = 0; i < 4; i++) s += freccia(xs[i] + 55, Y, xs[i] + 72, Y);
   const nomi = [['1. attacco', 'il virus si fissa'], ['2. ingresso', 'il guscio resta fuori'], ['3. copie', 'pezzi nuovi'], ['4. montaggio', 'virus completi'], ['5. scoppio', 'decine di virus']];
   nomi.forEach(([a, b], i) => { s += testo(xs[i], Y + 78, a, 'tt') + testo(xs[i], Y + 97, b, 'ta'); });

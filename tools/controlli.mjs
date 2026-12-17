@@ -95,7 +95,13 @@ async function nelBrowser() {
         for (const t of document.querySelectorAll('.widget svg text, .fig svg text')) {
           const svg = t.ownerSVGElement.getBoundingClientRect(), b = t.getBoundingClientRect();
           if (b.width && (b.right > svg.right + 4 || b.left < svg.left - 4) && getComputedStyle(t.ownerSVGElement).overflow !== 'visible') tagliati.push(t.textContent.slice(0, 30));
-          else if (b.width && (b.right > W + 2 || b.left < -2)) tagliati.push(t.textContent.slice(0, 30));
+          else {
+            // una figura che scorre di lato nel suo riquadro può stare oltre lo schermo: conta solo se esce dal disegno
+            const riq = t.ownerSVGElement.closest('.fig-art');
+            const scorreDiLato = riq && riq.scrollWidth > riq.clientWidth + 1;
+            if (scorreDiLato) { if (b.width && (b.right > svg.right + 4 || b.left < svg.left - 4)) tagliati.push(t.textContent.slice(0, 30)); }
+            else if (b.width && (b.right > W + 2 || b.left < -2)) tagliati.push(t.textContent.slice(0, 30));
+          }
         }
         return { scorre, fuori: [...new Set(fuori)].slice(0, 6), vetrine, tagliati: [...new Set(tagliati)].slice(0, 6) };
       });
