@@ -6,7 +6,7 @@ export const MOSTRA = {
   sottotitolo: 'Storia del filo della vita: la molecola, il calcolo, la misura',
   descrizione:
     'Una mostra in diciassette sale sulla nascita della biologia molecolare, della bioinformatica e della biostatistica, dal 1865 a oggi.',
-  aggiornata: '2026-12-16',
+  aggiornata: '2026-12-17',
 };
 
 // I tre fili. Il glifo accompagna sempre il colore, così il filo si riconosce anche senza.
