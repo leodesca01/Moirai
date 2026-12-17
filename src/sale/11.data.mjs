@@ -2,7 +2,7 @@
 export default {
   meta: {
     abstract:
-      'Nel 2005 leggere un genoma umano costa decine di milioni di dollari e mesi di macchine a capillari. Dieci anni dopo bastano poco più di mille dollari, ma le letture sono corte, sono miliardi e vanno rimesse in ordine: il lavoro passa dal bancone al calcolatore, che inventa indici compressi, grafi di parole, formati comuni e una statistica per i conteggi. Resta da capire che cosa significano i milioni di differenze che ogni genoma porta con sé.',
+      'Nel 2005 leggere un genoma umano costa più di dieci milioni di dollari e mesi di macchine a capillari. Dieci anni dopo bastano poco più di mille dollari, ma le letture sono corte, sono miliardi e vanno rimesse in ordine: il lavoro passa dal bancone al calcolatore, che inventa indici compressi, grafi di parole, formati comuni e una statistica per i conteggi. Resta da capire che cosa significano i milioni di differenze che ogni genoma porta con sé.',
     firma: '11-firma',
     protagonisti: ['rothberg', 'balasubramanian', 'klenerman', 'burrows', 'wheeler-david', 'ferragina', 'manzini', 'li-heng', 'pevzner', 'wold', 'anders', 'lo', 'shendure', 'deamer'],
     parole: ['sequenziamento per sintesi', 'trasformata di Burrows–Wheeler', 'grafo di de Bruijn', 'k-mero', 'RNA-seq', 'binomiale negativa', 'esoma'],
