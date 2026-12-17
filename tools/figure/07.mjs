@@ -59,7 +59,7 @@ const FERREDOSSINA = 'MAYKIADSCVSCGACASECPVNAISQGDSIFVIDADTCIDCGNCANVCPVGAPVQE';
     for (let i = 0; i + k < n; i++) if (q[i] === q[i + k]) c++;
     if (c > migliore.c) migliore = { k, c };
   }
-  const C = 7.2, L = 40, T = 40, W = L + C * n + 20, H = T + C * n + 20;
+  const C = 9.5, L = 40, T = 40, W = L + C * n + 20, H = T + C * n + 20;
   let s = apri(W, H);
   s += `<rect class="fq2" x="${L}" y="${T}" width="${f(C * n)}" height="${f(C * n)}"/>`;
   for (let i = 0; i < n; i++) {
@@ -71,7 +71,7 @@ const FERREDOSSINA = 'MAYKIADSCVSCGACASECPVNAISQGDSIFVIDADTCIDCGNCANVCPVGAPVQE';
   s += `<path class="fg sa" stroke-width="7" stroke-linecap="round" opacity=".25" d="M${f(L + C * (k + 0.5))} ${f(T + C * 0.5)}L${f(L + C * (n - 0.5))} ${f(T + C * (n - k - 0.5))}M${f(L + C * 0.5)} ${f(T + C * (k + 0.5))}L${f(L + C * (n - k - 0.5))} ${f(T + C * (n - 0.5))}"/>`;
   for (let i = 0; i < n; i++) for (let j = 0; j < n; j++) {
     if (q[i] !== q[j]) continue;
-    s += `<circle class="${i === j ? 'r2' : 'r1'}" cx="${f(L + C * j + C / 2)}" cy="${f(T + C * i + C / 2)}" r="2.3"/>`;
+    s += `<circle class="${i === j ? 'r2' : 'r1'}" cx="${f(L + C * j + C / 2)}" cy="${f(T + C * i + C / 2)}" r="2.8"/>`;
   }
   salva('07-punti', s);
   console.log('  diagonale secondaria più ricca: spostamento', k, 'coincidenze', migliore.c);
@@ -79,7 +79,7 @@ const FERREDOSSINA = 'MAYKIADSCVSCGACASECPVNAISQGDSIFVIDADTCIDCGNCANVCPVGAPVQE';
 
 // ---------- i tre domini, in schema ----------
 {
-  const W = 420, H = 380;
+  const W = 420, H = 408;
   const dom = [
     { nome: 'Bacteria', foglie: ['cianobatteri', 'proteobatteri', 'batteri Gram-positivi', '<tspan font-style="italic">Thermotoga</tspan>'] },
     { nome: 'Archaea', foglie: ['metanogeni', 'alofili estremi', '<tspan font-style="italic">Sulfolobus</tspan>'] },
@@ -98,7 +98,7 @@ const FERREDOSSINA = 'MAYKIADSCVSCGACASECPVNAISQGDSIFVIDADTCIDCGNCANVCPVGAPVQE';
       s += `<path class="fg" d="M${xD} ${yc}L${xF} ${ys[i]}"/>`;
       s += testo(xF + 8, ys[i] + 4.5, d.foglie[i], '', 'start');
     }
-    y = ys[ys.length - 1] + 2.4 * dy + 8;
+    y = ys[ys.length - 1] + 2.2 * dy + 6;
   }
   // radice tra i batteri e gli altri due domini
   const yAE = (centri[1] + centri[2]) / 2, yR = (centri[0] + yAE) / 2;
@@ -158,7 +158,7 @@ const FERREDOSSINA = 'MAYKIADSCVSCGACASECPVNAISQGDSIFVIDADTCIDCGNCANVCPVGAPVQE';
   s += testo(X(p.t) + 10, Y(p.basi) + 22, 'dicembre 1982: 680.338 basi, 606 sequenze', 'ta', 'start');
   s += testo(X(u.t) - 10, Y(u.basi) - 14, 'dicembre 1990: 51.306.092 basi, 41.057 sequenze', 'ta', 'end');
   const mesi = (u.t - p.t) * 12 / Math.log2(u.basi / p.basi);
-  s += testo(X(1987), Y(4e5) - 4, `un raddoppio ogni ${Math.round(mesi)} mesi circa`, 'ts', 'middle');
+  s += testo(X(1983) - 20, Y(5e7), `un raddoppio ogni ${Math.round(mesi)} mesi circa`, 'ts', 'start');
   salva('07-genbank', s);
   console.log('  tempo di raddoppio (mesi):', mesi.toFixed(1));
 }

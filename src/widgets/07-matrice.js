@@ -52,7 +52,7 @@
     const let_ = M.letture([{ id: 'p', etichetta: 'punteggio' }, { id: 'u', etichetta: 'lettere uguali' }, { id: 'g', etichetta: 'posizioni di lacuna' }]);
 
     let accum = 0;
-    const anim = M.anima(griglia, (dt) => {
+    const anim = M.anima(el, (dt) => {
       accum += dt * Math.max(25, ordine.length / 2.5);
       const n = Math.floor(accum);
       if (n) { accum -= n; stato.fatte = Math.min(ordine.length, stato.fatte + n); disegna(); }

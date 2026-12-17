@@ -69,7 +69,7 @@
     if (!('ResizeObserver' in window)) return;
     new ResizeObserver(([e]) => {
       const largo = e.contentRect.width;
-      if (largo > 0) svg.style.setProperty('--zoom', Math.max(1, Math.min(1.6, w / largo)).toFixed(2));
+      if (largo > 0) svg.style.setProperty('--zoom', Math.max(1, Math.min(1.4, w / largo)).toFixed(2));
     }).observe(svg);
   }
 
@@ -79,10 +79,10 @@
     const stato = { metodo: 'nj', passo: N - 1 };
     let alb = null, disegno = null, passi = [];
 
-    const W = 560, H = 20 * N + 50, X0 = 16, XL = 380; // area dell'albero: da X0 a XL, etichette a destra
-    const svgA = s('svg', { class: 'ab-svg', viewBox: `0 0 ${W} ${H}`, role: 'img' });
+    const W = 480, DY = 24, H = DY * N + 56, X0 = 16, XL = 270; // area dell'albero: da X0 a XL, etichette a destra
+    const svgA = s('svg', { class: 'ab-svg', viewBox: `0 0 ${W} ${H}`, role: 'img', style: { maxWidth: '560px' } });
     zoom(svgA, W);
-    const C = 15, ML = 46, MT = 40, WM = ML + C * N + 8, HM = MT + C * N + 8;
+    const C = 15, ML = 46, MT = 40, WM = ML + C * N + 30, HM = MT + C * N + 8;
     const svgM = s('svg', { class: 'ab-svg', viewBox: `0 0 ${WM} ${HM}`, role: 'img', style: { maxWidth: '420px', margin: '0 auto' } });
     zoom(svgM, WM);
     const esito = h('p', { class: 'ab-esito', 'aria-live': 'polite' });
@@ -123,7 +123,7 @@
     function disegna() {
       const { figli, radice, disp, foglie } = disegno;
       const maxP = Math.max(...[...disp.prof.values()]);
-      const sx = (XL - X0) / maxP, y = (v) => 30 + 20 * v;
+      const sx = (XL - X0) / maxP, y = (v) => 30 + DY * v;
       const k = Math.min(stato.passo, passi.length);
       // insiemi di foglie già unite e la coppia dell'ultimo passo
       const gruppi = passi.slice(0, k).map((p) => new Set(p.membri[0].concat(p.membri[1])));

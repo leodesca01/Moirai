@@ -26,7 +26,7 @@
     const stato = { m: 100, n: 300, S: 11, seme: 1990 };
     let conti = null, campioni = 0;
 
-    const g = M.grafico({ w: 640, h: 360, x: { dom: [3.5, 18.5], etichetta: 'punteggio massimo', tacche: [4, 6, 8, 10, 12, 14, 16, 18] }, y: { dom: [0, 0.5], etichetta: 'frazione delle coppie', fmt: (v) => num(v, 1).replace(/,0$/, '') }, titolo: 'Distribuzione dei punteggi massimi tra sequenze casuali' });
+    const g = M.grafico({ w: 640, h: 360, m: { t: 34, r: 18, b: 44, l: 54 }, x: { dom: [3.5, 18.5], etichetta: 'punteggio massimo', tacche: [4, 6, 8, 10, 12, 14, 16, 18] }, y: { dom: [0, 0.5], etichetta: 'frazione delle coppie', fmt: (v) => num(v, 1).replace(/,0$/, '') }, titolo: 'Distribuzione dei punteggi massimi tra sequenze casuali' });
     g.svg.classList.add('sp-svg');
     const barre = s('g'), teo = s('g'), sog = s('g');
     g.g.append(barre, teo, sog);
@@ -83,7 +83,7 @@
       const sUna = Math.ceil(Math.log((K * stato.m * stato.n) / 0.01) / LAMBDA);
       esito.innerHTML = e >= 1
         ? `Con un punteggio di ${stato.S} ci si aspettano <b>${num(e, e < 10 ? 1 : 0)}</b> segmenti per puro caso: una somiglianza così non dice niente. Per un valore E di 0,01 servirebbe almeno ${sUna}.`
-        : `Un punteggio di ${stato.S} capita per caso in una coppia su ${num(1 / Math.max(e, 1e-12), 0)} circa. Contro tutto GenBank del 1990 la stessa sequenza dovrebbe arrivare a <b>${sGB}</b> per essere altrettanto sorprendente.`;
+        : `Un punteggio di almeno ${stato.S} capita per caso in una coppia su ${num(1 / Math.max(pMax(stato.S), 1e-12), 0)} circa. Contro tutto GenBank del 1990 la stessa sequenza dovrebbe arrivare a <b>${sGB}</b> per essere altrettanto sorprendente.`;
       g.svg.setAttribute('aria-label', `Istogramma dei punteggi massimi di ${campioni} coppie casuali lunghe ${stato.m} e ${stato.n}; ${num((100 * oltre) / campioni, 1)} per cento raggiunge la soglia ${stato.S}, contro ${num(100 * pMax(stato.S), 1)} previsto dalla teoria.`);
     }
 

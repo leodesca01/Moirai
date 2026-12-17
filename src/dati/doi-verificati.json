@@ -609,9 +609,9 @@
   "pagine": "1-8"
  },
  "10.1016/0092-8674(93)90585-e": {
-  "ok": false,
+  "ok": true,
   "data": "2026-12-17",
-  "firma": "a novel gene containing a trinucleotide repeat that is expanded and unstable on huntington s disease chromosomes 1993 the huntington s disease collaborative research group",
+  "firma": "a novel gene containing a trinucleotide repeat that is expanded and unstable on huntington s disease chromosomes 1993 macdonald m e e altri the huntington s disease collaborative research group",
   "registro": "Crossref",
   "titolo": "A novel gene containing a trinucleotide repeat that is expanded and unstable on Huntington's disease chromosomes",
   "anni": [
@@ -4435,6 +4435,21 @@
   "rivista": "PLoS Computational Biology",
   "vol": "7",
   "pagine": "e1002021"
+ },
+ "10.1371/journal.pgen.1000765": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "the eureka moment an interview with sir alec jeffreys 2009 gitschier j",
+  "registro": "Crossref",
+  "titolo": "The Eureka Moment: An Interview with Sir Alec Jeffreys",
+  "anni": [
+   2009,
+   2009,
+   2009
+  ],
+  "rivista": "PLoS Genetics",
+  "vol": "5",
+  "pagine": "e1000765"
  },
  "10.1371/journal.pgen.1003344": {
   "ok": true,

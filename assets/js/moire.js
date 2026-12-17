@@ -105,12 +105,17 @@
     const el = h('div', { class: 'w-campo' }, h('label', { for: id, text: etichetta }), sel);
     return { el, input: sel, get valore() { return sel.value; }, set valore(v) { sel.value = v; } };
   }
+  // prima lettera maiuscola solo se la prima parola è una parola comune: «r», «Aa», «pH», «tRNA» restano come sono
+  const maiuscola = (t) => {
+    const prima = String(t ?? '').split(/\s/)[0];
+    return prima.length > 1 && /^[a-zà-ÿ]+$/.test(prima) ? t.charAt(0).toUpperCase() + t.slice(1) : t;
+  };
   function letture(voci) {
     const mappa = {};
     const el = h('div', { class: 'w-letture', 'aria-live': 'polite' }, voci.map((v) => {
       const b = h('b', { text: v.valore ?? '–' });
       mappa[v.id] = b;
-      return h('div', { class: 'w-lettura' }, b, h('span', { text: v.etichetta }));
+      return h('div', { class: 'w-lettura' }, b, h('span', { text: maiuscola(v.etichetta) }));
     }));
     return { el, imposta(id, t) { if (mappa[id]) mappa[id].textContent = t; } };
   }

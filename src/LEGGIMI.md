@@ -197,7 +197,7 @@ Rapporto finale, breve: parole, stazioni, vetrine, figure, fonti e DOI confermat
 ## Note aggiunte durante il lavoro (17 dicembre 2026)
 
 - `meta.eredita` accetta i rimandi `{s:N|…}` e `{s:N#ancora|…}`; le altre abbreviazioni no (lì si scrive HTML semplice).
-- Le etichette delle letture (`M.letture`) non vengono più messe in maiuscolo: solo la prima lettera. I simboli sensibili alle maiuscole (Aa, pH, tRNA) restano come sono scritti.
+- Le etichette delle letture (`M.letture`) non vengono più messe in maiuscolo: solo la prima lettera, e solo se la prima parola è una parola comune di almeno due lettere minuscole. Simboli come r, Aa, pH, tRNA restano come sono scritti.
 - Una `<nota>` può stare dentro una `<vetrina>`: prende i colori della teca.
 - Il testo degli assi di `M.grafico` cresce da solo quando il grafico si restringe (variabile `--zoom` sull'SVG, tra 1 e 1,6). Chi scrive testo proprio dentro un grafico usi la classe `w-txt`, che segue la stessa regola.
 - Le figure statiche su schermi sotto i 640 px non scendono sotto l'80% della loro misura: se non ci stanno scorrono di lato dentro il loro riquadro. Non serve più rimpicciolire i testi delle figure per il telefono.
