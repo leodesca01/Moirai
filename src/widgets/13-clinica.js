@@ -33,7 +33,7 @@
     { a: 2003.79, d: '16 ott 2003', au: 'SFDA (Cina)', tp: 'invivo', nome: 'Gendicine', mal: 'carcinoma della testa e del collo', n: null, nt: 'non verificato', p: null, nota: 'Mai approvato fuori dalla Cina.' },
     { a: 2012.81, d: '25 ott 2012', au: 'Commissione europea (EMA)', tp: 'invivo', nome: 'Glybera', mal: 'deficit di lipoproteina lipasi', n: 27, nt: '27 nel programma di studio', p: null, nota: 'Ritirato nel 2017. In Germania 53.000 euro per fiala.' },
     { a: 2016.4, d: '26 mag 2016', au: 'Commissione europea (EMA)', tp: 'exvivo', nome: 'Strimvelis', mal: 'immunodeficienza ADA-SCID', n: 12, nt: '12', p: null, nota: 'Non approvato negli Stati Uniti. 594.000 euro (NICE).' },
-    { a: 2017.66, d: '30 ago 2017', au: 'FDA', tp: 'car', nome: 'Kymriah', mal: 'leucemia linfoblastica acuta B', n: 63, nt: '63 nell’analisi di efficacia (68 infusi)', p: 475000 },
+    { a: 2017.66, d: '30 ago 2017', au: 'FDA', tp: 'car', nome: 'Kymriah', mal: 'leucemia linfoblastica acuta B', n: 63, nt: '63 nell’analisi di efficacia della FDA (68 infusi)', p: 475000 },
     { a: 2017.8, d: '18 ott 2017', au: 'FDA', tp: 'car', nome: 'Yescarta', mal: 'linfoma a grandi cellule B', n: 101, nt: '101 infusi', p: 373000 },
     { a: 2017.97, d: '19 dic 2017', au: 'FDA', tp: 'invivo', nome: 'Luxturna', mal: 'distrofia retinica da mutazioni di RPE65', n: 31, nt: '31, assegnati a sorte', p: 425000, nota: 'Per occhio: 850.000 per due.' },
     { a: 2019.39, d: '24 mag 2019', au: 'FDA', tp: 'invivo', nome: 'Zolgensma', mal: 'atrofia muscolare spinale', n: 21, nt: '21 (studio statunitense)', p: 2125000 },

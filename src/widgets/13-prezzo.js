@@ -55,7 +55,7 @@
         const budget = p.gov * p.pop;
         return { ...p, nati: nati[p.id], costo, budget, rapp: costo / budget };
       });
-      const g = M.grafico({ w: 640, h: 230, m: { t: 14, r: 22, b: 52, l: 92 }, x: { dom: [0.01, 1000], log: true, etichetta: 'costo ÷ spesa pubblica sanitaria annua', fmt: (v) => `${num(v, v < 0.1 ? 2 : v < 1 ? 1 : 0)}×` }, y: { dom: [0, 3], tacche: [] }, titolo: 'Costo annuo di curare una parte dei nati con anemia falciforme, in multipli della spesa pubblica sanitaria annua del paese' });
+      const g = M.grafico({ w: 640, h: 230, m: { t: 14, r: 22, b: 52, l: 92 }, x: { dom: [0.01, 1000], log: true, tacche: [0.01, 0.1, 1, 10, 100], etichetta: 'costo ÷ spesa pubblica sanitaria annua', fmt: (v) => `${num(v, v < 0.1 ? 2 : v < 1 ? 1 : 0)}×` }, y: { dom: [0, 3], tacche: [] }, titolo: 'Costo annuo di curare una parte dei nati con anemia falciforme, in multipli della spesa pubblica sanitaria annua del paese' });
       g.g.append(s('line', { x1: g.X(1), x2: g.X(1), y1: g.m.t, y2: g.Y(0), stroke: 'var(--w-acc)', 'stroke-width': 1.4, 'stroke-dasharray': '4 3' }));
       g.g.append(s('text', { x: g.X(1) + 5, y: g.m.t + 11, class: 'w-txt', fill: 'var(--w-acc)', text: 'tutta la spesa pubblica' }));
       righe.forEach((r, i) => {
