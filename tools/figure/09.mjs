@@ -85,11 +85,9 @@ const freccia = (x1, y1, x2, y2, cls = 'fg2') => {
       const a = x + k * 56, y = 114 + (k % 2) * 12;
       s += `<rect class="${k === 3 ? 'ra' : 'r3'}" x="${a}" y="${y}" width="76" height="8" rx="2"/>`;
     }
-    const bx = x + 3 * 56;
-    s += `<path class="fq" d="M${bx} 134L${x + 40} 168M${bx + 76} 134L${x + 360} 168"/>`;
     s += testo(x, 160, '2. ogni BAC spezzato e letto', 'ts', 'start');
     for (let i = 0; i < 26; i++) {
-      const a = x + 40 + r() * 290, y = 176 + (i % 6) * 8;
+      const a = x + 40 + (i / 26) * 290 + r() * 14, y = 176 + ((i * 5) % 6) * 8;
       s += `<path class="fg2 sa" d="M${f(a)} ${y}h30"/>`;
     }
     s += testo(x, 246, '3. ogni BAC montato da solo', 'ts', 'start');
@@ -97,8 +95,7 @@ const freccia = (x1, y1, x2, y2, cls = 'fg2') => {
     s += freccia(x + 200, 272, x + 200, 296);
     s += testo(x, 316, '4. i BAC montati uniti seguendo la mappa', 'ts', 'start');
     for (let k = 0; k < 7; k++) s += `<rect class="${k === 3 ? 'ra' : 'r2'}" x="${x + k * 56 + (k ? 10 : 0)}" y="328" width="${k ? 56 : 66}" height="9"/>`;
-    s += `<path class="fg" d="M${x} 352H${x + lw}"/>`;
-    s += testo(x, 384, 'Un solo DNA per BAC: le ripetizioni', 'ta', 'start') + testo(x, 402, 'si risolvono dentro pezzi di 150–200 mila basi.', 'ta', 'start');
+    s += testo(x, 384, 'Ogni BAC si monta da solo: le copie lontane', 'ta', 'start') + testo(x, 402, 'di una ripetizione non si confondono.', 'ta', 'start');
   }
   // a destra: frammenti di tre lunghezze letti ai due capi, contig, impalcature
   {
@@ -118,52 +115,48 @@ const freccia = (x1, y1, x2, y2, cls = 'fg2') => {
       const a = x + contig[k][0] + contig[k][1] - 22, b = x + contig[k + 1][0] + 18;
       s += `<path class="fg2 sa" d="M${a} 326Q${(a + b) / 2} 304 ${b} 326"/>`;
     }
-    s += `<path class="fg" d="M${x} 352H${x + lw}"/>`;
     s += testo(x, 384, 'Niente mappa, ma tutto il peso', 'ta', 'start') + testo(x, 402, 'sull’assemblatore e sulle coppie.', 'ta', 'start');
   }
   salva('09-strategie', s);
 }
 
-// ---------- le stime del numero di geni umani che codificano proteine ----------
+// ---------- le stime del numero di geni umani che codificano proteine, una riga per stima ----------
 {
-  const W = 620, H = 380, ml = 64, mr = 16, mt = 20, mb = 46;
-  const X = (a) => ml + ((a - 1989) / (2025 - 1989)) * (W - ml - mr);
-  const Y = (g) => H - mb - (g / 140000) * (H - mt - mb);
-  let s = apri(W, H);
-  for (const g of [0, 20000, 40000, 60000, 80000, 100000, 120000, 140000]) {
-    s += `<path class="fq" d="M${ml} ${f(Y(g))}H${W - mr}"/>` + testo(ml - 8, Y(g) + 4, g.toLocaleString('it-IT'), 'ts', 'end');
-  }
-  for (const a of [1990, 1995, 2000, 2005, 2010, 2015, 2020, 2025]) s += `<path class="fa" d="M${f(X(a))} ${H - mb}v5"/>` + testo(X(a), H - mb + 20, String(a), 'ts');
-  s += `<path class="fg" d="M${ml} ${H - mb}H${W - mr}"/>`;
-  s += testo(ml - 54, mt - 4, 'geni', 'ts', 'start');
-  // intervalli (barre verticali) e valori singoli (punti); «su» e «giù» per «oltre» e «meno di»
-  const voci = [
-    { a: 1992.3, v: 100000, su: true, et: 'oltre 100.000 (1992)', d: 'start' },
-    { a: 2000.2, v: 120000, et: '120.000', d: 'end' },
-    { a: 2000.45, v: 35000, et: '', d: 'end' },
-    { a: 2000.7, da: 28000, a2: 34000, et: '', d: 'end' },
-    { a: 2001.1, da: 30000, a2: 40000, et: '30–40.000 (2001)', d: 'start', dx: 10, dy: -8 },
-    { a: 2001.45, da: 26588, a2: 38588, et: '', d: 'start' },
-    { a: 2003.3, v: 24847, et: '', d: 'start' },
-    { a: 2004.8, da: 20000, a2: 25000, et: '20–25.000 (2004)', d: 'start', dx: 10, dy: 22 },
-    { a: 2023.5, v: 20000, giu: true, et: 'meno di 20.000 (2023)', d: 'end', dx: -10, dy: -12 },
+  const righe = [
+    { q: '1992', chi: 'NIH al Congresso', v: 100000, oltre: true, et: 'oltre 100.000' },
+    { q: 'giugno 2000', chi: 'Liang e coll. (TIGR)', v: 120000, et: '120.000' },
+    { q: 'giugno 2000', chi: 'Ewing e Green', v: 35000, et: '35.000' },
+    { q: 'giugno 2000', chi: 'Roest Crollius', da: 28000, a: 34000, et: '28–34.000' },
+    { q: 'febbraio 2001', chi: 'consorzio pubblico', da: 30000, a: 40000, et: '30–40.000' },
+    { q: 'febbraio 2001', chi: 'Celera', da: 26588, a: 38588, tratt: true, et: '26.588 + 12.000 probabili' },
+    { q: '2003', chi: 'Ensembl (GeneSweep)', v: 24847, et: '24.847' },
+    { q: 'ottobre 2004', chi: 'sequenza finita', da: 20000, a: 25000, et: '20–25.000' },
+    { q: '2023', chi: 'catalogo dei geni', v: 20000, meno: true, et: 'meno di 20.000' },
   ];
-  for (const e of voci) {
-    const x = X(e.a);
-    if (e.v != null) {
-      s += `<circle class="ra" cx="${f(x)}" cy="${f(Y(e.v))}" r="5"/>`;
-      if (e.su) s += freccia(x, Y(e.v) - 8, x, Y(e.v) - 30, 'fg');
-      if (e.giu) s += freccia(x, Y(e.v) + 8, x, Y(e.v) + 30, 'fg');
-      if (e.et) s += testo(x + (e.dx ?? (e.d === 'start' ? 10 : -10)), Y(e.v) + (e.dy ?? 4), e.et, 'ts', e.d);
-    } else {
-      s += `<rect class="rk" x="${f(x - 3.5)}" y="${f(Y(e.a2))}" width="7" height="${f(Y(e.da) - Y(e.a2))}" rx="2"/>`;
-      if (e.et) s += testo(x + (e.dx ?? 10), Y((e.da + e.a2) / 2) + (e.dy ?? 4), e.et, 'ts', e.d);
-    }
+  const W = 640, ml = 272, mr = 30, mt = 16, passo = 31, H = mt + righe.length * passo + 44;
+  const X = (g) => ml + (g / 140000) * (W - ml - mr);
+  let s = apri(W, H);
+  const base = mt + righe.length * passo;
+  for (const g of [0, 20000, 40000, 60000, 80000, 100000, 120000, 140000]) {
+    s += `<path class="fq" d="M${f(X(g))} ${mt - 6}V${base}"/>` + testo(X(g), base + 18, String(g / 1000), 'ts');
   }
-  // giugno 2000: tre stime nello stesso fascicolo
-  s += `<path class="fa" d="M${f(X(2000.45))} ${f(Y(36000))}L${f(X(1996.2))} ${f(Y(56000))}"/>`;
-  s += testo(X(1996), Y(56000) - 18, 'giugno 2000, tre stime:', 'ts', 'end') + testo(X(1996), Y(56000) - 3, '35.000 e 28–34.000', 'ts', 'end');
-  s += `<path class="fa" d="M${f(X(2003.3))} ${f(Y(24847))}L${f(X(2008))} ${f(Y(50000))}"/>`;
-  s += testo(X(2008) + 4, Y(50000) - 6, 'conteggio Ensembl del 2003:', 'ts', 'start') + testo(X(2008) + 4, Y(50000) + 9, '24.847 (GeneSweep)', 'ts', 'start');
+  s += `<path class="fg" d="M${ml} ${base}H${W - mr}"/>` + testo(W - mr, base + 36, 'migliaia di geni che codificano proteine', 'ts', 'end');
+  righe.forEach((e, i) => {
+    const y = mt + i * passo + passo / 2;
+    s += testo(ml - 14, y + 4, `${e.q} · ${e.chi}`, 'ts', 'end');
+    let xe;
+    if (e.v != null) {
+      s += `<circle class="ra" cx="${f(X(e.v))}" cy="${f(y)}" r="5.5"/>`;
+      if (e.oltre) s += freccia(X(e.v) + 8, y, X(e.v) + 30, y, 'fg');
+      if (e.meno) s += freccia(X(e.v) - 8, y, X(e.v) - 30, y, 'fg');
+      xe = X(e.v) + (e.oltre ? 36 : 11);
+      if (e.v >= 100000) { s += testo(X(e.v) - 11, y + 4, e.et, 'ts', 'end'); return; }
+    } else {
+      if (e.tratt) s += `<path class="fq sa" d="M${f(X(e.da))} ${f(y)}H${f(X(e.a))}"/><circle class="ra" cx="${f(X(e.da))}" cy="${f(y)}" r="5.5"/>`;
+      else s += `<rect class="ra" x="${f(X(e.da))}" y="${f(y - 5)}" width="${f(X(e.a) - X(e.da))}" height="10" rx="2"/>`;
+      xe = X(e.a) + 10;
+    }
+    s += testo(e.meno ? X(e.v) + 11 : xe, y + 4, e.et, 'ts', 'start');
+  });
   salva('09-geni', s);
 }

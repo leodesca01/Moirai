@@ -42,7 +42,8 @@
       return { l: y - x, da: x, a: y };
     });
   }
-  const fmtbp = (x) => `${num(x)} bp`;
+  const mig = (x) => String(Math.round(x)).replace(/\B(?=(\d{3})+(?!\d))/g, '.');
+  const fmtbp = (x) => `${mig(x)} bp`;
 
   M.stile('08-gel', `
 .ge-due{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:6px;align-items:start;padding:8px 10px 4px}
@@ -60,7 +61,7 @@
 
   M.widget('08-gel', (el) => {
     const stato = { e1: 'EcoRI', e2: 'PstI' };
-    const mappa = s('svg', { viewBox: '0 0 300 300', role: 'img' });
+    const mappa = s('svg', { viewBox: '-36 -6 372 312', role: 'img' });
     const gel = s('svg', { viewBox: '0 0 360 330', role: 'img' });
     const esito = h('p', { class: 'ge-esito', 'aria-live': 'polite' });
     const let_ = M.letture([
@@ -72,7 +73,7 @@
 
     function disegnaMappa(e1, e2, fr) {
       mappa.replaceChildren();
-      const C = 150, R = 92;
+      const C = 150, R = 84;
       const ang = (b) => (b / L) * 2 * Math.PI - Math.PI / 2;
       const P = (b, r) => [C + r * Math.cos(ang(b)), C + r * Math.sin(ang(b))];
       mappa.append(s('circle', { cx: C, cy: C, r: R, class: 'ge-cerchio' }));
@@ -84,7 +85,7 @@
         mappa.append(s('path', { d: `M${x1.toFixed(1)} ${y1.toFixed(1)}A${R} ${R} 0 ${grande} 1 ${x2.toFixed(1)} ${y2.toFixed(1)}`, class: 'ge-arco', stroke: i % 2 ? 'var(--w-fg2)' : 'var(--w-acc)', opacity: i % 2 ? 0.55 : 0.9 }));
       });
       mappa.append(txt(C, C - 4, 'pBR322', { 'font-weight': 600 }));
-      mappa.append(txt(C, C + 14, `${num(L)} bp`, { fill: 'var(--w-fg2)' }));
+      mappa.append(txt(C, C + 14, fmtbp(L), { fill: 'var(--w-fg2)' }));
       // i siti
       const etichette = [];
       for (const [e, col] of [[e1, 'var(--w-fg)'], [e2, 'var(--w-fg)']]) {
@@ -93,7 +94,7 @@
           const b = (p - 1 + e.t) % L;
           const [a1, b1] = P(b, R - 9), [a2, b2] = P(b, R + 9);
           mappa.append(s('line', { x1: a1, y1: b1, x2: a2, y2: b2, stroke: col, 'stroke-width': 2 }));
-          etichette.push({ b, t: `${e.n} ${num(p)}` });
+          etichette.push({ b, t: `${e.n} ${mig(p)}` });
         }
       }
       // etichette fuori dal cerchio, distanziate se troppo vicine
@@ -147,11 +148,11 @@
       ]);
       const ord = [...f12].sort((a, b) => b.l - a.l);
       let_.imposta('n', String(f12.length));
-      let_.imposta('fr', ord.map((f) => num(f.l)).join(' + '));
+      let_.imposta('fr', ord.map((f) => mig(f.l)).join(' + '));
       let_.imposta('somma', fmtbp(ord.reduce((a, f) => a + f.l, 0)));
       const vicini = ord.some((f, i) => i && ord[i - 1].l / f.l < 1.06);
       if (f12.length === 1) {
-        esito.innerHTML = `${doppio.map((e) => e.n).join(' e ')} ${doppio.length > 1 ? 'tagliano' : 'taglia'} l’anello in un solo punto: resta <b>una molecola lineare di ${num(L)} bp</b>, che corre poco sotto la tacca dei 5.000.`;
+        esito.innerHTML = `${doppio.map((e) => e.n).join(' e ')} ${doppio.length > 1 ? 'tagliano' : 'taglia'} l’anello in un solo punto: resta <b>una molecola lineare di ${fmtbp(L)}</b>, che corre tra le tacche dei 4.000 e dei 5.000.`;
       } else {
         esito.innerHTML = `${f12.length} tagli, <b>${f12.length} frammenti</b>. Ogni corsia singola apre l’anello${f1.length > 1 || (f2 && f2.length > 1) ? ' o lo divide' : ''}; la corsia «insieme» dice in quale ordine stanno i siti.${vicini ? ' Due frammenti quasi uguali corrono sovrapposti: sul gel sembrano una banda sola, più luminosa.' : ''}`;
       }
@@ -164,7 +165,7 @@
       M.due(
         h('div', {},
           M.palco(h('div', { class: 'ge-due' }, mappa, gel)),
-          h('p', { class: 'w-dida', html: 'A sinistra la mappa: i trattini sono i siti, gli archi i frammenti. A destra il gel: in alto i pozzetti, il DNA corre verso il polo positivo; ogni banda mostra la sua lunghezza se ci passi sopra.' })
+          h('p', { class: 'w-dida', html: 'Nella mappa i trattini sono i siti e gli archi i frammenti. Nel gel i pozzetti sono in alto e il DNA corre verso il polo positivo; ogni banda mostra la sua lunghezza se ci passi sopra.' })
         ),
         M.pannello(m1.el, m2.el, let_.el, esito)
       ),

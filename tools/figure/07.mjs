@@ -170,12 +170,12 @@ const FERREDOSSINA = 'MAYKIADSCVSCGACASECPVNAISQGDSIFVIDADTCIDCGNCANVCPVGAPVQE';
   let s = apri(W, H);
   s += `<rect class="rc" x="6" y="6" width="${W - 12}" height="${H - 12}"/>`;
   // bande del modulo continuo, tre righe ciascuna
-  const r0 = 70, dr = 19;
-  for (let b = 0; b * 3 * dr + r0 - 14 < H - 30; b += 2) s += `<rect class="rk" opacity=".13" x="40" y="${r0 - 14 + b * 3 * dr}" width="${W - 80}" height="${3 * dr}"/>`;
+  const r0 = 112, dr = 19;
+  for (let b = -2; b * 3 * dr + r0 - 14 < H - 30; b += 2) if (r0 - 14 + b * 3 * dr > 0) s += `<rect class="rk" opacity=".13" x="40" y="${r0 - 14 + b * 3 * dr}" width="${W - 80}" height="${3 * dr}"/>`;
   // fori di trascinamento sui due bordi
   for (let y = 22; y < H - 10; y += 25) s += `<circle class="fa" cx="22" cy="${y}" r="5"/><circle class="fa" cx="${W - 22}" cy="${y}" r="5"/>`;
   s += `<path class="fq2" d="M40 6V${H - 6}M${W - 40} 6V${H - 6}"/>`;
-  const riga = (k, t) => testo(52, r0 + k * dr, esc(t), 'at', 'start');
+  const riga = (k, t) => testo(52, r0 + k * dr, esc(t).replace(/ /g, '\u00a0'), 'at', 'start'); // spazi non separabili: in SVG gli spazi ripetuti si fondono
   s += riga(-1, 'CITOCROMO C   UOMO / LIEVITO DI BIRRA');
   const B = 40;
   let k = 1, iA = 1, iB = 1;

@@ -11,11 +11,17 @@
   const BASI = 'ACGT';
   const NB = 32, W = 640, HT = 318, ML = 30, MR = 10;
   const TRATTI = {
-    inizio: { w: 0.24, rum: 0.05, salto: 0.04, cala: 0.0, nome: 'basi 40–71' },
-    meta: { w: 0.31, rum: 0.13, salto: 0.08, cala: 0.15, nome: 'basi 300–331' },
-    fine: { w: 0.42, rum: 0.32, salto: 0.14, cala: 0.45, nome: 'basi 650–681' },
+    inizio: { w: 0.24, rum: 0.035, salto: 0.04, cala: 0.0, nome: 'basi 40–71' },
+    meta: { w: 0.31, rum: 0.085, salto: 0.08, cala: 0.15, nome: 'basi 300–331' },
+    fine: { w: 0.42, rum: 0.2, salto: 0.14, cala: 0.45, nome: 'basi 650–681' },
   };
   const yTr = 150, hTr = 128, yLet = 172, yQ = 300, hQ = 104, QMAX = 45;
+
+  // il testo dell'SVG cresce quando la vetrina si restringe, come negli assi di M.grafico
+  const zoom = (svg, w) => {
+    if (!('ResizeObserver' in window)) return;
+    new ResizeObserver(([e]) => { const l = e.contentRect.width; if (l > 0) svg.style.setProperty('--zoom', Math.max(1, Math.min(1.6, w / l)).toFixed(2)); }).observe(svg);
+  };
 
   M.stile('09-qualita', `
 .qu-svg{width:100%;height:auto;display:block}
@@ -30,7 +36,8 @@
 .qu-svg .base{cursor:pointer}
 .qu-svg .base:focus{outline:none}
 .qu-svg .base:focus .sel{stroke-width:2.4}
-.qu-svg .lt{font:600 13px/1 var(--mono);text-anchor:middle}
+.qu-svg .lt{font:600 calc(13px*var(--zoom,1))/1 var(--mono);text-anchor:middle}
+.qu-riga{margin:8px 0 0;font-family:var(--mono);font-size:13px}
 .qu-esito{font-size:16px;line-height:1.45;margin:0}
 .qu-esito b{color:var(--w-acc)}
 `);
@@ -38,13 +45,14 @@
   M.widget('09-qualita', (el) => {
     const stato = { tratto: 'meta', soglia: 20, seme: 1998, sel: 0, vera: false };
     const svg = s('svg', { viewBox: `0 0 ${W} ${HT}`, class: 'qu-svg', role: 'group' });
+    zoom(svg, W);
+    const riga = h('p', { class: 'w-dida qu-riga', 'aria-live': 'polite' });
     const esito = h('p', { class: 'qu-esito', 'aria-live': 'polite' });
     const let_ = M.letture([
       { id: 'p', etichetta: 'probabilità d’errore alla soglia' },
       { id: 'tenute', etichetta: 'basi tenute in questa lettura' },
       { id: 'att', etichetta: 'errori tra le basi tenute: attesi / veri' },
       { id: 'tre', etichetta: 'errori attesi su 3 miliardi di basi' },
-      { id: 'sel', etichetta: 'base selezionata' },
     ]);
     let dati = null;
 
@@ -81,7 +89,7 @@
         const rapp = alt[ord[1]] / Math.max(1e-9, alt[ord[0]]);
         const passo = i ? pos[i] - pos[i - 1] : 1;
         const irr = Math.min(1, Math.abs(passo - 1) / 0.3);
-        const p = Math.min(0.75, 0.00008 + 0.7 * rapp ** 2.2 + 0.03 * irr * irr);
+        const p = Math.min(0.75, 0.00005 + 0.25 * rapp ** 2.5 + 0.02 * irr * irr);
         const Q = Math.min(QMAX, -10 * Math.log10(p));
         return { chiamata: BASI[ord[0]], vera: vera[i], p, Q, t };
       });
@@ -125,7 +133,6 @@
         svg.append(g);
       });
       svg.append(s('line', { x1: ML, x2: W - MR, y1: YQ(stato.soglia), y2: YQ(stato.soglia), class: 'soglia' }));
-      svg.append(s('text', { x: W - MR, y: YQ(stato.soglia) - 5, 'text-anchor': 'end', class: 'w-txt', text: `soglia Q ${stato.soglia}` }));
       svg.setAttribute('aria-label', `Tracciato simulato di ${NB} basi, ${dati.P === TRATTI.inizio ? 'inizio' : dati.P === TRATTI.meta ? 'metà' : 'fine'} della lettura, con la qualità di ogni base.`);
     }
 
@@ -137,16 +144,16 @@
       const veri = tenute.filter((b) => b.chiamata !== b.vera).length;
       const tutti = basi.filter((b) => b.chiamata !== b.vera).length;
       const unoSu = (p) => (p >= 0.5 ? 'metà' : `1 su ${num(Math.round(1 / p))}`);
-      let_.imposta('p', stato.soglia ? `${num(pS, pS < 0.01 ? 4 : 2)} (${unoSu(pS)})` : 'nessuna soglia');
+      let_.imposta('p', stato.soglia ? unoSu(pS) : 'nessuna soglia');
       let_.imposta('tenute', `${tenute.length} su ${NB}`);
       let_.imposta('att', `${num(att, att < 0.1 ? 3 : 2)} / ${stato.vera ? veri : '?'}`);
       const e3 = 3e9 * pS;
       let_.imposta('tre', e3 >= 1e6 ? `${num(e3 / 1e6, e3 < 1e7 ? 1 : 0)} milioni` : num(Math.round(e3)));
       const b = basi[stato.sel];
-      let_.imposta('sel', `n. ${stato.sel + 1}: ${b.chiamata}, Q ${num(b.Q, 0)}, p = ${num(b.p, b.p < 0.01 ? 4 : 2)}`);
-      esito.innerHTML = `Con la soglia a Q ${stato.soglia} si tengono <b>${tenute.length} basi su ${NB}</b>, e tra queste ci si aspettano ${num(att, 2)} errori. `
+      riga.textContent = `Base ${stato.sel + 1}: ${b.chiamata}, Q ${num(b.Q, 0)}, probabilità d’errore ${num(b.p, b.p < 0.01 ? 4 : 2)}${stato.vera ? (b.chiamata === b.vera ? ', giusta' : `, sbagliata: era ${b.vera}`) : ''}.`;
+      esito.innerHTML = `Con la soglia a Q ${stato.soglia} si tengono <b>${tenute.length} ${tenute.length === 1 ? 'base' : 'basi'} su ${NB}</b>, e tra queste ci si aspettano ${num(att, 2)} errori. `
         + (stato.vera
-          ? `In tutta la lettura le basi sbagliate sono ${tutti}${tutti ? `, e ${tutti - veri} ${tutti - veri === 1 ? 'cade' : 'cadono'} sotto la soglia` : ''}.`
+          ? (tutti === 0 ? 'In questa lettura nessuna base è sbagliata.' : `In tutta la lettura ${tutti === 1 ? 'c’è una base sbagliata' : `ci sono ${tutti} basi sbagliate`}; sotto la soglia ${tutti - veri === 1 ? 'ne cade una' : `ne cadono ${tutti - veri}`}.`)
           : 'Mostra la sequenza vera per vedere dove stanno gli errori.');
     }
 
@@ -169,7 +176,7 @@
 
     el.append(
       M.due(
-        h('div', {}, M.palco(svg), h('p', { class: 'w-dida', html: 'In alto il tracciato, una curva per base: <span style="color:var(--nA)">A</span>, <span style="color:var(--nC)">C</span>, <span style="color:var(--nG)">G</span>, <span style="color:var(--nT)">T</span>. In basso la base chiamata e il suo punteggio; quelle sotto la soglia sono sbiadite. Tocca una base per leggerne i numeri.' })),
+        h('div', {}, M.palco(svg), riga, h('p', { class: 'w-dida', html: 'In alto il tracciato, una curva per base: <span style="color:var(--nA)">A</span>, <span style="color:var(--nC)">C</span>, <span style="color:var(--nG)">G</span>, <span style="color:var(--nT)">T</span>. In basso la base chiamata e il suo punteggio; quelle sotto la soglia sono sbiadite. Tocca una base per leggerne i numeri.' })),
         M.pannello(tratto.el, soglia.el, vera.el, nuovo, let_.el, esito)
       ),
       M.nota('Dati simulati: il tracciato è sintetico e la probabilità d’errore viene da una regola semplice (rapporto tra il secondo e il primo picco, regolarità della spaziatura), non dalla tabella calibrata di phred. Esatti sono la relazione Q = −10 log₁₀ p e il conto su tre miliardi di basi.')

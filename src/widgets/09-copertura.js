@@ -12,12 +12,18 @@
   const M = window.Moire;
   const { h, s, num } = M;
   const CASI = {
-    hi: { G: 1830137, L: 479, T: 40, c: 6.36, finestra: 1830137, nome: 'Haemophilus influenzae, 1995' },
-    uomo: { G: 2.91e9, L: 550, T: 40, c: 5.11, finestra: 2e6, nome: 'Genoma umano, Celera 2001' },
+    hi: { G: 1830137, L: 11631485 / 24304, T: 40, c: 11631485 / 1830137, finestra: 1830137, nome: 'Haemophilus influenzae, 1995' },
+    uomo: { G: 2.91e9, L: (2.91e9 * 5.11) / 27271853, T: 40, c: 5.11, finestra: 2e6, nome: 'Genoma umano, Celera 2001' },
     libero: { G: 100000, L: 500, T: 40, c: 2, finestra: 100000, nome: 'Libero' },
   };
-  const W = 640, HT = 230, ML = 46, MR = 14, NB = 290;
+  const W = 640, HT = 252, ML = 46, MR = 14, NB = 290;
   const yIsole = 178, hIsole = 18, yProf = 150, hProf = 108;
+
+  // il testo dell'SVG cresce quando la vetrina si restringe, come negli assi di M.grafico
+  const zoom = (svg, w) => {
+    if (!('ResizeObserver' in window)) return;
+    new ResizeObserver(([e]) => { const l = e.contentRect.width; if (l > 0) svg.style.setProperty('--zoom', Math.max(1, Math.min(1.6, w / l)).toFixed(2)); }).observe(svg);
+  };
 
   M.stile('09-copertura', `
 .cp-svg{width:100%;height:auto;display:block}
@@ -32,14 +38,16 @@
 `);
 
   M.widget('09-copertura', (el) => {
-    const stato = { caso: 'hi', c: CASI.hi.c, T: 40, L: 500, seme: 1995 };
+    const stato = { caso: 'hi', c: CASI.hi.c, T: 40, L: 500, seme: 1998 };
     const svg = s('svg', { viewBox: `0 0 ${W} ${HT}`, class: 'cp-svg', role: 'img' });
+    zoom(svg, W);
     const esito = h('p', { class: 'cp-esito', 'aria-live': 'polite' });
     const let_ = M.letture([
       { id: 'n', etichetta: 'letture nel genoma intero' },
       { id: 'scop', etichetta: 'parte scoperta: simulata / attesa' },
       { id: 'isole', etichetta: 'isole nel tratto disegnato: simulate / attese' },
-      { id: 'gen', etichetta: 'nel genoma intero, attese' },
+      { id: 'gen', etichetta: 'isole attese nel genoma intero' },
+      { id: 'basi', etichetta: 'basi scoperte attese nel genoma intero' },
     ]);
 
     function simula(G, L, N, T, r) {
@@ -68,11 +76,11 @@
       const prof = new Float64Array(NB);
       const passo = F / NB;
       for (const a of sim.p) {
-        for (let b = a; b < a + L; ) {
-          const k = Math.floor(b / passo) % NB, fineCol = (Math.floor(b / passo) + 1) * passo;
-          const tratto = Math.min(a + L, fineCol) - b;
-          prof[k] += tratto / passo;
-          b += tratto;
+        // la lettura [a, a + L) in unità di colonna: ogni colonna riceve la frazione che le cade sopra
+        const c0 = a / passo, c1 = (a + L) / passo;
+        for (let k = Math.floor(c0); k <= Math.floor(c1); k++) {
+          const quota = Math.min(c1, k + 1) - Math.max(c0, k);
+          if (quota > 0) prof[((k % NB) + NB) % NB] += quota;
         }
       }
       const tetto = Math.max(4, Math.ceil(c * 2.2));
@@ -130,17 +138,20 @@
       const c = stato.c, sigma = 1 - T / L;
       const N = Math.round((c * G) / L), Nf = Math.round((c * F) / L);
       nL.el.style.display = stato.caso === 'libero' ? '' : 'none';
-      const r = M.rng(stato.seme * 104729 + Math.round(c * 1000) + L * 7 + T);
+      const r = M.rng(stato.seme * 104729 + Math.round(c * 1000) + Math.round(L) * 7 + T);
       const sim = simula(F, L, Nf, T, r);
       disegna(sim, F, L, T, c);
       const attScop = Math.exp(-c), attIsole = Nf * Math.exp(-c * sigma), attIsoleG = N * Math.exp(-c * sigma);
-      const pc = (x) => (x >= 0.001 ? `${num(100 * x, x >= 0.1 ? 0 : 1)}%` : x > 0 ? `${num(100 * x, 3)}%` : '0%');
+      // due cifre significative
+      const pc = (x) => (x > 0 ? `${num(100 * x, Math.max(0, 1 - Math.floor(Math.log10(100 * x))))}%` : '0%');
       let_.imposta('n', num(N));
       let_.imposta('scop', `${pc(sim.scop)} / ${pc(attScop)}`);
       let_.imposta('isole', `${num(sim.isole)} / ${num(attIsole, attIsole < 10 ? 1 : 0)}`);
       const basi = G * attScop;
-      let_.imposta('gen', `${num(Math.max(1, attIsoleG))} isole, ${basi >= 1e6 ? num(basi / 1e6, 1) + ' milioni di' : num(basi)} basi scoperte`);
-      svg.setAttribute('aria-label', `${num(Nf)} letture di ${L} basi su un tratto di ${num(F)} basi, copertura ${num(c, 1)}. Parte scoperta ${pc(sim.scop)}, ${num(sim.isole)} isole.`);
+      const nIs = Math.max(1, Math.round(attIsoleG));
+      let_.imposta('gen', num(nIs));
+      let_.imposta('basi', basi >= 1e6 ? `${num(basi / 1e6, 1)} milioni` : num(Math.round(basi)));
+      svg.setAttribute('aria-label', `${num(Nf)} letture di ${Math.round(L)} basi su un tratto di ${num(F)} basi, copertura ${num(c, 1)}. Parte scoperta ${pc(sim.scop)}, ${num(sim.isole)} isole.`);
       const storia = stato.caso === 'hi' && Math.abs(c - C.c) < 0.05
         ? ' Nel 1995 l’assemblaggio vero si fermò a <b>140 contig</b>: più di quanti ne preveda il modello, perché alcune regioni non si clonano e le ripetizioni confondono l’assemblatore.'
         : stato.caso === 'uomo' && Math.abs(c - C.c) < 0.05
@@ -148,7 +159,7 @@
           : '';
       esito.innerHTML = c < 1 / sigma
         ? `Con copertura ${num(c, 1)} le letture non bastano nemmeno a unirsi: aggiungerne crea <b>più isole</b> invece di meno.${storia}`
-        : `Con copertura ${num(c, 1)} resta scoperto circa <b>${pc(attScop)}</b> del genoma. Raddoppiare le letture divide la parte scoperta per ${num(Math.exp(c), 0)}.${storia}`;
+        : `Con copertura ${num(c, 1)} resta scoperta in media <b>una base ogni ${num(Math.round(Math.exp(c)))}</b>. Raddoppiare le letture divide la parte scoperta per ${num(Math.exp(c), 0)}.${storia}`;
     }
 
     const caso = M.scelta({

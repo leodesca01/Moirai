@@ -16,16 +16,22 @@
   const CLS = ['sA', 'sB', 'sC', 'sD'];
   const W = 640, HT = 330, ML = 12, MR = 12;
 
+  // il testo dell'SVG cresce quando la vetrina si restringe, come negli assi di M.grafico
+  const zoom = (svg, w) => {
+    if (!('ResizeObserver' in window)) return;
+    new ResizeObserver(([e]) => { const l = e.contentRect.width; if (l > 0) svg.style.setProperty('--zoom', Math.max(1, Math.min(1.6, w / l)).toFixed(2)); }).observe(svg);
+  };
+
   M.stile('09-ripetizioni', `
 .rp-svg{width:100%;height:auto;display:block}
-.rp-svg .sA{fill:var(--mol-l)}.rp-svg .sB{fill:var(--calc-l)}.rp-svg .sC{fill:var(--mis-l)}.rp-svg .sD{fill:var(--w-fg2)}
+.rp-svg .sA{fill:var(--mol-l)}.rp-svg .sB{fill:var(--mis-l)}.rp-svg .sC{fill:var(--nA)}.rp-svg .sD{fill:var(--w-fg2)}
 .rp-svg .sR{fill:var(--w-acc)}
 .rp-svg .bordo{fill:none;stroke:var(--w-fg);stroke-width:1.2}
 .rp-svg .arco{fill:none;stroke:var(--w-fg);stroke-width:1.4;opacity:.85}
 .rp-svg .punta{fill:var(--w-fg);opacity:.85}
 .rp-svg .coppia{fill:none;stroke:var(--w-acc);stroke-width:1.6;stroke-dasharray:4 3}
 .rp-svg .lac{stroke:var(--w-fg2);stroke-width:1.5;stroke-dasharray:3 3}
-.rp-svg .et{font:600 13px/1 var(--mono);text-anchor:middle;fill:var(--w-bg)}
+.rp-svg .et{font:600 calc(12.5px*var(--zoom,1))/1 var(--mono);text-anchor:middle;dominant-baseline:central;fill:var(--w-bg)}
 .rp-esito{font-size:16px;line-height:1.45;margin:0}
 .rp-esito b{color:var(--w-acc)}
 `);
@@ -132,6 +138,7 @@
   M.widget('09-ripetizioni', (el) => {
     const stato = { rip: 120, inserto: 0, seme: 2000 };
     const svg = s('svg', { viewBox: `0 0 ${W} ${HT}`, class: 'rp-svg', role: 'img' });
+    zoom(svg, W);
     const esito = h('p', { class: 'rp-esito', 'aria-live': 'polite' });
     const let_ = M.letture([
       { id: 'lett', etichetta: 'letture (testi distinti)' },
@@ -166,22 +173,22 @@
       svg.append(s('text', { x: ML, y: 14, class: 'w-txt', text: 'Il genoma' }));
       const compG = [];
       for (let k = 0; k < 4; k++) { compG.push({ k, n: U }); if (k < 3 && d.rip) compG.push({ k: 4, n: d.rip }); }
-      svg.append(striscia(ML, 22, largo, 18, compG, d.G));
+      svg.append(striscia(ML, 22, largo, 22, compG, d.G));
       let xx = ML;
-      for (const c of compG) { const w = (c.n / d.G) * largo; svg.append(s('text', { x: xx + w / 2, y: 36, class: 'et', text: c.k === 4 ? 'R' : NOMI[c.k] })); xx += w; }
+      for (const c of compG) { const w = (c.n / d.G) * largo; svg.append(s('text', { x: xx + w / 2, y: 33.5, class: 'et', text: c.k === 4 ? 'R' : NOMI[c.k] })); xx += w; }
       // 2. il grafo dei contig: i contig unici in fila, quelli ripetuti sotto
-      svg.append(s('text', { x: ML, y: 78, class: 'w-txt', text: 'Il grafo dei contig' }));
+      svg.append(s('text', { x: ML, y: 68, class: 'w-txt', text: 'Il grafo dei contig' }));
       const unici = d.unitig.map((u, i) => ({ u, i })).filter((o) => o.u.unico).sort((a, b) => a.u.da - b.u.da);
       const rip = d.unitig.map((u, i) => ({ u, i })).filter((o) => !o.u.unico);
       const spazio = 26, totU = unici.reduce((a, o) => a + o.u.lun, 0);
       const scala = Math.min(largo / d.G, (largo - spazio * (unici.length - 1)) / totU);
       const box = new Map();
-      const yU = 118, yR = 208, hB = 22;
+      const yU = 118, yR = 208, hB = 24;
       let x = ML + (largo - (totU * scala + spazio * (unici.length - 1))) / 2;
       for (const o of unici) {
         const w = o.u.lun * scala;
         svg.append(striscia(x, yU, w, hB, o.u.comp, o.u.lun));
-        svg.append(s('text', { x: x + w / 2, y: yU + 16, class: 'et', text: o.u.nome.length > 14 ? '' : o.u.nome.split(' R ').join(' · ') }));
+        svg.append(s('text', { x: x + w / 2, y: yU + hB / 2 + 0.5, class: 'et', text: o.u.nome.length > 14 ? '' : o.u.nome.split(' R ').join(' · ') }));
         box.set(o.i, { x, y: yU, w });
         x += w + spazio;
       }
@@ -189,7 +196,7 @@
         const w = o.u.lun * scala * 1.6;
         const bx = ML + largo / 2 - w / 2 + j * (w + 20);
         svg.append(striscia(bx, yR, w, hB, o.u.comp, o.u.lun));
-        svg.append(s('text', { x: bx + w / 2, y: yR + 16, class: 'et', text: o.u.nome }));
+        svg.append(s('text', { x: bx + w / 2, y: yR + hB / 2 + 0.5, class: 'et', text: o.u.nome }));
         box.set(o.i, { x: bx, y: yR, w });
       });
       // archi tra contig
@@ -216,9 +223,9 @@
         d.impalcature.forEach((cat) => {
           cat.forEach((i, j) => {
             const u = d.unitig[i], w = u.lun * scala * 0.9;
-            svg.append(striscia(xi, 280, w, hB, u.comp, u.lun));
+            svg.append(striscia(xi, 282, w, hB, u.comp, u.lun));
             xi += w;
-            if (j < cat.length - 1) { svg.append(s('line', { x1: xi + 2, x2: xi + gap - 2, y1: 291, y2: 291, class: 'lac' })); xi += gap; }
+            if (j < cat.length - 1) { svg.append(s('line', { x1: xi + 2, x2: xi + gap - 2, y1: 294, y2: 294, class: 'lac' })); xi += gap; }
           });
           xi += 30;
         });

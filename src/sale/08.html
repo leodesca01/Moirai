@@ -66,7 +66,7 @@
 
 <stazione id="phix174" quando="1977–1982" fili="mol calc" titolo="5.386 lettere">
 <p>Il 24 febbraio 1977 il gruppo di Sanger pubblica la sequenza del fago ϕX174, un DNA a filamento singolo di circa 5.375 nucleotidi, letta con il metodo «più e meno».[[sanger1977a]] Le correzioni successive portano il conto a 5.386.[[hutchison2007]] Nove firme: Sanger, Gillian Air, Bart Barrell, Nigel Brown, Coulson, John Fiddes, Clyde Hutchison, Patrick Slocombe e Michael Smith.</p>
-<p>La sorpresa è l’economia. Due coppie di geni occupano lo stesso tratto di DNA, letto in due {g:cornice-lettura|cornici di lettura} diverse: le stesse basi codificano due proteine.[[sanger1977a]] Nel 1981 il gruppo di Cambridge legge il DNA mitocondriale umano, 16.569 coppie di basi in cui i geni si toccano quasi senza spazi; tra le firme c’è il programmatore {p:staden|Rodger Staden} ({s:7|sala VII}).[[anderson1981]] Nel 1982 legge il fago lambda, 48.502 coppie di basi.[[sanger1982]] Ogni progetto richiede anni, e le sequenze si ricompongono ormai solo al calcolatore.</p>
+<p>La sorpresa è l’economia. Due coppie di geni occupano lo stesso tratto di DNA, letto in due {g:cornice-lettura|cornici di lettura} diverse: le stesse basi codificano due proteine.[[sanger1977a]] Nel 1981 il gruppo di Cambridge legge il DNA mitocondriale umano, 16.569 coppie di basi in cui i geni si toccano quasi senza spazi; tra le firme c’è il programmatore {p:staden|Rodger Staden} ({s:7|sala VII}).[[anderson1981]] Nel 1982 legge il fago lambda, 48.502 coppie di basi.[[sanger1982]] Le sequenze, ormai, si ricompongono solo al calcolatore.</p>
 </stazione>
 
 <stazione id="introni" quando="1977–1978" fili="mol" titolo="Geni a pezzi">
@@ -102,7 +102,7 @@
 </stazione>
 
 <stazione id="oncogeni" quando="1976" fili="mol" titolo="Il cancro viene da dentro">
-<p>Il virus del sarcoma aviario porta un gene, <em>src</em>, che basta a rendere tumorale una cellula. All’Università della California a San Francisco {p:bishop|Michael Bishop} e {p:varmus|Harold Varmus}, con Dominique Stehelin e Peter Vogt, preparano con la trascrittasi inversa una sonda di DNA per quel gene. La sonda ibrida con il DNA di uccelli sani.[[stehelin1976]] Il gene non è del virus. È un gene della cellula, catturato da un antenato del virus e alterato. I geni del cancro, gli {g:oncogene|oncogeni}, sono versioni guaste di geni normali che regolano la crescita. Bishop e Varmus ricevono il Nobel nel 1989; Stehelin, primo autore dell’articolo, no.[[nobel1989]]</p>
+<p>Il virus del sarcoma aviario porta un gene, <em>src</em>, che basta a rendere tumorale una cellula. All’Università della California a San Francisco {p:bishop|Michael Bishop} e {p:varmus|Harold Varmus}, con Dominique Stehelin e Peter Vogt, preparano con la trascrittasi inversa una sonda di DNA per quel gene. La sonda ibrida con il DNA di uccelli sani.[[stehelin1976]] Il gene viene dalla cellula: un antenato del virus lo ha catturato e alterato. I geni del cancro, gli {g:oncogene|oncogeni}, sono versioni guaste di geni normali che regolano la crescita. Bishop e Varmus ricevono il Nobel nel 1989; Stehelin, primo autore dell’articolo, no.[[nobel1989]]</p>
 </stazione>
 
 </parte>
@@ -127,7 +127,7 @@
 <esperti titolo="Quanto è rara un’impronta">
 <p>Se ogni banda di A compare anche in B con probabilità \(x\), e le bande sono indipendenti, \(n\) bande coincidono tutte con probabilità \(x^n\): con \(x=0{,}25\) e \(n=15\), \(9\times10^{-10}\). Le perizie passano presto ai profili a singolo locus, due bande per locus, e alla regola del prodotto: frequenza \(2p_ip_j\) per un eterozigote, \(p_i^2\) per un omozigote, moltiplicate tra i loci sotto Hardy-Weinberg e indipendenza. Le corti americane la contestano. Nel 1996 il National Research Council raccomanda \(p^2+p(1-p)\theta\) per gli omozigoti, con \(\theta=0{,}01\) o \(0{,}03\) per popolazioni piccole e isolate, e \(2p\) per una banda singola dove un eterozigote può sembrare omozigote. Se sospettato e colpevole appartengono alla stessa sottopopolazione, la probabilità di coincidenza condizionata per un eterozigote è</p>
 \[ \Pr(A_iA_j\mid A_iA_j)=\frac{2\,[\theta+(1-\theta)p_i][\theta+(1-\theta)p_j]}{(1+\theta)(1+2\theta)} , \]
-<p>che per \(p_i=p_j=0{,}05\) e \(\theta=0{,}03\) vale 0,011 invece di 0,005.[[nrc1996]] Resta l’errore del procuratore: \(\Pr(\text{coincidenza}\mid\text{innocente})\) non è \(\Pr(\text{innocente}\mid\text{coincidenza})\), che dipende anche da quanti altri potevano essere la fonte.</p>
+<p>che per \(p_i=p_j=0{,}05\) e \(\theta=0{,}03\) vale 0,011 invece di 0,005.[[nrc1996]] Resta l’errore del procuratore: \(\Pr(\text{coincidenza}\mid\text{innocente})\) è diversa da \(\Pr(\text{innocente}\mid\text{coincidenza})\), che dipende anche da quanti altri potevano essere la fonte.</p>
 </esperti>
 </stazione>
 
@@ -158,6 +158,6 @@
 <esperti titolo="Efficienza, soglia e una molecola sola">
 <p>Finché i reagenti abbondano \(N_n=N_0(1+E)^n\), quindi \(\log N_n\) cresce linearmente con pendenza \(\log(1+E)\). Con \(E=0{,}9\) invece di 1, trenta cicli danno \(2{,}3\times10^{8}\) copie per molecola invece di \(1{,}1\times10^{9}\). Se si misura il prodotto a ogni ciclo, il ciclo \(C\) in cui si supera una soglia \(T\) vale \(C=(\log T-\log N_0)/\log(1+E)\): retta in \(\log_{10}N_0\) con pendenza \(-1/\log_{10}(1+E)\), che vale \(-3{,}32\) per \(E=1\). Da una pendenza misurata \(s\) si ricava \(E=10^{-1/s}-1\). Partendo da una molecola, il numero di copie è un processo di Galton-Watson con figli 1 o 2; la sua varianza relativa tende a</p>
 \[ \frac{\operatorname{Var}N_n}{(\operatorname{E}N_n)^2}\;\to\;\frac{1-E}{1+E}, \]
-<p>cioè un coefficiente di variazione di 0,23 per \(E=0{,}9\): il caso dei primi cicli non si cancella più. Nella simulazione la crescita segue \(N_{n+1}=N_n\,[1+E(1-N_n/K)]\) con \(K=10^{12}\), e fino a \(10^{4}\) molecole ogni copia è estratta da una binomiale.</p>
+<p>cioè un coefficiente di variazione di 0,23 per \(E=0{,}9\): il caso dei primi cicli non si cancella più. Nella simulazione la crescita segue \(N_{n+1}=N_n\,[1+E(1-N_n/K)]\) con \(K=10^{11}\), e fino a \(10^{4}\) molecole ogni copia è estratta da una binomiale.</p>
 </esperti>
 </vetrina>
