@@ -213,6 +213,22 @@
   "vol": "5",
   "pagine": "1221-1227"
  },
+ "10.1002/jcp.1030590302": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "extraction purification and properties of aequorin a bioluminescent protein from the luminous hydromedusan aequorea 1962 shimomura o johnson f h saiga y",
+  "registro": "Crossref",
+  "titolo": "Extraction, Purification and Properties of Aequorin, a Bioluminescent Protein from the Luminous Hydromedusan, <i>Aequorea</i>",
+  "anni": [
+   1962,
+   2005,
+   1962,
+   1962
+  ],
+  "rivista": "Journal of Cellular and Comparative Physiology",
+  "vol": "59",
+  "pagine": "223-239"
+ },
  "10.1002/jez.1400140104": {
   "ok": true,
   "data": "2026-12-17",
@@ -656,6 +672,22 @@
   "rivista": "Theory in Biosciences",
   "vol": "131",
   "pagine": "281-285"
+ },
+ "10.1007/s13238-015-0153-5": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "crispr cas9 mediated gene editing in human tripronuclear zygotes 2015 liang p xu y zhang x et al",
+  "registro": "Crossref",
+  "titolo": "CRISPR/Cas9-mediated gene editing in human tripronuclear zygotes",
+  "anni": [
+   2015,
+   2015,
+   2015,
+   2015
+  ],
+  "rivista": "Protein &amp; Cell",
+  "vol": "6",
+  "pagine": "363-372"
  },
  "10.1016/0003-2697(81)90281-5": {
   "ok": true,
@@ -1545,7 +1577,7 @@
  "10.1016/j.ymgme.2003.08.016": {
   "ok": true,
   "data": "2026-12-17",
-  "firma": "fatal systemic inflammatory response syndrome in a ornithine transcarbamylase deficient patient following adenoviral gene transfer 2003 raper s e chirmule n lee f s wivel n a bagg a gao g p wilson j m",
+  "firma": "fatal systemic inflammatory response syndrome in a ornithine transcarbamylase deficient patient following adenoviral gene transfer 2003 raper s e chirmule n lee f s et al",
   "registro": "Crossref",
   "titolo": "Fatal systemic inflammatory response syndrome in a ornithine transcarbamylase deficient patient following adenoviral gene transfer",
   "anni": [
@@ -1825,6 +1857,21 @@
   "rivista": "The Lancet",
   "vol": "383",
   "pagine": "999-1008"
+ },
+ "10.1016/s0140-6736(17)31868-8": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "efficacy and safety of voretigene neparvovec aav2 hrpe65v2 in patients with rpe65 mediated inherited retinal dystrophy a randomised controlled open label phase 3 trial 2017 russell s bennett j wellman",
+  "registro": "Crossref",
+  "titolo": "Efficacy and safety of voretigene neparvovec (AAV2-hRPE65v2) in patients with RPE65 -mediated inherited retinal dystrophy: a randomised, controlled, open-label, phase 3 trial",
+  "anni": [
+   2017,
+   2017,
+   2017
+  ],
+  "rivista": "The Lancet",
+  "vol": "390",
+  "pagine": "849-860"
  },
  "10.1016/s0140-6736(61)90927-8": {
   "ok": true,
@@ -3235,10 +3282,26 @@
   "vol": "86",
   "pagine": "97-100"
  },
+ "10.1038/d41586-019-00673-1": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "the crispr baby scandal what s next for human gene editing 2019 cyranoski d",
+  "registro": "Crossref",
+  "titolo": "The CRISPR-baby scandal: what’s next for human gene-editing",
+  "anni": [
+   2019,
+   2019,
+   2019,
+   2019
+  ],
+  "rivista": "Nature",
+  "vol": "566",
+  "pagine": "440-442"
+ },
  "10.1038/d41586-019-00726-5": {
   "ok": true,
   "data": "2026-12-17",
-  "firma": "adopt a moratorium on heritable genome editing 2019 lander e s baylis f zhang f charpentier e berg p et al",
+  "firma": "adopt a moratorium on heritable genome editing 2019 lander e s baylis f zhang f et al",
   "registro": "Crossref",
   "titolo": "Adopt a moratorium on heritable genome editing",
   "anni": [
@@ -3656,7 +3719,7 @@
  "10.1038/nature09886": {
   "ok": true,
   "data": "2026-12-17",
-  "firma": "crispr rna maturation by trans encoded small rna and host factor rnase iii 2011 deltcheva e chylinski k sharma c m gonzales k chao y pirzada z a eckert m r vogel j charpentier e",
+  "firma": "crispr rna maturation by trans encoded small rna and host factor rnase iii 2011 deltcheva e chylinski k sharma c m et al",
   "registro": "Crossref",
   "titolo": "CRISPR RNA maturation by trans-encoded small RNA and host factor RNase III",
   "anni": [
@@ -5628,6 +5691,21 @@
   "vol": "360",
   "pagine": "692-698"
  },
+ "10.1056/nejmoa1215134": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "chimeric antigen receptor modified t cells for acute lymphoid leukemia 2013 grupp s a kalos m barrett d et al",
+  "registro": "Crossref",
+  "titolo": "Chimeric Antigen Receptor–Modified T Cells for Acute Lymphoid Leukemia",
+  "anni": [
+   2013,
+   2013,
+   2013
+  ],
+  "rivista": "New England Journal of Medicine",
+  "vol": "368",
+  "pagine": "1509-1518"
+ },
  "10.1056/nejmoa1407222": {
   "ok": true,
   "data": "2026-12-17",
@@ -5777,6 +5855,21 @@
   "rivista": "New England Journal of Medicine",
   "vol": "383",
   "pagine": "2030-2040"
+ },
+ "10.1056/nejmoa2031054": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "crispr cas9 gene editing for sickle cell disease and thalassemia 2021 frangoul h altshuler d cappellini m d et al",
+  "registro": "Crossref",
+  "titolo": "CRISPR-Cas9 Gene Editing for Sickle Cell Disease and β-Thalassemia",
+  "anni": [
+   2021,
+   2021,
+   2021
+  ],
+  "rivista": "New England Journal of Medicine",
+  "vol": "384",
+  "pagine": "252-260"
  },
  "10.1056/nejmoa2034577": {
   "ok": true,
@@ -6627,6 +6720,22 @@
   "rivista": "Proceedings of the National Academy of Sciences",
   "vol": "76",
   "pagine": "200-203"
+ },
+ "10.1073/pnas.78.12.7634": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "isolation of a pluripotent cell line from early mouse embryos cultured in medium conditioned by teratocarcinoma stem cells 1981 martin g r",
+  "registro": "Crossref",
+  "titolo": "Isolation of a pluripotent cell line from early mouse embryos cultured in medium conditioned by teratocarcinoma stem cells.",
+  "anni": [
+   1981,
+   1981,
+   1981,
+   1981
+  ],
+  "rivista": "Proceedings of the National Academy of Sciences",
+  "vol": "78",
+  "pagine": "7634-7638"
  },
  "10.1073/pnas.80.3.726": {
   "ok": true,
@@ -8742,7 +8851,7 @@
  "10.1126/science.1138140": {
   "ok": true,
   "data": "2026-12-17",
-  "firma": "crispr provides acquired resistance against viruses in prokaryotes 2007 barrangou r fremaux c deveau h richards m boyaval p moineau s romero d a horvath p",
+  "firma": "crispr provides acquired resistance against viruses in prokaryotes 2007 barrangou r fremaux c deveau h et al",
   "registro": "Crossref",
   "titolo": "CRISPR Provides Acquired Resistance Against Viruses in Prokaryotes",
   "anni": [
@@ -8828,6 +8937,21 @@
   "rivista": "Science",
   "vol": "322",
   "pagine": "1843-1845"
+ },
+ "10.1126/science.1178811": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "breaking the code of dna binding specificity of tal type iii effectors 2009 boch j scholze h schornack s et al",
+  "registro": "Crossref",
+  "titolo": "Breaking the Code of DNA Binding Specificity of TAL-Type III Effectors",
+  "anni": [
+   2009,
+   2009,
+   2009
+  ],
+  "rivista": "Science",
+  "vol": "326",
+  "pagine": "1509-1512"
  },
  "10.1126/science.1181369": {
   "ok": true,
@@ -8952,7 +9076,7 @@
  "10.1126/science.1231143": {
   "ok": true,
   "data": "2026-12-17",
-  "firma": "multiplex genome engineering using crispr cas systems 2013 cong l ran f a cox d lin s barretto r habib n hsu p d wu x jiang w marraffini l a zhang f",
+  "firma": "multiplex genome engineering using crispr cas systems 2013 cong l ran f a cox d et al",
   "registro": "Crossref",
   "titolo": "Multiplex Genome Engineering Using CRISPR/Cas Systems",
   "anni": [
@@ -9222,7 +9346,7 @@
  "10.1126/science.270.5235.475": {
   "ok": true,
   "data": "2026-12-17",
-  "firma": "t lymphocyte directed gene therapy for ada scid initial trial results after 4 years 1995 blaese r m culver k w miller a d carter c s fleisher t clerici m shearer g chang l chiang y tolstoshev p greenb",
+  "firma": "t lymphocyte directed gene therapy for ada scid initial trial results after 4 years 1995 blaese r m culver k w miller a d et al",
   "registro": "Crossref",
   "titolo": "T Lymphocyte-Directed Gene Therapy for ADA\n            <sup>−</sup>\n            SCID: Initial Trial Results After 4 Years",
   "anni": [
@@ -10251,6 +10375,21 @@
   "rivista": "Annual Review of Genomics and Human Genetics",
   "vol": "16",
   "pagine": "351-368"
+ },
+ "10.1172/jci35700": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "insertional oncogenesis in 4 patients after retrovirus mediated gene therapy of scid x1 2008 hacein bey abina s hauer j lim a et al",
+  "registro": "Crossref",
+  "titolo": "Insertional oncogenesis in 4 patients after retrovirus-mediated gene therapy of SCID-X1",
+  "anni": [
+   2008,
+   2008,
+   2008
+  ],
+  "rivista": "Journal of Clinical Investigation",
+  "vol": "118",
+  "pagine": "3132-3142"
  },
  "10.1177/003591576505800503": {
   "ok": true,
