@@ -123,7 +123,7 @@ ${s}
     if (p > YMAX) { s += `<path class="fg2" d="M${f(x)} ${y1 + 14}V${y1}M${f(x - 4)} ${y1 + 6}L${f(x)} ${y1}L${f(x + 4)} ${y1 + 6}"/>`; return; }
     s += i < k ? `<circle class="r1" cx="${f(x)}" cy="${f(Y(p))}" r="5.5"/>` : `<circle class="rc fg" cx="${f(x)}" cy="${f(Y(p))}" r="5.5"/>`;
   });
-  s += `<text class="ta" x="${f(X(9.4))}" y="${y1 + 4}" text-anchor="end">fuori scala, dal 10° al 15°: da 0,32 a 1</text>`;
+  s += `<text class="ta" x="${f(X(9.4))}" y="${y1 - 10}" text-anchor="end">fuori scala, dal 10° al 15°: da 0,32 a 1</text>`;
   s += `<path class="fa" d="M${f(X(4) + 8)} ${f(Y(0.0095) - 4)}L${f(X(5.6))} ${f(Y(0.0125))}"/><text class="ta" x="${f(X(5.7))}" y="${f(Y(0.0125) - 2)}">mortalità, p = 0,0095</text>`;
   s += `<text class="ts" x="${f(X(2.5))}" y="${f(Y(0.0215))}" text-anchor="middle">${k} respinte</text>`;
   const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" class="figura">

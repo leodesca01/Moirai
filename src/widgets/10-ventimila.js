@@ -33,11 +33,11 @@
 
     // istogramma dei valori p
     const CL = 20;
-    const g1 = M.grafico({ w: 640, h: 250, m: { t: 18, r: 16, b: 40, l: 58 }, x: { dom: [0, 1], etichetta: 'valore p', tacche: [0, 0.2, 0.4, 0.6, 0.8, 1], fmt: (v) => num(v, v % 1 ? 1 : 0) }, y: { dom: [0, 1], etichetta: 'geni' }, titolo: 'Istogramma dei valori p' });
+    const g1 = M.grafico({ w: 640, h: 260, m: { t: 18, r: 16, b: 52, l: 68 }, x: { dom: [0, 1], etichetta: 'valore p', tacche: [0, 0.2, 0.4, 0.6, 0.8, 1], fmt: (v) => num(v, v % 1 ? 1 : 0) }, y: { dom: [0, 1], etichetta: 'geni' }, titolo: 'Istogramma dei valori p' });
     const barre = s('g'), fondo = s('g');
     g1.g.append(barre, fondo);
     // valori p ordinati, in scala logaritmica su entrambi gli assi
-    const g2 = M.grafico({ w: 640, h: 300, m: { t: 18, r: 16, b: 40, l: 58 }, x: { dom: [1, 20000], log: true, etichetta: 'posizione i nella classifica dei valori p', fmt: (v) => num(v) }, y: { dom: [1e-10, 1], log: true, etichetta: 'valore p', tacche: [1e-10, 1e-8, 1e-6, 1e-4, 1e-2, 1], fmt: (v) => (v === 1 ? '1' : `10${String(Math.round(Math.log10(v))).replace('-', '⁻').replace(/\d/g, (c) => '⁰¹²³⁴⁵⁶⁷⁸⁹'[c])}`) }, titolo: 'Valori p ordinati con le tre soglie' });
+    const g2 = M.grafico({ w: 640, h: 310, m: { t: 18, r: 16, b: 52, l: 68 }, x: { dom: [1, 20000], log: true, etichetta: 'posizione i nella classifica dei valori p', fmt: (v) => num(v) }, y: { dom: [1e-10, 1], log: true, etichetta: 'valore p', tacche: [1e-10, 1e-8, 1e-6, 1e-4, 1e-2, 1], fmt: (v) => (v === 1 ? '1' : `10${String(Math.round(Math.log10(v))).replace('-', '⁻').replace(/\d/g, (c) => '⁰¹²³⁴⁵⁶⁷⁸⁹'[c])}`) }, titolo: 'Valori p ordinati con le tre soglie' });
     const linee = s('g'), punti = s('g');
     g2.g.append(punti, linee);
 
@@ -133,7 +133,7 @@
         s('line', { x1: xa, x2: xb, y1: Y2(a / m), y2: Y2(a / m), stroke: 'var(--w-fg)', 'stroke-width': 1.5, 'stroke-dasharray': '6 4' }),
         s('line', { x1: xa, x2: xm, y1: Y2(a / m), y2: Y2(a), stroke: 'var(--mis-l)', 'stroke-width': 2.5 }),
         s('line', { x1: xm, x2: xm, y1: g2.m.t, y2: g2.h - g2.m.b, stroke: 'var(--w-riga)' }),
-        s('text', { class: 'w-txt', x: xm - 4, y: g2.m.t + 12, 'text-anchor': 'end', text: `m = ${num(m)}` }));
+        s('text', { class: 'w-txt', x: xm - 6, y: g2.h - g2.m.b - 8, 'text-anchor': 'end', text: `m = ${num(m)}` }));
       g2.svg.setAttribute('aria-label', `Valori p ordinati in scala logaritmica. Soglia senza correzione ${num(a, 2)}, soglia di Bonferroni ${M.sci(a / m)}, retta di Benjamini e Hochberg da ${M.sci(a / m)} a ${num(a, 2)}.`);
 
       // tabella delle tre soglie

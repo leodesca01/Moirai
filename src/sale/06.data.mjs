@@ -8,7 +8,7 @@ export default {
     parole: ['sperimentazione controllata', 'caso-controllo e coorte', 'curva di sopravvivenza', 'rischi proporzionali', 'bootstrap'],
     ereditaTitolo: 'Che cosa esce da questa sala',
     eredita:
-      '<p>Un metodo per decidere se una cura funziona e un vocabolario per dire quanto: rischio relativo, curva di sopravvivenza, intervallo di confidenza. Sono strumenti pensati per poche variabili e una domanda alla volta. Nelle stesse stanze in cui si contano i malati nessuno legge ancora una sequenza. Quando i due mestieri si incontreranno, le domande per esperimento saranno ventimila, e il 5% di Fisher non basterà più ({s:10|sala X}). Resta aperta anche la questione più vecchia: fino a che punto un’associazione misurata senza esperimento autorizza a parlare di causa.</p>',
+      '<p>Un metodo per decidere se una cura funziona e un vocabolario per dire quanto: rischio relativo, curva di sopravvivenza, intervallo di confidenza. Sono strumenti pensati per poche variabili e una domanda alla volta. Nelle stesse stanze in cui si contano i malati nessuno legge ancora una sequenza. Quando i due mestieri si incontreranno, le domande per esperimento saranno ventimila, e il 5% di Fisher non basterà più ({s:10#fdr|sala X}). Resta aperta anche la questione più vecchia: fino a che punto un’associazione misurata senza esperimento autorizza a parlare di causa.</p>',
   },
 
   eventi: [

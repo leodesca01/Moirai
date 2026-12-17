@@ -89,13 +89,13 @@
       { id: 'dentro', etichetta: 'validazione con selezione dentro' },
     ]);
     const esito = h('p', { class: 'pz-esito', 'aria-live': 'polite' });
-    const COL = [['stessi', 'stessi dati'], ['fuori', 'selezione fuori'], ['dentro', 'selezione dentro']];
+    const COL = [['stessi', 'stessi dati'], ['fuori', 'fuori'], ['dentro', 'dentro']];
     const g = M.grafico({ w: 640, h: 340, m: { t: 18, r: 16, b: 44, l: 58 }, x: { dom: [0, 3], tacche: [0.5, 1.5, 2.5], fmt: (v) => COL[Math.floor(v)][1] }, y: { dom: [0, 1], etichetta: 'accuratezza', tacche: [0, 0.25, 0.5, 0.75, 1], fmt: (v) => `${num(v * 100)}%` }, titolo: 'Accuratezza stimata in tre modi su dati di puro rumore' });
     const caso = s('g'), punti = s('g'), medie = s('g');
     g.g.append(caso, punti, medie);
     caso.append(
       s('line', { x1: g.X(0), x2: g.X(3), y1: g.Y(0.5), y2: g.Y(0.5), stroke: 'var(--w-fg)', 'stroke-dasharray': '6 4', 'stroke-width': 1.5 }),
-      s('text', { class: 'w-txt', x: g.X(3) - 4, y: g.Y(0.5) + 16, 'text-anchor': 'end', text: 'a caso: 50%' }));
+      s('text', { class: 'w-txt', x: g.X(0) + 6, y: g.Y(0.5) - 8, text: 'a caso: 50%' }));
     const bProva = M.bottone('Nuova estrazione', () => aggiungi(1), { pieno: true });
     const bVenti = M.bottone('Ripeti 20 volte', () => aggiungi(20));
 
@@ -103,7 +103,7 @@
       M.due(
         h('div', {},
           M.palco(g.svg),
-          h('p', { class: 'w-dida', html: 'Ogni punto è un insieme di dati simulato; la barra orizzontale è la media. «Stessi dati»: il classificatore è provato sui pazienti con cui è stato costruito. «Selezione fuori»: validazione incrociata in 10 parti, ma i geni sono stati scelti prima, su tutti. «Selezione dentro»: anche la scelta dei geni è rifatta a ogni turno.' })),
+          h('p', { class: 'w-dida', html: 'Ogni punto è un insieme di dati simulato; la barra orizzontale è la media. «Stessi dati»: il classificatore è provato sui pazienti con cui è stato costruito. «Fuori»: validazione incrociata in 10 parti, con i geni scelti prima su tutti i pazienti, fuori dalla validazione. «Dentro»: anche la scelta dei geni è rifatta a ogni turno.' })),
         M.pannello(cn.el, cp.el, ck.el, bProva, bVenti, letture.el, esito)),
       M.nota('Dati simulati con un generatore a seme fisso: geni normali indipendenti, nessuna differenza tra i gruppi. Ogni clic su «Nuova estrazione» aggiunge un insieme di dati con un seme nuovo; spostare un cursore ricomincia da capo.'));
 

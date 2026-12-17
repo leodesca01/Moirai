@@ -1,6 +1,6 @@
 /* Sala X. Ordinare una mappa di calore: clustering gerarchico di geni e campioni su dati simulati.
    Simulazione: 24 campioni in tre gruppi biologici di 8; ogni gruppo ha un blocco di 12 geni più attivi
-   (+1,3 sul logaritmo del rapporto), gli altri 24 geni sono solo rumore; rumore normale con deviazione 0,9.
+   (+1,5 sul logaritmo del rapporto), gli altri 24 geni sono solo rumore; rumore normale con deviazione 0,9.
    Effetto di lotto: i campioni di posto dispari (4 per gruppo) sono lavorati un altro giorno, e 40 geni su 60
    ricevono uno spostamento proprio, estratto da una normale con deviazione 1,5.
    Clustering agglomerativo con aggiornamento di Lance e Williams; distanza 1 − r oppure euclidea; legame
@@ -29,7 +29,7 @@
       const riga = [], rigaL = [];
       const modulo = i < 36 ? Math.floor(i / 12) : -1;
       for (let j = 0; j < NS; j++) {
-        const v = (modulo === gruppo[j] ? 1.3 : 0) + 0.9 * M.normale(r);
+        const v = (modulo === gruppo[j] ? 1.5 : 0) + 0.9 * M.normale(r);
         riga.push(v); rigaL.push(v + (lotto[j] ? spost[i] : 0));
       }
       base.push(centra(riga)); conLotto.push(centra(rigaL));
@@ -99,7 +99,7 @@
   }
 
   M.widget('10-mappa', (el) => {
-    const st = { seme: 1998, dati: null };
+    const st = { seme: 1999, dati: null };
     const sLotto = M.scelta({ etichetta: 'Effetto di lotto', valore: 'no', opzioni: [{ v: 'no', t: 'Spento' }, { v: 'si', t: 'Acceso' }], su: aggiorna });
     const sDist = M.scelta({ etichetta: 'Distanza', valore: 'cor', opzioni: [{ v: 'cor', t: '1 − correlazione' }, { v: 'euc', t: 'Euclidea' }], su: aggiorna });
     const sLeg = M.scelta({ etichetta: 'Legame', valore: 'medio', opzioni: [{ v: 'medio', t: 'Medio' }, { v: 'completo', t: 'Completo' }, { v: 'singolo', t: 'Singolo' }], su: aggiorna });
@@ -110,11 +110,13 @@
     ]);
     const esito = h('p', { class: 'hm-esito', 'aria-live': 'polite' });
 
-    const TW = 640, TH = 440;
+    const stretto = (el.clientWidth || window.innerWidth) < 520;
+    const TW = stretto ? 400 : 640, TH = stretto ? 392 : 440, FONT = stretto ? 12 : 13;
     const tela = M.tela(TW, TH);
     tela.canvas.setAttribute('role', 'img');
     const ctx = tela.ctx;
-    const geo = { sx: 92, sy: 76, w: 536, hc: 5 }; // margine sinistro (albero dei geni), alto (albero dei campioni)
+    // margine sinistro (albero dei geni), alto (albero dei campioni), larghezza della mappa, altezza di una riga
+    const geo = stretto ? { sx: 60, sy: 56, w: 334, hc: 4.6 } : { sx: 92, sy: 76, w: 536, hc: 5 };
     geo.cw = geo.w / NS; geo.hh = geo.hc * NG;
 
     el.append(
@@ -128,7 +130,7 @@
       M.nota('Dati simulati con un generatore a seme fisso: tre gruppi di 8 campioni, ciascuno con 12 geni più attivi; con il lotto acceso, metà dei campioni riceve uno spostamento su 40 geni. «Nuova estrazione» cambia il seme.'));
 
     function colore(v, rosso, verde) {
-      const t = Math.max(-1, Math.min(1, v / 2.2));
+      const t = Math.max(-1, Math.min(1, v / 1.9));
       const c = t > 0 ? rosso : verde, a = Math.abs(t);
       return `rgb(${Math.round(c[0] * a)},${Math.round(c[1] * a)},${Math.round(c[2] * a)})`;
     }
@@ -170,8 +172,8 @@
         dendro(tS, (j) => geo.sx + (posS[j] + 0.5) * geo.cw, geo.sy - 4, false, tS.alt || 1, geo.sy - 12);
         dendro(tG, (i) => geo.sy + (posG[i] + 0.5) * geo.hc, geo.sx - 4, true, tG.alt || 1, geo.sx - 12);
       } else {
-        ctx.fillStyle = fg2; ctx.font = `13px ${mono}`; ctx.textAlign = 'center';
-        ctx.fillText('nessun ordine: campioni e geni come arrivano', geo.sx + geo.w / 2, geo.sy - 30);
+        ctx.fillStyle = fg2; ctx.font = `${FONT}px ${mono}`; ctx.textAlign = 'center';
+        ctx.fillText(stretto ? 'nessun ordine' : 'nessun ordine: campioni e geni come arrivano', geo.sx + geo.w / 2, geo.sy - 24);
       }
       // strisce: gruppo vero e lotto
       const colG = ['--mol-l', '--calc-l', '--mis-l'].map((v) => M.css(el, v) || fg);
@@ -179,11 +181,11 @@
       for (let j = 0; j < NS; j++) {
         const x = geo.sx + posS[j] * geo.cw + 0.5;
         ctx.fillStyle = colG[d.gruppo[j]]; ctx.fillRect(x, y1, geo.cw - 1, 12);
-        ctx.fillStyle = d.lotto[j] ? fg : fg2; ctx.globalAlpha = sLotto.valore === 'si' ? 1 : 0.35; ctx.fillRect(x, y2, geo.cw - 1, 12); ctx.globalAlpha = 1;
+        ctx.fillStyle = d.lotto[j] ? fg2 : fg; ctx.globalAlpha = sLotto.valore === 'si' ? 1 : 0.35; ctx.fillRect(x, y2, geo.cw - 1, 12); ctx.globalAlpha = 1;
       }
-      ctx.fillStyle = fg2; ctx.font = `13px ${mono}`; ctx.textAlign = 'right';
+      ctx.fillStyle = fg2; ctx.font = `${FONT}px ${mono}`; ctx.textAlign = 'right';
       ctx.fillText('gruppo', geo.sx - 8, y1 + 10); ctx.fillText('lotto', geo.sx - 8, y2 + 10);
-      ctx.textAlign = 'left'; ctx.fillText('lotto: chiaro = giorno 1, scuro = giorno 2', geo.sx, y2 + 32);
+      ctx.textAlign = 'left'; ctx.fillText('lotto: chiaro = giorno 1, scuro = giorno 2', stretto ? 6 : geo.sx, y2 + 30);
       // accordo
       const tagli = taglia(tS, GRUPPI);
       const ag = arc(tagli, d.gruppo), al = arc(tagli, d.lotto);
