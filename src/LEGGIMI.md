@@ -193,3 +193,16 @@ Economia: non si rileggono per intero file grandi, non si stampano pagine web in
 Chiavi condivise: prima di definire una persona, una fonte o una voce di glossario si cerca con `grep` in `src/sale/*.data.mjs` se esiste già, e si riusa quella chiave senza ridefinirla in modo diverso.
 
 Rapporto finale, breve: parole, stazioni, vetrine, figure, fonti e DOI confermati; id pubblici cambiati o aggiunti; fatti non verificati e come sono stati trattati; difetti nei file condivisi.
+
+## Note aggiunte durante il lavoro (17 dicembre 2026)
+
+- `meta.eredita` accetta i rimandi `{s:N|…}` e `{s:N#ancora|…}`; le altre abbreviazioni no (lì si scrive HTML semplice).
+- Le etichette delle letture (`M.letture`) non vengono più messe in maiuscolo: solo la prima lettera. I simboli sensibili alle maiuscole (Aa, pH, tRNA) restano come sono scritti.
+- Una `<nota>` può stare dentro una `<vetrina>`: prende i colori della teca.
+- Il testo degli assi di `M.grafico` cresce da solo quando il grafico si restringe (variabile `--zoom` sull'SVG, tra 1 e 1,6). Chi scrive testo proprio dentro un grafico usi la classe `w-txt`, che segue la stessa regola.
+- Le figure statiche su schermi sotto i 640 px non scendono sotto l'80% della loro misura: se non ci stanno scorrono di lato dentro il loro riquadro. Non serve più rimpicciolire i testi delle figure per il telefono.
+- Punteggiatura subito dopo una formula in riga (`\( … \),`): resta attaccata alla formula, non va a capo da sola.
+- `Moire.stat.qT(p, gl)` dà il quantile della t di Student.
+- `node build.mjs --sala=N` non rigenera le pagine trasversali: dopo aver aggiunto persone, voci o fonti si fa un build completo prima dei controlli, altrimenti `#p-…` risulta inesistente.
+- `tools/verifica-doi.mjs` tollera una lettera di differenza nel cognome del primo autore (errori del registro), purché titolo e anno coincidano.
+- Rimandi con ancora verso sale non ancora scritte: finché la sala non esiste si rimanda alla sala intera (`{s:7|…}`), e si annota l'ancora desiderata nel rapporto finale.

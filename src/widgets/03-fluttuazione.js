@@ -140,7 +140,7 @@
       disegna({ x, media, vr });
       if (media === 0) { esito.textContent = 'In questa estrazione nessuna coltura contiene resistenti. Aumenta le colture o le mutazioni attese, oppure estrai di nuovo.'; return; }
       esito.innerHTML = stato.modo === 'adatta'
-        ? `Ogni batterio ha la stessa probabilità di adattarsi. La media è quella delle colture con mutazione, ma nessuna coltura se ne allontana molto: <b>varianza e media quasi coincidono</b> (${dispersione(x)}).`
+        ? `Ogni batterio ha la stessa probabilità di adattarsi. La media attesa è quella delle colture con mutazione, ma nessuna coltura se ne allontana molto: <b>varianza e media quasi coincidono</b> (${dispersione(x)}).`
         : `I resistenti arrivano a blocchi: una mutazione nata a metà della crescita lascia 512 discendenti, una nata all’ultima divisione ne lascia uno. <b>La varianza è ${num(vr / media, 0)} volte la media</b> (${media > 0 ? dispersione(x) : 'nessun resistente'}).`;
     }
 

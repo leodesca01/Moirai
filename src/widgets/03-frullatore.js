@@ -25,7 +25,7 @@
 .fr-p{color:var(--mol-l)}
 .fr-v{color:var(--w-fg2)}
 .fr-ora{stroke:var(--w-fg);stroke-width:1;stroke-dasharray:3 4}
-.fr-et{font:500 11.5px var(--mono)}
+.fr-et{font:500 calc(11.5px*var(--zoom,1)) var(--mono)}
 .fr-tubo{fill:none;stroke:var(--w-fg2);stroke-width:1.5}
 .fr-prov text{font:500 12px var(--mono);fill:var(--w-fg2)}
 .fr-prov .fr-tit{fill:var(--w-fg);font-weight:600}
@@ -36,7 +36,7 @@
 
   M.widget('03-frullatore', (el) => {
     let k = 0;
-    const g = M.grafico({ w: 560, h: 340, m: { t: 18, r: 16, b: 44, l: 44 }, x: { dom: [0, 8], tacche: [0, 1, 2, 3, 4, 5, 6, 7, 8], etichetta: 'minuti nel frullatore' }, y: { dom: [0, 120], tacche: [0, 20, 40, 60, 80, 100, 120], etichetta: '% del totale' }, titolo: 'Zolfo e fosforo radioattivi nel liquido e batteri ancora capaci di produrre fagi, in funzione del tempo di agitazione' });
+    const g = M.grafico({ w: 560, h: 340, m: { t: 40, r: 16, b: 44, l: 44 }, x: { dom: [0, 8], tacche: [0, 1, 2, 3, 4, 5, 6, 7, 8], etichetta: 'minuti nel frullatore' }, y: { dom: [0, 120], tacche: [0, 20, 40, 60, 80, 100, 120] }, titolo: 'Zolfo e fosforo radioattivi nel liquido e batteri ancora capaci di produrre fagi, in funzione del tempo di agitazione' });
     const serie = (punti, cls, vuoto, tratteggio) => {
       const grp = s('g', { class: cls });
       grp.append(s('path', { d: punti.map((p, i) => `${i ? 'L' : 'M'}${g.X(p[0]).toFixed(1)} ${g.Y(p[1]).toFixed(1)}`).join(''), fill: 'none', stroke: 'currentColor', 'stroke-width': 2, 'stroke-dasharray': tratteggio || null }));
@@ -47,9 +47,11 @@
     serie(P32, 'fr-p', true);
     serie(T.map((t, i) => [t, S35[i]]), 'fr-s', false);
     g.g.append(
-      s('text', { class: 'fr-et fr-v', x: g.X(4.3), y: g.Y(104), fill: 'currentColor', text: 'batteri che danno ancora fagi' }),
-      s('text', { class: 'fr-et fr-s', x: g.X(4.3), y: g.Y(68), fill: 'currentColor', text: '³⁵S nel liquido (proteina)' }),
-      s('text', { class: 'fr-et fr-p', x: g.X(4.3), y: g.Y(22), fill: 'currentColor', text: '³²P nel liquido (DNA)' })
+      // l'etichetta dell'asse sta più in basso di quella di M.grafico: quando il testo si ingrandisce non esce dal disegno
+      s('text', { class: 'w-txt', x: 4, y: 20, text: '% del totale' }),
+      s('text', { class: 'fr-et fr-v', x: g.X(8) - 12, y: g.Y(104), 'text-anchor': 'end', fill: 'currentColor', text: 'batteri che danno ancora fagi' }),
+      s('text', { class: 'fr-et fr-s', x: g.X(8) - 12, y: g.Y(66), 'text-anchor': 'end', fill: 'currentColor', text: '³⁵S nel liquido (proteina)' }),
+      s('text', { class: 'fr-et fr-p', x: g.X(8) - 12, y: g.Y(21), 'text-anchor': 'end', fill: 'currentColor', text: '³²P nel liquido (DNA)' })
     );
     const ora = s('line', { class: 'fr-ora', y1: g.Y(0), y2: g.Y(120) });
     g.g.append(ora);

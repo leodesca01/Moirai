@@ -57,7 +57,7 @@
       g1.g.append(r, v, s('text', { class: 'w-txt', x: g1.X(i + 0.5), y: g1.h - g1.m.b + 18, 'text-anchor': 'middle', text: NOME[b] }));
       return { r, v, b };
     });
-    g1.g.append(s('line', { class: 'ch-tetra', x1: g1.X(0), x2: g1.X(4), y1: g1.Y(25), y2: g1.Y(25) }), s('text', { class: 'w-txt', x: g1.X(4), y: g1.Y(25) - 6, 'text-anchor': 'end', text: 'tetranucleotide: 25' }));
+    g1.g.append(s('line', { class: 'ch-tetra', x1: g1.X(0), x2: g1.X(4), y1: g1.Y(25), y2: g1.Y(25) }), s('text', { class: 'w-txt ch-v', x: g1.m.l - 8, y: g1.Y(25) + 4, 'text-anchor': 'end', text: '25' }));
     // 2. tutti i preparati: A contro T, G contro C
     const g2 = M.grafico({ w: 330, h: 270, m: { t: 22, r: 12, b: 40, l: 34 }, x: { dom: [8, 34], tacche: [10, 20, 30], etichetta: '% di A (cerchi) o di G (rombi)' }, y: { dom: [8, 34], tacche: [10, 20, 30], etichetta: '% di T o di C' }, titolo: 'Adenina contro timina, guanina contro citosina, in venti preparati' });
     g2.g.append(s('line', { class: 'ch-diag', x1: g2.X(8), y1: g2.Y(8), x2: g2.X(34), y2: g2.Y(34) }));
@@ -103,7 +103,7 @@
       M.due(
         h('div', {},
           M.palco(h('div', { class: 'ch-graf' }, g1.svg, g2.svg)),
-          h('p', { class: 'w-dida', html: 'A destra ogni preparato compare due volte: un cerchio per la coppia adenina–timina, un rombo per guanina–citosina. La croce tratteggiata è il punto in cui il tetranucleotide li vorrebbe tutti.' })
+          h('p', { class: 'w-dida', html: 'A sinistra la linea tratteggiata segna il 25% del tetranucleotide. A destra ogni preparato compare due volte: un cerchio per la coppia adenina–timina, un rombo per guanina–citosina. La croce tratteggiata è il punto in cui il tetranucleotide li vorrebbe tutti.' })
         ),
         M.pannello(sel.el, let_.el, esito)
       ),

@@ -275,7 +275,8 @@ table.tab{border-collapse:collapse;font-size:15.5px;line-height:1.35;width:100%}
 .w-letture{display:grid;grid-template-columns:repeat(auto-fit,minmax(104px,1fr));gap:12px 16px}
 .w-lettura{border-top:1px solid var(--w-riga);padding-top:8px}
 .w-lettura b{display:block;font:400 26px/1.05 var(--num);letter-spacing:-.04em;font-variant-numeric:tabular-nums;color:var(--w-fg)}
-.w-lettura span{display:block;font:500 11.5px/1.3 var(--mono);letter-spacing:.05em;text-transform:uppercase;color:var(--w-fg2);margin-top:5px}
+.w-lettura span{display:block;font:500 12px/1.3 var(--mono);letter-spacing:.03em;color:var(--w-fg2);margin-top:5px}
+.w-lettura span::first-letter{text-transform:uppercase}
 .w-nota{font-size:14.5px;line-height:1.45;color:var(--w-fg2);margin:0}
 .w-nota b{color:var(--w-fg)}
 .w-seq{font:500 15px/1.6 var(--mono);letter-spacing:.06em;word-break:break-all}
@@ -557,3 +558,7 @@ table.tab{border-collapse:collapse;font-size:15.5px;line-height:1.35;width:100%}
   .fig-art.scorre{box-shadow:inset -14px 0 12px -12px color-mix(in srgb,var(--ink) 28%,transparent)}
   .fig-art.scorre:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
 }
+
+/* una nota dentro una vetrina: fondo e testo della teca, non della parete */
+.vetrina .nota{background:color-mix(in srgb,var(--luce) 13%,var(--teca));color:var(--su-teca)}
+.vetrina .nota-ombra{background:color-mix(in srgb,var(--su-teca) 12%,var(--teca));box-shadow:inset 3px 0 0 var(--su-teca)}

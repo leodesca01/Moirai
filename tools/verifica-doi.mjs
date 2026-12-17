@@ -25,6 +25,16 @@ const piano = (t) =>
     .toLowerCase()
     .replace(/[^a-z0-9]+/g, ' ')
     .trim();
+function distanza(a, b) {
+  // distanza di Levenshtein
+  let riga = Array.from({ length: b.length + 1 }, (_, j) => j);
+  for (let i = 1; i <= a.length; i++) {
+    const nuova = [i];
+    for (let j = 1; j <= b.length; j++) nuova[j] = Math.min(riga[j] + 1, nuova[j - 1] + 1, riga[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+    riga = nuova;
+  }
+  return riga[b.length];
+}
 function somiglianza(a, b) {
   const A = new Set(piano(a).split(' ').filter((w) => w.length > 2));
   const B = new Set(piano(b).split(' ').filter((w) => w.length > 2));
@@ -99,7 +109,11 @@ async function uno(r) {
   const sT = somiglianza(r.titolo, reg.titolo);
   const okAnno = !reg.anni.length || reg.anni.some((a) => Math.abs(a - Number(r.anno)) <= 1);
   const primo = piano((r.autori || r.ente || '').split(/[ ,]/)[0]);
-  const okAutore = !reg.autore || !primo || piano(reg.autore).includes(primo) || primo.includes(piano(reg.autore).split(' ')[0]);
+  // il registro a volte sbaglia una lettera nel cognome (Crossref scrive «Feulgren»): con cognomi di almeno
+  // sei lettere si tollera una sola differenza, fermo restando che titolo e anno devono coincidere
+  const cognomeReg = piano(reg.autore || '').split(' ')[0];
+  const quasi = primo.length >= 6 && cognomeReg.length >= 6 && distanza(primo, cognomeReg) <= 1;
+  const okAutore = !reg.autore || !primo || piano(reg.autore).includes(primo) || primo.includes(cognomeReg) || quasi;
   const ok = sT >= 0.6 && okAnno && okAutore;
   esito[k] = { ok, data: oggi, firma: firma(r), registro: reg.registro, titolo: reg.titolo, anni: reg.anni, rivista: reg.rivista, vol: reg.vol, pagine: reg.pagine };
   if (!ok) {

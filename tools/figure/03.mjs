@@ -109,7 +109,7 @@ const freccia = (x1, y1, x2, y2, cls = 'fg2') => {
   };
   const Y = 78;
   // la spora irradiata
-  s += `<path class="fg2" d="M22 30l8 6l-6 5l8 6l-6 5l8 6"/>` + testo(26, 20, 'raggi X', 'ts');
+  s += `<path class="fg2" d="M22 30l8 6l-6 5l8 6l-6 5l8 6"/>` + testo(31, 20, 'raggi X', 'ts');
   s += `<circle class="r1" cx="48" cy="66" r="4.5"/>` + freccia(56, 70, 76, 84);
   const tubi = [
     { x: 100, cresce: true, a: 'terreno', b: 'completo' },

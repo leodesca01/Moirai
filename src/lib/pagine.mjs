@@ -114,10 +114,18 @@ export function sala(s, ctx) {
   </div>
 </section>`;
 
+  // nel testo di congedo valgono i rimandi {s:N|…} e {s:N#ancora|…}, come nel corpo della sala
+  const rimandiSala = (t) =>
+    t.replace(/\{s:(\d+)(#[\w-]+)?\|([^}]+)\}/g, (_, n, anc, testo) => {
+      const d = sale.find((x) => x.n === Number(n));
+      if (!d) return ctx.avviso(`sala ${romano(s.n)}: congedo con sala inesistente {s:${n}}`), testo;
+      return `<a class="vs" href="${base}${fileSala(d)}${anc || ''}" title="Sala ${romano(d.n)}. ${esc(d.titolo)}">${testo}</a>`;
+    });
+
   const passaggio = `
 <section class="band muro passaggio">
   <div class="wrap">
-    ${s.eredita ? `<div class="pas-testo"><h2>${esc(s.ereditaTitolo || 'Che cosa esce da questa sala')}</h2>${s.eredita}</div>` : ''}
+    ${s.eredita ? `<div class="pas-testo"><h2>${esc(s.ereditaTitolo || 'Che cosa esce da questa sala')}</h2>${rimandiSala(s.eredita)}</div>` : ''}
     <nav class="pas-nav" aria-label="Sala precedente e successiva">
       ${
         prec
