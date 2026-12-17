@@ -163,14 +163,23 @@
     }
     assi.append(s('line', { x1: m.l, x2: w - m.r, y1: alt - m.b, y2: alt - m.b }));
     if (x.etichetta) assi.append(s('text', { x: w - m.r, y: alt - 6, 'text-anchor': 'end', text: x.etichetta }));
-    if (y.etichetta) assi.append(s('text', { x: 4, y: 11, text: y.etichetta }));
+    const etY = y.etichetta ? s('text', { x: 4, y: 11, text: y.etichetta }) : null;
+    if (etY) assi.append(etY);
     const g = s('g');
     svg.append(assi, g);
     // quando il grafico si restringe il testo cresce in proporzione, entro un limite, e resta leggibile
     if ('ResizeObserver' in window) {
       new ResizeObserver(([e]) => {
         const largo = e.contentRect.width;
-        if (largo > 0) svg.style.setProperty('--zoom', Math.max(1, Math.min(1.6, w / largo)).toFixed(2));
+        if (!(largo > 0)) return;
+        const zoom = Math.max(1, Math.min(1.6, w / largo));
+        svg.style.setProperty('--zoom', zoom.toFixed(2));
+        // l'etichetta dell'asse y sale quanto serve per non toccare la prima tacca (può sporgere sopra il disegno)
+        if (etY) {
+          const corpo = 11.5 * zoom;
+          const sopra = Math.max(0, 1.75 * corpo - m.t - 2);
+          etY.setAttribute('y', (0.78 * corpo + 1 - sopra).toFixed(1));
+        }
       }).observe(svg);
     }
     const linea = (punti, attrs = {}) => {

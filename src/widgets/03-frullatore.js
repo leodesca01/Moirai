@@ -25,7 +25,8 @@
 .fr-p{color:var(--mol-l)}
 .fr-v{color:var(--w-fg2)}
 .fr-ora{stroke:var(--w-fg);stroke-width:1;stroke-dasharray:3 4}
-.fr-et{font:500 calc(11.5px*var(--zoom,1)) var(--mono)}
+.w-txt.fr-s{fill:var(--w-acc)}
+.w-txt.fr-p{fill:var(--mol-l)}
 .fr-tubo{fill:none;stroke:var(--w-fg2);stroke-width:1.5}
 .fr-prov text{font:500 12px var(--mono);fill:var(--w-fg2)}
 .fr-prov .fr-tit{fill:var(--w-fg);font-weight:600}
@@ -49,9 +50,9 @@
     g.g.append(
       // l'etichetta dell'asse sta più in basso di quella di M.grafico: quando il testo si ingrandisce non esce dal disegno
       s('text', { class: 'w-txt', x: 4, y: 20, text: '% del totale' }),
-      s('text', { class: 'fr-et fr-v', x: g.X(8) - 12, y: g.Y(104), 'text-anchor': 'end', fill: 'currentColor', text: 'batteri che danno ancora fagi' }),
-      s('text', { class: 'fr-et fr-s', x: g.X(8) - 12, y: g.Y(66), 'text-anchor': 'end', fill: 'currentColor', text: '³⁵S nel liquido (proteina)' }),
-      s('text', { class: 'fr-et fr-p', x: g.X(8) - 12, y: g.Y(21), 'text-anchor': 'end', fill: 'currentColor', text: '³²P nel liquido (DNA)' })
+      s('text', { class: 'w-txt', x: g.X(8) - 12, y: g.Y(104), 'text-anchor': 'end', text: 'batteri che danno ancora fagi' }),
+      s('text', { class: 'w-txt fr-s', x: g.X(8) - 12, y: g.Y(66), 'text-anchor': 'end', text: '³⁵S nel liquido (proteina)' }),
+      s('text', { class: 'w-txt fr-p', x: g.X(8) - 12, y: g.Y(21), 'text-anchor': 'end', text: '³²P nel liquido (DNA)' })
     );
     const ora = s('line', { class: 'fr-ora', y1: g.Y(0), y2: g.Y(120) });
     g.g.append(ora);

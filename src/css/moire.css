@@ -562,3 +562,8 @@ table.tab{border-collapse:collapse;font-size:15.5px;line-height:1.35;width:100%}
 /* una nota dentro una vetrina: fondo e testo della teca, non della parete */
 .vetrina .nota{background:color-mix(in srgb,var(--luce) 13%,var(--teca));color:var(--su-teca)}
 .vetrina .nota-ombra{background:color-mix(in srgb,var(--su-teca) 12%,var(--teca));box-shadow:inset 3px 0 0 var(--su-teca)}
+
+/* l'attributo hidden vince sempre, anche dove una regola imposta display */
+[hidden]{display:none!important}
+/* i grafici delle vetrine lasciano sporgere l'etichetta dell'asse y */
+.widget svg:has(>.w-asse){overflow:visible}
