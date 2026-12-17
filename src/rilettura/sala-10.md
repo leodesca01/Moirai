@@ -20,3 +20,7 @@ Punti di `RILETTURA.md`: la prima versione di S «una decina d'anni dopo» la ri
 
 - La frase della nota «Hillenkamp dice di non invidiare il premio a Tanaka» rende una frase del comunicato scritta dalla redazione, non da Hillenkamp («Hillenkamp neidet Tanaka den Nobelpreis nicht»). La sostanza è la stessa; lasciata così.
 - Il 59° posto nella classifica di Nature del 2014 è confermato solo da una fonte secondaria (blog dell'American Statistical Association); la tabella di Nature non si è aperta.
+
+## Verifiche tecniche
+
+- Nessuna modifica alla sala; `node build.mjs` senza avvisi.

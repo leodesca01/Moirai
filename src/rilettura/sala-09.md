@@ -19,3 +19,7 @@ Punti di `RILETTURA.md`: la raccomandazione NRC di 200 milioni l'anno è conferm
 ## Resta da notare
 
 - Il dato «circa 400.000 contig in circa 30.000 BAC» viene dal riassunto di Kent e Haussler 2001, che lo riferisce ai dati della bozza in generale e non solo al congelamento del 24 maggio. Lasciato così.
+
+## Verifiche tecniche
+
+- `node build.mjs`: nessun avviso per la sala. `tools/controlli.mjs`: 1 pagina, 0 problemi.

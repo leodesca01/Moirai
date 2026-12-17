@@ -1,7 +1,7 @@
 /* Sala XI. Più in fretta di Moore.
    Dati reali: National Human Genome Research Institute, «DNA Sequencing Costs: Data» (K.A. Wetterstrand),
    tabella Sequencing_Cost_Data_Table_May2022.xls, colonna «Cost per Genome», aggiornata il 16 maggio 2023,
-   scaricata da genome.gov il 17 dicembre 2026. 78 stime trimestrali da settembre 2001 a maggio 2022, in dollari,
+   scaricata da genome.gov il 17 dicembre 2026. 78 stime da settembre 2001 a maggio 2022 (semestrali fino al 2003, poi trimestrali), in dollari,
    arrotondate al dollaro; la data è la fine del trimestre. Fino a ottobre 2007 macchine a capillari (Sanger),
    da gennaio 2008 macchine di seconda generazione. La retta di Moore parte dal primo punto e dimezza il costo
    ogni due anni, come nei grafici dell'NHGRI. */

@@ -22,3 +22,7 @@ Punti di `RILETTURA.md`: l'errore della 454 sulle file di basi uguali non è nel
 ## Resta da notare
 
 - Il commento in testa al widget `11-moore.js` parla di «78 stime trimestrali»: le prime cinque sono semestrali. Il testo visibile è stato corretto; il widget non l'ho toccato.
+
+## Verifiche tecniche
+
+- `node build.mjs`: nessun avviso per la sala. `tools/controlli.mjs`: 1 pagina, 0 problemi.

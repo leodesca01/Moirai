@@ -8,7 +8,7 @@ export default {
     parole: ['SNP', 'linkage disequilibrium', 'studio di associazione genome-wide', 'stratificazione', 'punteggio poligenico', 'randomizzazione mendeliana', 'biobanca'],
     ereditaTitolo: 'Che cosa esce da questa sala',
     eredita:
-      '<p>Nel 2026 i cataloghi contano centinaia di migliaia di associazioni tra varianti e caratteri, biobanche con centinaia di migliaia di genomi e un metodo statistico maturo per non farsi ingannare dalla struttura delle popolazioni. Ma un’associazione indica una regione del genoma, non un meccanismo: quale gene, in quale cellula, con quale effetto, resta quasi sempre da dimostrare. Per passare dalla correlazione alla causa bisogna cambiare una base e guardare che cosa succede: è la {s:13|sala XIII}. Il genoma di riferimento, intanto, sta diventando un insieme di genomi ({s:17|sala XVII}).</p>',
+      '<p>Nel 2026 i cataloghi contano più di un milione di associazioni tra varianti e caratteri, biobanche con centinaia di migliaia di genomi e un metodo statistico maturo per non farsi ingannare dalla struttura delle popolazioni. Ma un’associazione indica una regione del genoma, non un meccanismo: quale gene, in quale cellula, con quale effetto, resta quasi sempre da dimostrare. Per passare dalla correlazione alla causa bisogna cambiare una base e guardare che cosa succede: è la {s:13|sala XIII}. Il genoma di riferimento, intanto, sta diventando un insieme di genomi ({s:17|sala XVII}).</p>',
   },
 
   eventi: [
