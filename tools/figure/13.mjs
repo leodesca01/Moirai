@@ -21,7 +21,7 @@ function rng(seme) {
 
 // ---------- 1. il locus come archivio ----------
 {
-  const W = 690, H = 330;
+  const W = 660, H = 330;
   let s = apri(W, H);
   const y = 120, RW = 30, SW = 24, hh = 26;
   const colori = ['rm', 'rk', 'rs', 'ra', 'rm', 'rk'];
@@ -41,11 +41,14 @@ function rng(seme) {
     x += SW + 4;
   }
   s += `<path class="r1" d="M${f(x)} ${y}L${f(x + RW / 2)} ${y - hh / 2}L${f(x + RW)} ${y}L${f(x + RW / 2)} ${y + hh / 2}Z"/>`;
-  s += testo(238 + RW / 2 + 34 + 28, y - 26, 'ripetizione', 'ts');
-  s += testo(centri[0], y + 44, 'spaziatore', 'ts');
+  // «ripetizione» sopra il secondo rombo, «spaziatore» sotto il primo spaziatore, sulla stessa riga di «testa»:
+  // il tratteggio verso il virus A riparte sotto l'etichetta invece di attraversarla
+  const xr = 238 + RW / 2 + 34 + 28;
+  s += testo(xr, y - 26, 'ripetizione', 'ts') + `<path class="fa" d="M${f(xr)} ${y - 21}V${y - 15}"/>`;
+  s += testo(centri[0], y + 30, 'spaziatore', 'ts');
   // virus sotto ogni spaziatore
   centri.forEach((cx, i) => {
-    s += `<path class="fq" d="M${f(cx)} ${y + 14}V${y + 90}"/>`;
+    s += `<path class="fq" d="M${f(cx)} ${i ? y + 14 : y + 40}V${y + 90}"/>`;
     s += `<circle class="${colori[i]}" cx="${f(cx)}" cy="${y + 112}" r="13"/>`;
     s += `<circle class="rc" cx="${f(cx)}" cy="${y + 112}" r="5"/>`;
     s += testo(cx, y + 142, nomi[i].replace('virus ', ''), 'ts');
@@ -61,16 +64,17 @@ function rng(seme) {
 
 // ---------- 2. cronologia delle terapie approvate ----------
 {
-  const W = 920, H = 360;
+  const W = 920, H = 372;
   let s = apri(W, H);
   const x0 = 60, x1 = 890, a0 = 2003, a1 = 2025;
   const X = (a) => x0 + ((a - a0) / (a1 - a0)) * (x1 - x0);
-  const lane = { invivo: 80, exvivo: 150, car: 220, editing: 290 };
+  // corsie distanti 80: il nome della corsia sta più vicino alla sua linea che alle etichette della corsia sopra
+  const lane = { invivo: 70, exvivo: 150, car: 230, editing: 310 };
   const nomiLane = { invivo: 'terapia genica in vivo', exvivo: 'terapia genica su cellule del paziente', car: 'cellule CAR-T', editing: 'editing del genoma' };
   const cls = { invivo: 'rm', exvivo: 'rk', car: 'rs', editing: 'ra' };
   for (const [k, y] of Object.entries(lane)) {
     s += `<path class="fq" d="M${x0} ${y}H${x1}"/>`;
-    s += testo(x0, y - 38, nomiLane[k], 'ts', 'start');
+    s += testo(x0, y - 30, nomiLane[k], 'tt', 'start');
   }
   const E = [
     ['invivo', 2003.79, 'Gendicine'], ['invivo', 2012.81, 'Glybera'], ['exvivo', 2016.4, 'Strimvelis'], ['car', 2017.66, 'Kymriah'], ['car', 2017.8, 'Yescarta'],
@@ -78,21 +82,34 @@ function rng(seme) {
     ['invivo', 2023.47, 'Elevidys'], ['invivo', 2023.49, 'Roctavian'], ['editing', 2023.87, 'Casgevy'], ['exvivo', 2023.93, 'Lyfgenia'], ['exvivo', 2024.21, 'Lenmeldy'], ['invivo', 2024.87, 'Kebilidi'],
   ];
   const cont = {};
-  for (const [k, a, n] of E) {
+  // posizione dell'etichetta: [su?, spostamento orizzontale, ancora]
+  const O = { Gendicine: [0, 0, 'middle'], Hemgenix: [1, -6, 'end'], Elevidys: [0, -4, 'end'], Roctavian: [1, 4, 'start'], Kebilidi: [0, 0, 'middle'], Zynteglo: [0, -6, 'end'], Skysona: [1, -6, 'end'], Lyfgenia: [0, 4, 'start'], Lenmeldy: [1, 6, 'end'] };
+  const punti = E.map(([k, a, n]) => {
     const i = cont[k] = (cont[k] ?? -1) + 1;
-    const y = lane[k];
-    // posizione dell'etichetta: [su?, spostamento orizzontale, ancora]
-    const O = { Hemgenix: [1, -6, 'end'], Elevidys: [0, -4, 'end'], Roctavian: [1, 4, 'start'], Kebilidi: [0, 0, 'middle'], Zynteglo: [0, -6, 'end'], Skysona: [1, -6, 'end'], Lyfgenia: [0, 4, 'start'], Lenmeldy: [1, 6, 'end'] };
     const [su0, dx, anc] = O[n] ?? [i % 2 === 0 ? 1 : 0, 0, 'middle'];
-    const su = !!su0;
-    s += `<circle class="${cls[k]}" cx="${f(X(a))}" cy="${y}" r="6"/>`;
-    s += `<path class="fa" d="M${f(X(a))} ${y + (su ? -6 : 6)}v${su ? -10 : 10}"/>`;
+    return { k, a, n, su: !!su0, dx, anc, dy: 0 };
+  });
+  // due approvazioni a pochi giorni o settimane nella stessa corsia: i pallini si sovrapporrebbero,
+  // quindi uno sale e l'altro scende di un raggio (quello con l'etichetta in alto sale)
+  for (const k of Object.keys(lane)) {
+    const c = punti.filter((p) => p.k === k).sort((p, q) => p.a - q.a);
+    for (let j = 1; j < c.length; j++) {
+      if (X(c[j].a) - X(c[j - 1].a) < 13 && !c[j - 1].dy) {
+        const [p, q] = c[j - 1].su ? [c[j - 1], c[j]] : [c[j], c[j - 1]];
+        p.dy = -6.5; q.dy = 6.5;
+      }
+    }
+  }
+  for (const { k, a, n, su, dx, anc, dy } of punti) {
+    const y = lane[k] + dy;
+    s += `<circle class="${cls[k]}" cx="${f(X(a))}" cy="${f(y)}" r="6"/>`;
+    s += `<path class="fa" d="M${f(X(a))} ${f(y + (su ? -6 : 6))}v${su ? -10 : 10}"/>`;
     s += testo(X(a) + dx, y + (su ? -20 : 28), n, 'ts', anc);
   }
   for (const a of [2004, 2008, 2012, 2016, 2020, 2024]) {
-    s += `<path class="fq2" d="M${f(X(a))} 328v6"/>` + testo(X(a), 350, String(a), 'ts');
+    s += `<path class="fq2" d="M${f(X(a))} 340v6"/>` + testo(X(a), 362, String(a), 'ts');
   }
-  s += `<path class="fq2" d="M${x0} 328H${x1}"/>`;
+  s += `<path class="fq2" d="M${x0} 340H${x1}"/>`;
   salva('13-cronologia', s);
 }
 

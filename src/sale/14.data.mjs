@@ -8,7 +8,7 @@ export default {
     parole: ['codice a barre cellulare', 'identificatore molecolare unico', 'doppietto', 'riduzione della dimensionalità', 't-SNE', 'pseudotempo'],
     ereditaTitolo: 'Che cosa esce da questa sala',
     eredita:
-      '<p>Nel 2026 si contano le molecole di RNA di milioni di cellule in un solo esperimento, se ne conosce spesso la posizione nel tessuto e si sa che cosa succede quando si spegne ciascun gene. Mancano una definizione condivisa di tipo cellulare, una statistica che non usi due volte gli stessi dati e mappe che non ingannino. Con tanti dati in mano, la domanda diventa se un modello possa imparare dalle cellule abbastanza da prevederne il comportamento: è la «cellula virtuale» della {s:17|sala XVII}.</p>',
+      '<p>Nel 2026 si contano le molecole di RNA di milioni di cellule in un solo esperimento, se ne conosce spesso la posizione nel tessuto e si sa che cosa succede quando si spegne ciascun gene. Mancano una definizione condivisa di tipo cellulare, una statistica che non usi due volte gli stessi dati e mappe che non ingannino. Con tanti dati in mano, la domanda diventa se un modello possa imparare dalle cellule abbastanza da prevederne il comportamento: è la «cellula virtuale» della {s:17#cellula-virtuale|sala XVII}.</p>',
   },
 
   eventi: [

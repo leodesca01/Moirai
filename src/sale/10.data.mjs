@@ -8,7 +8,7 @@ export default {
     parole: ['microarray', 'mappa di calore', 'tasso di false scoperte', 'Bayes empirico', 'validazione incrociata', 'proteoma'],
     ereditaTitolo: 'Che cosa esce da questa sala',
     eredita:
-      '<p>Un modo di misurare tutto insieme e un modo di non ingannarsi quando lo si fa: il tasso di false scoperte, le varianze moderate, la validazione fatta per intero, i dati depositati e il codice libero. Il vetrino però misura solo ciò che è già stato stampato sopra, e confronta intensità di luce, non molecole contate. Quando il sequenziamento diventerà abbastanza economico da leggere direttamente ogni RNA, i microarray cederanno il posto ai conteggi, con una statistica propria ({s:11|sala XI}). Resta da capire perché tante firme molecolari promettenti non abbiano retto alla prova dei pazienti ({s:16#potti|sala XVI}).</p>',
+      '<p>Un modo di misurare tutto insieme e un modo di non ingannarsi quando lo si fa: il tasso di false scoperte, le varianze moderate, la validazione fatta per intero, i dati depositati e il codice libero. Il vetrino però misura solo ciò che è già stato stampato sopra, e confronta intensità di luce, non molecole contate. Quando il sequenziamento diventerà abbastanza economico da leggere direttamente ogni RNA, i microarray cederanno il posto ai conteggi, con una statistica propria ({s:11#conteggi|sala XI}). Resta da capire perché tante firme molecolari promettenti non abbiano retto alla prova dei pazienti ({s:16#potti|sala XVI}).</p>',
   },
 
   eventi: [

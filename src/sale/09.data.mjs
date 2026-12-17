@@ -8,7 +8,7 @@ export default {
     parole: ['copertura', 'sequenziamento shotgun', 'punteggio phred', 'contig', 'letture appaiate', 'modello di Markov nascosto'],
     ereditaTitolo: 'Che cosa esce da questa sala',
     eredita:
-      '<p>Nel 2004 c’è un testo di quasi tre miliardi di lettere, quasi senza errori, e una lista provvisoria di poco più di ventimila geni. Si sa dove stanno, non che cosa facciano, né quando e dove si accendano. Il passo successivo è misurare migliaia di geni alla volta nello stesso esperimento, e la statistica dovrà imparare a fare migliaia di test insieme: è la {s:10#molti-test|sala X}. Intanto il costo di un genoma, che qui si conta in centinaia di milioni di dollari, sta per crollare ({s:11|sala XI}).</p>',
+      '<p>Nel 2004 c’è un testo di quasi tre miliardi di lettere, quasi senza errori, e una lista provvisoria di poco più di ventimila geni. Si sa dove stanno, non che cosa facciano, né quando e dove si accendano. Il passo successivo è misurare migliaia di geni alla volta nello stesso esperimento, e la statistica dovrà imparare a fare migliaia di test insieme: è la {s:10#molti-test|sala X}. Intanto il costo di un genoma, che qui si conta in centinaia di milioni di dollari, sta per crollare ({s:11#costo|sala XI}).</p>',
   },
 
   eventi: [
