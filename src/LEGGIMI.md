@@ -151,7 +151,7 @@ La cassetta degli attrezzi (`src/js/moire.js`):
 - elementi: `h(tag, attributi, …figli)`, `s(tag, attributi, …figli)` per SVG; attributi speciali `class`, `text`, `html`, `style: {}`, `on: { click }`
 - numeri: `num(x, cifre)` all’italiana, `sci(x)` per `3,2 × 10⁻⁸`
 - caso: `rng(seme)` restituisce un generatore ripetibile `r()`; `normale(r)`, `poisson(r, λ)`, `binomiale(r, n, p)`
-- comandi: `cursore({etichetta, min, max, passo, valore, formato, su})`, `scelta({etichetta, opzioni: [{v, t}], valore, su})`, `bottone(testo, su, {pieno})`, `campo({etichetta, valore, su, righe})`, `menu({…})`; tutti restituiscono `{ el, valore }`
+- comandi: `cursore({etichetta, min, max, passo, valore, formato, su})`, `scelta({etichetta, opzioni: [{v, t}], valore, su})`, `bottone(testo, su, {pieno})`, `campo({etichetta, valore, su, righe})`, `menu({…})`; restituiscono `{ el, valore }`, tranne `bottone`, che restituisce direttamente l’elemento. `M.grafico` ha domini fissi: per cambiarli si ricostruisce il grafico
 - impaginazione: `due(palco, pannello, {pari})`, `palco(…)`, `pannello(…)`, `letture([{id, etichetta}])` con `.imposta(id, testo)`, `nota(html)`
 - disegno: `tela(w, h)` restituisce `{canvas, ctx}` già pronto per gli schermi ad alta densità; `grafico({x: {dom, log, etichetta, tacche, fmt}, y: {…}, titolo})` restituisce `{svg, X, Y, g, linea(punti, attributi)}`; `tacche(a, b, n)`
 - `anima(el, passo)` restituisce `{via(), ferma()}`: gira solo mentre la vetrina è in vista

@@ -8,7 +8,7 @@ export default {
     parole: ['esiti potenziali', 'grafo causale', 'meta-analisi', 'valore predittivo positivo', 'sperimentazione a piattaforma', 'intervallo credibile'],
     ereditaTitolo: 'Che cosa esce da questa sala',
     eredita:
-      '<p>Un modo di dire che cosa sia una causa, metodi per stimarla con o senza sorteggio, l’abitudine di registrare prima e pubblicare tutto, e la prova del 2020 che una sperimentazione grande e semplice può rispondere in tre mesi. Restano aperte due cose. Le soglie di significatività non sono scomparse, e premiano ancora i risultati che le superano. E i modelli che predicono senza spiegare entrano negli ospedali e nei laboratori più in fretta delle regole per valutarli: come usare le loro predizioni senza ingannarsi è una domanda della {s:17|sala XVII}.</p>',
+      '<p>Un modo di dire che cosa sia una causa, metodi per stimarla con o senza sorteggio, l’abitudine di registrare prima e pubblicare tutto, e la prova del 2020 che una sperimentazione grande e semplice può rispondere in tre mesi. Restano aperte due cose. Le soglie di significatività non sono scomparse, e premiano ancora i risultati che le superano. E i modelli che predicono senza spiegare entrano negli ospedali e nei laboratori più in fretta delle regole per valutarli: come usare le loro predizioni senza ingannarsi è una domanda della {s:17#statistica-oggi|sala XVII}.</p>',
   },
 
   eventi: [
