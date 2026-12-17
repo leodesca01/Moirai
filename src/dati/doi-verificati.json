@@ -1,4 +1,36 @@
 {
+ "10.1007/s00144-009-0036-8": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "weldon s dice automated 2009 labby z",
+  "registro": "Crossref",
+  "titolo": "Weldon’s dice, Automated",
+  "anni": [
+   2009,
+   2009,
+   2009,
+   2009
+  ],
+  "rivista": "CHANCE",
+  "vol": "22",
+  "pagine": "6-13"
+ },
+ "10.1007/s11948-012-9415-2": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "karl pearson and eugenics personal opinions and scientific rigor 2013 delzell d a p poliak c d",
+  "registro": "Crossref",
+  "titolo": "Karl Pearson and Eugenics: Personal Opinions and Scientific Rigor",
+  "anni": [
+   2013,
+   2012,
+   2012,
+   2012
+  ],
+  "rivista": "Science and Engineering Ethics",
+  "vol": "19",
+  "pagine": "1057-1070"
+ },
  "10.1016/0003-9861(56)90185-0": {
   "ok": true,
   "data": "2026-12-16",
@@ -44,6 +76,38 @@
   "vol": "233",
   "pagine": "163-170"
  },
+ "10.1017/s0021859600003592": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "studies in crop variation ii the manurial response of different potato varieties 1923 fisher r a mackenzie w a",
+  "registro": "Crossref",
+  "titolo": "Studies in crop variation. II. The manurial response of different potato varieties",
+  "anni": [
+   1923,
+   2009,
+   1923,
+   1923
+  ],
+  "rivista": "The Journal of Agricultural Science",
+  "vol": "13",
+  "pagine": "311-320"
+ },
+ "10.1017/s0080456800012163": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "the correlation between relatives on the supposition of mendelian inheritance 1918 fisher r a",
+  "registro": "Crossref",
+  "titolo": "XV.—The Correlation between Relatives on the Supposition of Mendelian Inheritance.",
+  "anni": [
+   1919,
+   2012,
+   1919,
+   1919
+  ],
+  "rivista": "Transactions of the Royal Society of Edinburgh",
+  "vol": "52",
+  "pagine": "399-433"
+ },
  "10.1021/ed076p378": {
   "ok": true,
   "data": "2026-12-16",
@@ -59,6 +123,21 @@
   "rivista": "Journal of Chemical Education",
   "vol": "76",
   "pagine": "378"
+ },
+ "10.1038/015492a0": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "typical laws of heredity 1877 galton f",
+  "registro": "Crossref",
+  "titolo": "Typical Laws of Heredity\n              1",
+  "anni": [
+   1877,
+   1877,
+   1877
+  ],
+  "rivista": "Nature",
+  "vol": "15",
+  "pagine": "492-495"
  },
  "10.1038/171737a0": {
   "ok": true,
@@ -215,6 +294,22 @@
   "vol": "616",
   "pagine": "657-660"
  },
+ "10.1038/s41437-020-00394-6": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "the outstanding scientist r a fisher his views on eugenics and race 2021 bodmer w bailey r a charlesworth b eyre walker a farewell v mead a senn s",
+  "registro": "Crossref",
+  "titolo": "The outstanding scientist, R.A. Fisher: his views on eugenics and race",
+  "anni": [
+   2021,
+   2021,
+   2021,
+   2021
+  ],
+  "rivista": "Heredity",
+  "vol": "126",
+  "pagine": "565-576"
+ },
  "10.1073/pnas.37.4.205": {
   "ok": true,
   "data": "2026-12-16",
@@ -327,6 +422,175 @@
   "vol": "76",
   "pagine": "200-203"
  },
+ "10.1080/00033793600200111": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "has mendel s work been rediscovered 1936 fisher r a",
+  "registro": "Crossref",
+  "titolo": "Has Mendel's work been rediscovered?",
+  "anni": [
+   1936,
+   1936,
+   1936
+  ],
+  "rivista": "Annals of Science",
+  "vol": "1",
+  "pagine": "115-137"
+ },
+ "10.1080/01621459.1993.10476404": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "the fisher neyman pearson theories of testing hypotheses one theory or two 1993 lehmann e l",
+  "registro": "Crossref",
+  "titolo": "The Fisher, Neyman-Pearson Theories of Testing Hypotheses: One Theory or Two?",
+  "anni": [
+   1993,
+   2012,
+   1993,
+   1993
+  ],
+  "rivista": "Journal of the American Statistical Association",
+  "vol": "88",
+  "pagine": "1242-1249"
+ },
+ "10.1080/14786440009463897": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "on the criterion that a given system of deviations from the probable in the case of a correlated system of variables is such that it can be reasonably supposed to have arisen from random sampling 1900",
+  "registro": "Crossref",
+  "titolo": "X.\n                    <i>On the criterion that a given system of deviations from the probable in the case of a correlated system of variables is such that it can be reasonably supposed to have arisen from random sampling</i>",
+  "anni": [
+   1900,
+   2009,
+   1900,
+   1900
+  ],
+  "rivista": "The London, Edinburgh, and Dublin Philosophical Magazine and Journal of Science",
+  "vol": "50",
+  "pagine": "157-175"
+ },
+ "10.1093/biomet/1.2.228": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "mendel s laws of alternative inheritance in peas 1902 weldon w f r",
+  "registro": "Crossref",
+  "titolo": "MENDEL'S LAWS OF ALTERNATIVE INHERITANCE IN PEAS",
+  "anni": [
+   1902,
+   1902,
+   1902
+  ],
+  "rivista": "Biometrika",
+  "vol": "1",
+  "pagine": "228-233"
+ },
+ "10.1093/genetics/16.2.97": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "evolution in mendelian populations 1931 wright s",
+  "registro": "Crossref",
+  "titolo": "EVOLUTION IN MENDELIAN POPULATIONS",
+  "anni": [
+   1931,
+   1931,
+   1931,
+   1931
+  ],
+  "rivista": "Genetics",
+  "vol": "16",
+  "pagine": "97-159"
+ },
+ "10.1098/rsbm.1963.0006": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "ronald aylmer fisher 1890 1962 1963 yates f mather k",
+  "registro": "Crossref",
+  "titolo": "Ronald Aylmer Fisher, 1890-1962",
+  "anni": [
+   1963,
+   1963,
+   1963,
+   1963
+  ],
+  "rivista": "Biographical Memoirs of Fellows of the Royal Society",
+  "vol": "9",
+  "pagine": "91-129"
+ },
+ "10.1098/rsnr.1976.0005": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "a note on the background to and refereeing of r a fisher s 1918 paper on the correlation between relatives on the supposition of mendelian inheritance 1976 norton b pearson e s",
+  "registro": "Crossref",
+  "titolo": "A note on the background to, and refereeing of, R. A. Fisher’s 1918 paper ‘On the correlation between relatives on the supposition of Mendelian inheritance’",
+  "anni": [
+   1976,
+   1976,
+   1976
+  ],
+  "rivista": "Notes and Records of the Royal Society of London",
+  "vol": "31",
+  "pagine": "151-162"
+ },
+ "10.1098/rspl.1888.0082": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "co relations and their measurement chiefly from anthropometric data 1888 galton f",
+  "registro": "Crossref",
+  "titolo": "I. Co-relations and their measurement, chiefly from anthropometric data",
+  "anni": [
+   1889,
+   1889,
+   1889
+  ],
+  "rivista": "Proceedings of the Royal Society of London",
+  "vol": "45",
+  "pagine": "135-145"
+ },
+ "10.1098/rsta.1922.0009": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "on the mathematical foundations of theoretical statistics 1922 fisher r a",
+  "registro": "Crossref",
+  "titolo": "On the mathematical foundations of theoretical statistics",
+  "anni": [
+   1922,
+   1922,
+   1922
+  ],
+  "rivista": "Philosophical Transactions of the Royal Society of London. Series A, Containing Papers of a Mathematical or Physical Character",
+  "vol": "222",
+  "pagine": "309-368"
+ },
+ "10.1098/rsta.1933.0009": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "on the problem of the most efficient tests of statistical hypotheses 1933 neyman j pearson e s",
+  "registro": "Crossref",
+  "titolo": "IX. On the problem of the most efficient tests of statistical hypotheses",
+  "anni": [
+   1933,
+   1933,
+   1933
+  ],
+  "rivista": "Philosophical Transactions of the Royal Society of London. Series A, Containing Papers of a Mathematical or Physical Character",
+  "vol": "231",
+  "pagine": "289-337"
+ },
+ "10.1098/rsta.1937.0005": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "outline of a theory of statistical estimation based on the classical theory of probability 1937 neyman j",
+  "registro": "Crossref",
+  "titolo": "Outline of a Theory of Statistical Estimation Based on the Classical Theory of Probability",
+  "anni": [
+   1937,
+   1937,
+   1937
+  ],
+  "rivista": "Philosophical Transactions of the Royal Society of London. Series A, Mathematical and Physical Sciences",
+  "vol": "236",
+  "pagine": "333-380"
+ },
  "10.1107/s0365110x52000228": {
   "ok": true,
   "data": "2026-12-16",
@@ -371,5 +635,158 @@
   "rivista": "Acta Crystallographica",
   "vol": "6",
   "pagine": "673-677"
+ },
+ "10.1111/j.1469-1809.1925.tb02037.x": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "the problem of alien immigration into great britain illustrated by an examination of russian and polish jewish children 1925 pearson k moul m",
+  "registro": "Crossref",
+  "titolo": "THE PROBLEM OF ALIEN IMMIGRATION INTO GREAT BRITAIN, ILLUSTRATED BY AN EXAMINATION OF RUSSIAN AND POLISH JEWISH CHILDREN",
+  "anni": [
+   1925,
+   2012,
+   1925,
+   1925
+  ],
+  "rivista": "Annals of Eugenics",
+  "vol": "1",
+  "pagine": "5-54"
+ },
+ "10.1111/j.1469-8137.1902.tb06590.x": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "mendel s laws and their probable relations to intra racial heredity 1902 yule g u",
+  "registro": "Crossref",
+  "titolo": "MENDEL'S LAWS AND THEIR PROBABLE RELATIONS TO INTRA‐RACIAL HEREDITY.",
+  "anni": [
+   1902,
+   2006,
+   1902,
+   1902
+  ],
+  "rivista": "New Phytologist",
+  "vol": "1",
+  "pagine": "193-207"
+ },
+ "10.1146/annurev-genom-090314-024930": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "eugenics and involuntary sterilization 1907 2015 2015 reilly p r",
+  "registro": "Crossref",
+  "titolo": "Eugenics and Involuntary Sterilization: 1907–2015",
+  "anni": [
+   2015,
+   2015,
+   2015
+  ],
+  "rivista": "Annual Review of Genomics and Human Genetics",
+  "vol": "16",
+  "pagine": "351-368"
+ },
+ "10.1214/08-sts256": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "karl pearson s theoretical errors and the advances they inspired 2008 stigler s m",
+  "registro": "Crossref",
+  "titolo": "Karl Pearson’s Theoretical Errors and the Advances They Inspired",
+  "anni": [
+   2008,
+   2008,
+   2008
+  ],
+  "rivista": "Statistical Science",
+  "vol": "23",
+  "pagine": "261-271"
+ },
+ "10.1214/10-sts342": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "a statistical model to explain the mendel fisher controversy 2010 pires a m branco j a",
+  "registro": "Crossref",
+  "titolo": "A Statistical Model to Explain the Mendel–Fisher Controversy",
+  "anni": [
+   2010,
+   2010,
+   2010
+  ],
+  "rivista": "Statistical Science",
+  "vol": "25",
+  "pagine": "545-565"
+ },
+ "10.1214/ss/1030037906": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "r a fisher and the making of maximum likelihood 1912 1922 1997 aldrich j",
+  "registro": "Crossref",
+  "titolo": "R.A. Fisher and the making of maximum likelihood 1912-1922",
+  "anni": [
+   1997,
+   1997,
+   1997
+  ],
+  "rivista": "Statistical Science",
+  "vol": "12",
+  "pagine": "162-176"
+ },
+ "10.1214/ss/1177013437": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "guinness gosset fisher and small samples 1987 box j f",
+  "registro": "Crossref",
+  "titolo": "Guinness, Gosset, Fisher, and Small Samples",
+  "anni": [
+   1987,
+   1987,
+   1987
+  ],
+  "rivista": "Statistical Science",
+  "vol": "2",
+  "pagine": "45-52"
+ },
+ "10.1534/genetics.118.301594": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "from r a fisher s 1918 paper to gwas a century later 2019 visscher p m goddard m e",
+  "registro": "Crossref",
+  "titolo": "From R.A. Fisher’s 1918 Paper to GWAS a Century Later",
+  "anni": [
+   2019,
+   2019,
+   2019,
+   2019
+  ],
+  "rivista": "Genetics",
+  "vol": "211",
+  "pagine": "1125-1130"
+ },
+ "10.2307/2331554": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "the probable error of a mean 1908 student",
+  "registro": "Crossref",
+  "titolo": "The Probable Error of a Mean",
+  "anni": [
+   1908,
+   1908,
+   1908
+  ],
+  "rivista": "Biometrika",
+  "vol": "6",
+  "pagine": "1"
+ },
+ "10.2307/2841583": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "regression towards mediocrity in hereditary stature 1886 galton f",
+  "registro": "Crossref",
+  "titolo": "Regression Towards Mediocrity in Hereditary Stature.",
+  "anni": [
+   1886,
+   1886,
+   1886
+  ],
+  "rivista": "The Journal of the Anthropological Institute of Great Britain and Ireland",
+  "vol": "15",
+  "pagine": "246"
  }
 }

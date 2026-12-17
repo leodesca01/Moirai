@@ -1,0 +1,257 @@
+<parte id="somiglianza" titolo="Una legge per la somiglianza" intro="I figli somigliano ai genitori, ma mai del tutto. Un cugino di Darwin prova a dire quanto, con un numero, e inventa due strumenti che finiranno in ogni laboratorio.">
+
+<stazione id="galton" quando="1869–1888" fili="mis" titolo="La regressione di Galton">
+<p>{p:galton|Francis Galton} e Charles Darwin hanno lo stesso nonno. Dopo l’<em>Origine delle specie</em> Galton si convince che anche le doti dell’uomo si ereditino, e nel 1869 lo sostiene in <em>Hereditary Genius</em>.[[kevles1985]] Gli manca una misura: quanto somiglia un figlio a suo padre?</p>
+
+<margine titolo="Quincunx">Galton chiama l’apparecchio <em>quincunx</em>, il nome latino della disposizione a cinque punti dei dadi: ogni chiodo sta a metà tra due chiodi della fila sopra.</margine>
+<p>Comincia dai piselli odorosi. Il 9 febbraio 1877, alla Royal Institution, mostra che i semi figli di semi grandi sono grandi, ma meno dei genitori, e i figli dei piccoli sono piccoli, ma meno.[[galton1877]] Per spiegare perché le misure dei viventi si dispongano a campana usa un apparecchio fatto costruire nel 1873: file di chiodi sfalsati tra cui cadono dei pallini. Ogni pallino devia a caso a ogni chiodo, e in fondo si accumula sempre la {g:distribuzione-normale|curva normale}.[[stigler1986]]</p>
+
+<p>Per l’uomo servono dati. Nel 1884 Galton offre premi a chi gli manda le misure della propria famiglia, e apre a Londra un laboratorio dove per tre pence chiunque si fa misurare.[[kevles1985]] Dalle schede ricava 205 coppie di genitori e i loro 928 figli adulti. Moltiplica per 1,08 le stature delle donne e confronta ogni figlio con la media dei due genitori, il «genitore medio».[[galton1886]]</p>
+
+<numeri>
+<numero v="205" u="coppie di genitori">Le famiglie delle schede.</numero>
+<numero v="928" u="figli adulti">Confrontati con i genitori.</numero>
+<numero v="1,08" u="fattore">Per le stature femminili.</numero>
+<numero v="2/3" u="pendenza">La quota dello scarto che passa ai figli.</numero>
+</numeri>
+
+<p>Il risultato è quello dei piselli. Se i genitori superano la media di tre pollici, i figli la superano in media di due. Galton lo annuncia nel settembre 1885 e lo pubblica l’anno dopo come «regressione verso la mediocrità».[[galton1886]] È la {g:regressione-verso-la-media|regressione verso la media}. Nessuna forza spinge la specie verso il centro: la legge vale anche a rovescio, e i genitori di figli molto alti sono in media meno alti dei figli. Succede ogni volta che due misure sono legate, ma non del tutto.</p>
+
+<p>Quel «non del tutto» diventa un numero nel dicembre 1888. Con la statura e l’avambraccio di 350 uomini, espressi ciascuno in unità della propria variabilità, Galton trova che un solo coefficiente, 0,8, lega le due misure. Lo chiama «co-relazione».[[galton1888]] La {g:correlazione|correlazione} dice quanto due cose vanno insieme senza dire perché.</p>
+
+<p>Galton vuole usare queste leggi per selezionare gli esseri umani: se ne parla <a href="#eugenetica">nell’ultima stazione</a>.</p>
+
+<esperti titolo="La normale bivariata dietro i due terzi">
+<p>Nella tabella di Galton le caselle di uguale frequenza stanno su ellissi concentriche: è la normale bivariata, come gli conferma il matematico J. Hamilton Dickson. Con medie \(\mu\), deviazioni standard \(\sigma\) e correlazione \(\rho\),</p>
+\[ \mathrm{E}[Y \mid X = x] = \mu_Y + \rho\,\frac{\sigma_Y}{\sigma_X}\,(x - \mu_X), \qquad \mathrm{Var}[Y \mid X = x] = \sigma_Y^2\,(1 - \rho^2). \]
+<p>Le rette di regressione sono due. Galton misura \(2/3\) per i figli sul genitore medio e \(1/3\) per il contrario: il prodotto è \(\rho^2 = 2/9\), cioè \(\rho \approx 0{,}47\), e il rapporto \(\sigma_X^2/\sigma_Y^2 = 1/2\), come deve essere per la media di due genitori. Torna anche la dispersione residua: 1,5 pollici di errore probabile contro 1,7, e \(1{,}5/1{,}7 = 0{,}88 = \sqrt{1-\rho^2}\). La regressione non richiede cause: basta \(|\rho| \lt 1\).[[galton1886]]</p>
+</esperti>
+
+<cue>Chiedete: i figli di genitori molto alti saranno in media più o meno alti di loro? E i genitori di un figlio molto alto? La risposta è la stessa nei due sensi, e toglie alla regressione ogni sapore di causa.</cue>
+</stazione>
+
+<stazione id="pearson" quando="1894–1901" fili="mis" titolo="Il chi quadrato di Pearson">
+<p>{p:pearson-karl|Karl Pearson} insegna matematica applicata allo University College di Londra. Il collega zoologo {p:weldon|Raphael Weldon} gli porta le misure di mille granchi di Napoli: una, la larghezza della fronte, non si dispone a campana. Nel 1894 Pearson la scompone in due curve normali, scegliendo i cinque parametri in modo che i momenti del modello coincidano con quelli dei dati. È il metodo dei momenti. Suoi sono anche il coefficiente di correlazione \(r\) e l’espressione «{g:deviazione-standard|deviazione standard}».[[stigler1986; porter2004]]</p>
+
+<p>Resta una domanda: quando una curva teorica si adatta ai dati? Weldon ha un caso concreto. Ha lanciato dodici dadi 26.306 volte, contando ogni volta i cinque e i sei, e il 2 febbraio 1894 ne scrive a Galton. Ne sono usciti 106.602; dadi perfetti ne darebbero in media 105.224.[[pearson1900; labby2009]]</p>
+
+<p>Nel 1900 Pearson propone un criterio. Per ogni classe prende la differenza tra osservato e atteso, la eleva al quadrato, la divide per l’atteso, e somma. Chiama la somma \(\chi^2\) e calcola con quale probabilità il caso ne darebbe una così grande. Per i dadi di Weldon ottiene 0,000016: una volta su 62.500.[[pearson1900]] I dadi sono sbilanciati. Una replica automatica del 2009 lo conferma, ma smentisce la spiegazione di Pearson, i puntini scavati.[[labby2009]]</p>
+
+<fig src="02-dadi" alt="Due grafici sovrapposti sui dadi di Weldon. In alto, per ogni numero di dadi con cinque o sei in un lancio di dodici (da zero a dieci o più), una barra con i lanci osservati e un trattino con i lanci attesi da dadi perfetti: i due profili quasi coincidono, con il massimo a quattro dadi. In basso gli scarti tra osservati e attesi divisi per la radice degli attesi: negativi fino a quattro dadi, positivi da cinque in su.">A occhio i conteggi seguono l’atteso, ma gli scarti hanno un andamento ordinato: pochi lanci con pochi cinque e sei, troppi con molti. Riunite le ultime classi, la somma vale 35,5 con 10 {g:gradi-di-liberta|gradi di libertà}; Pearson, con tredici classi e attesi arrotondati, pubblica 43,87.[[pearson1900]]</fig>
+
+<p>Il {g:chi-quadrato|chi quadrato} è uno dei primi test di uso generale, e quella probabilità è l’antenata del {g:valore-p|valore p}. Nel 1901 Pearson, Weldon e Galton fondano una rivista per lavori di questo genere, <em>Biometrika</em>.[[porter2004]]</p>
+
+<esperti titolo="Perché quella somma segue una legge nota, e dove Pearson sbaglia">
+<p>Con \(N\) osservazioni in \(k\) classi di probabilità \(p_i\) e attesi \(E_i = Np_i\),</p>
+\[ X^2 = \sum_{i=1}^{k} \frac{(O_i - E_i)^2}{E_i} \]
+<p>è una forma quadratica: per \(N\) grande il vettore \((O_i - E_i)/\sqrt{E_i}\) tende a una normale con covarianza \(I - \sqrt{p}\,\sqrt{p}^{\mathsf T}\), proiettore di rango \(k-1\), e \(X^2 \to \chi^2_{k-1}\). Pearson sbaglia un punto: se \(m\) parametri sono stimati dai dati conta ancora \(k-1\) gradi di libertà. Fisher mostra nel 1922 che sono \(k-1-m\), e la polemica dura anni.[[stigler2008]] Con la probabilità stimata dai dadi, 0,3377, Pearson ha \(\chi^2 = 17{,}78\) e \(P = 0{,}12\) con 12 gradi; con 11 è \(0{,}09\). Conta anche la coda sinistra: un \(\chi^2\) troppo piccolo segnala dati troppo docili, l’argomento di Fisher <a href="#mendel-fisher">su Mendel</a>.</p>
+</esperti>
+</stazione>
+
+</parte>
+
+<vetrina id="tavola" titolo="La tavola di Galton" dati="simulati">
+<p>Due vedute della stessa idea. Nella prima i pallini cadono tra i chiodi, a destra o a sinistra con la stessa probabilità. Nella seconda ci sono 928 figli estratti a caso con i parametri di Galton, in centimetri.</p>
+<widget nome="02-galton"></widget>
+<ul>
+<li><b>I chiodi</b>: nessun pallino sa dove andrà, ma la sagoma in fondo è sempre la stessa.</li>
+<li><b>Genitori e figli</b>: i punti grossi, medie dei figli colonna per colonna, stanno sulla retta di regressione, più piatta di quella tratteggiata.</li>
+<li><b>A rovescio</b>: predicendo i genitori dai figli compare una seconda retta, diversa.</li>
+<li><b>Che cosa si simula</b>: genitore medio normale (media 173,4 cm, deviazione standard 4,5); figlio pari alla media più due terzi dello scarto dei genitori, più un termine casuale (5,6 cm). Sono i valori del 1886.[[galton1886]]</li>
+</ul>
+</vetrina>
+
+<parte id="due-scuole" titolo="Due scuole, una varianza" intro="Nel 1900 ricompaiono le leggi di Mendel, e chi misura litiga con chi conta. La pace arriva diciotto anni dopo, insieme a una parola nuova.">
+
+<stazione id="disputa" quando="1900–1909" fili="mis mol" titolo="Biometristi contro mendeliani">
+<p>Nel 1900 tornano alla luce gli incroci di {p:mendel|Mendel} ({s:1#riscoperta|sala I}). In Inghilterra li difende {p:bateson|William Bateson}, zoologo di Cambridge, che dal 1894 sostiene l’importanza delle variazioni discontinue: caratteri netti, presenti o assenti.[[provine1971]] Weldon e Pearson vedono il contrario. Statura e peso variano con continuità e seguono le leggi di Galton; i «fattori» di Mendel sembrano loro un caso particolare, buono per i piselli.</p>
+
+<p>Nel 1902 Weldon esamina su <em>Biometrika</em> i dati di Mendel e contesta che i caratteri dei piselli siano così netti.[[weldon1902]] Bateson, che era stato suo allievo, risponde con un libro intero. La disputa diventa personale e dura fino alla morte di Weldon, il 13 aprile 1906, a quarantasei anni.[[provine1971; porter2004]]</p>
+
+<p>La via d’uscita è indicata subito. Nel 1902 {p:yule|Udny Yule}, allievo di Pearson, osserva che le due descrizioni non si escludono: un carattere che dipende da molti fattori mendeliani varia con continuità.[[yule1902]] Nessuno gli dà retta. Nel 1909 lo svedese Herman Nilsson-Ehle trova nel grano un colore del chicco governato da più fattori che si sommano.[[provine1971]] Manca chi faccia il conto fino in fondo.</p>
+</stazione>
+
+<stazione id="fisher1918" quando="1916–1918" fili="mis mol" titolo="La varianza">
+<p>{p:fisher|Ronald Fisher} ha ventisei anni e insegna matematica nelle scuole; l’esercito lo ha scartato per la vista.[[box1978]] Nel 1916 manda alla Royal Society un articolo che il conto lo fa per intero. Se la statura dipende da molti fattori mendeliani di piccolo effetto, quali correlazioni si devono trovare tra genitori e figli, tra fratelli, tra cugini? Escono i numeri dei biometristi. Le due scuole descrivono la stessa cosa.[[fisher1918]]</p>
+
+<p>Per fare il conto Fisher deve sommare cause diverse, e le deviazioni standard non si sommano. Si sommano i loro quadrati.</p>
+
+<citazione di="Ronald Fisher, 1918" fonte="fisher1918">È dunque opportuno, nell’analizzare le cause della variabilità, usare come misura della variabilità il quadrato della deviazione standard. Chiameremo questa quantità Varianza.</citazione>
+
+<p>Misurata così, la variabilità si divide in porzioni: i geni i cui effetti si sommano, la dominanza, l’ambiente. Dividere la {g:varianza|varianza} in parti di origine riconoscibile diventa il gesto di base della statistica, e la quota dei geni prenderà il nome di {g:ereditabilita|ereditabilità}.[[visscher2019]]</p>
+
+<nota tipo="dettaglio" titolo="Respinto dalla Royal Society? Non proprio">
+<p>I revisori erano Karl Pearson e il genetista Reginald Punnett, uno per scuola. Non ci fu una bocciatura formale: su loro raccomandazione il manoscritto fu ritirato, e uscì il 1º ottobre 1918 a Edimburgo, in parte a spese dell’autore.[[norton1976; yates1963]]</p>
+</nota>
+
+<esperti titolo="La scomposizione, per un locus e per molti">
+<p>Un locus, alleli di frequenza \(p\) e \(q\), accoppiamento casuale, valori genotipici \(+a,\ d,\ -a\). Con l’effetto medio di sostituzione \(\alpha = a + d\,(q-p)\),</p>
+\[ V_A = 2pq\,\alpha^2, \qquad V_D = (2pq\,d)^2. \]
+<p>\(V_A\) è la varianza spiegata dalla regressione del valore genotipico sul numero di alleli, la parte che un genitore trasmette; \(V_D\) è il residuo. Sommando sui loci e aggiungendo l’ambiente, \(V_P = V_A + V_D + V_E\) e</p>
+\[ \mathrm{Cov}(\text{genitore},\text{figlio}) = \tfrac12 V_A, \qquad \mathrm{Cov}(\text{fratelli}) = \tfrac12 V_A + \tfrac14 V_D. \]
+<p>La dominanza spiega perché i fratelli si somiglino più di genitori e figli. \(h^2 = V_A/V_P\) è l’ereditabilità in senso stretto. Lo stesso modello, con moltissimi loci di effetto minimo, regge oggi gli studi di associazione sul genoma ({s:12|sala XII}).[[fisher1918; visscher2019]]</p>
+</esperti>
+</stazione>
+
+</parte>
+
+<vetrina id="campana" titolo="Molti geni, una campana" dati="calcolati">
+<p>Il conto di Fisher in piccolo: un carattere che dipende da alcuni loci, più l’ambiente. Il disegno è calcolato, senza estrazioni: è la distribuzione esatta in una popolazione che si accoppia a caso.</p>
+<widget nome="02-poligenico"></widget>
+<ul>
+<li>Un locus, niente ambiente: tre classi, come in Mendel. Dieci loci: ventuno classi, e già una campana.</li>
+<li>L’ambiente spalma ogni classe sulle vicine: con pochi loci non si distinguono più.</li>
+<li>La correlazione attesa tra genitore e figlio è metà della quota additiva: mai più di 0,5.</li>
+<li>Con la dominanza i fratelli si somigliano più di quanto somiglino ai genitori.</li>
+</ul>
+</vetrina>
+
+<parte id="pochi-dati" titolo="Pochi dati, fatti bene" intro="Pearson lavora con migliaia di misure. Una birreria e una stazione agraria ne hanno poche decine, e ognuna costa una stagione.">
+
+<stazione id="student" quando="1899–1908" fili="mis" titolo="Il birraio che firma Student">
+<p>Nell’ottobre 1899 {p:gosset|William Sealy Gosset}, chimico di Oxford, entra come birraio alla Guinness di Dublino, che assume scienziati per trattare da problema sperimentale la scelta dell’orzo e del luppolo.[[box1987]] La statistica di Pearson non gli serve. Pearson ragiona su mille granchi; un birraio ha quattro lotti e deve decidere.</p>
+
+<margine titolo="Errore probabile">Fino agli anni Venti la variabilità si esprime in «errori probabili»: lo scarto superato una volta su due, pari a 0,6745 deviazioni standard. Galton dà così le sue dispersioni.</margine>
+<p>Il guaio dei campioni piccoli è questo. Per giudicare una media la si divide per la sua incertezza, ricavata dalla deviazione standard dei dati. Con quattro misure la deviazione standard è stimata male, spesso per difetto, e il rapporto esce grande più spesso di quanto dica la curva normale.</p>
+
+<p>Nel 1908, dopo due trimestri nel laboratorio di Pearson, Gosset pubblica su <em>Biometrika</em> «L’errore probabile di una media». Ricava la distribuzione giusta in parte per congettura, poi la prova a mano: scrive su 3.000 cartoncini statura e dito medio di altrettanti detenuti, mescola, forma 750 campioni di quattro. L’istogramma segue la sua curva.[[student1908]]</p>
+
+<p>Firma «Student»: il contratto con la Guinness gli vieta di pubblicare con il proprio nome.[[box1987]] È la {g:t-di-student|t di Student}. La lettera \(t\) è di Fisher, che nel 1912, ancora studente, manda a Gosset una dimostrazione rigorosa.[[box1987]]</p>
+</stazione>
+
+<stazione id="verosimiglianza" quando="1912–1922" fili="mis" titolo="La verosimiglianza">
+<p>Passare dai dati a una legge è il problema della stima. Pearson usa i momenti. Fisher abbozza un altro criterio nel 1912, e nel 1922 gli dà nome e teoria in sessanta pagine, «Sui fondamenti matematici della statistica teorica».[[fisher1922; aldrich1997]]</p>
+
+<p>L’idea è rovesciare lo sguardo. Dato un modello, la probabilità dice quanto sono attesi certi dati. Osservati i dati, la stessa formula letta come funzione dei parametri dice quanto ciascun valore li rende plausibili. Fisher la chiama {g:verosimiglianza|verosimiglianza} e la tiene distinta dalla probabilità. La stima migliore è il valore che la rende massima.</p>
+
+<p>Nell’articolo compaiono parole che si usano ancora: parametro, statistica, stima consistente, efficiente, sufficiente. E si mostra che il metodo dei momenti spreca informazione, salvo quando i dati sono quasi normali.[[fisher1922; stigler2008]] Pearson ha sessantacinque anni. I rapporti tra i due, già freddi, non si riprenderanno.</p>
+
+<esperti titolo="Punteggio, informazione e il limite di Cramér–Rao">
+<p>Per un campione indipendente da \(f(x;\theta)\), con \(\ell(\theta) = \sum_i \log f(x_i;\theta)\), il punteggio \(U = \partial\ell/\partial\theta\) ha media nulla e varianza</p>
+\[ I_n(\theta) = \mathrm{E}\!\left[\left(\frac{\partial \ell}{\partial\theta}\right)^{2}\right] = -\,\mathrm{E}\!\left[\frac{\partial^2 \ell}{\partial\theta^2}\right] = n\,I_1(\theta), \]
+<p>l’informazione di Fisher. Sotto condizioni di regolarità lo stimatore di massima verosimiglianza è consistente e</p>
+\[ \sqrt{n}\,(\hat\theta - \theta) \;\xrightarrow{d}\; \mathcal N\!\left(0,\ I_1(\theta)^{-1}\right). \]
+<p>Nessuno stimatore non distorto \(T\) fa meglio: \(\mathrm{Var}(T) \ge 1/I_n(\theta)\), per Cauchy–Schwarz applicata a \(\mathrm{Cov}(T,U) = 1\). È il limite che Rao e Cramér dimostrano negli anni Quaranta. Fisher nel 1922 ha già l’efficienza e la sufficienza, che oggi si scrive \(f(x;\theta) = g(T(x);\theta)\,h(x)\). Per la miscela di due normali di Pearson non c’è statistica sufficiente di dimensione fissa, e il massimo si trova solo per iterazione.[[fisher1922; aldrich1997]]</p>
+</esperti>
+</stazione>
+
+<stazione id="rothamsted" quando="1919–1925" fili="mis" titolo="Rothamsted e l’uno su venti">
+<p>A Harpenden, a nord di Londra, la stazione agraria di Rothamsted coltiva dal 1843 lo stesso campo di grano con concimi diversi, striscia per striscia. Nel 1919 il direttore cerca qualcuno che cavi qualcosa da decenni di registri. Fisher accetta, e rifiuta un posto da Pearson.[[box1978; yates1963]]</p>
+
+<p>Resta quattordici anni. Passa presto agli esperimenti nuovi, e ritrova moltiplicato il problema del birraio: varietà, concimi, parcelle mai uguali. Nel 1923, con l’assistente {p:mackenzie|Winifred Mackenzie}, scompone in una tabella la varianza delle rese di una prova sulle patate: tanto per le varietà, tanto per i concimi, tanto per ciò che resta. Il confronto tra ogni porzione e il resto dice se l’effetto c’è. È la prima {g:analisi-della-varianza|analisi della varianza}.[[fisher1923]]</p>
+
+<p>Nel 1925 raccoglie i suoi metodi in un manuale per chi fa ricerca, <em>Statistical Methods for Research Workers</em>: poche dimostrazioni, molti esempi, le tavole in fondo. Avrà quattordici edizioni.[[fisher1925; box1978]] Una frase è destinata a pesare.</p>
+
+<citazione di="Ronald Fisher, 1925" fonte="fisher1925">Il valore per cui P = 0,05, ossia 1 su 20, è 1,96, cioè quasi 2; è comodo prendere questo punto come limite per giudicare se una deviazione va considerata significativa oppure no.</citazione>
+
+<p>Una comodità, dunque. In un secolo è diventata una dogana per gli articoli scientifici: se ne occupa la {s:16|sala XVI}.</p>
+</stazione>
+
+<stazione id="randomizzazione" quando="1926–1935" fili="mis" titolo="Otto tazze di tè">
+<p>Un campo ha zone fertili e zone povere. Se le parcelle con il concime nuovo stanno tutte dalla parte buona, la resa migliore non prova niente. Dal 1926 Fisher propone di assegnare i trattamenti a sorte.[[fisher1935; box1978]] La {g:randomizzazione|randomizzazione} impedisce che un gradiente del terreno, o una preferenza di chi sperimenta, si confonda con il trattamento. E fornisce da sola la probabilità con cui leggere il risultato: se il trattamento non fa nulla, ogni assegnazione era ugualmente probabile, e basta contarle.</p>
+
+<p>Per ridurre il rumore Fisher sorteggia dentro blocchi omogenei; con il {g:quadrato-latino|quadrato latino} tiene a bada due gradienti insieme.</p>
+
+<fig src="02-blocchi" alt="Due griglie di cinque righe per cinque colonne, ciascuna casella con una lettera da A a E che indica un trattamento. A sinistra la disposizione sistematica: ogni colonna contiene sempre la stessa lettera, e una freccia in basso indica che la fertilità del terreno cresce da sinistra a destra. A destra un quadrato latino: ogni lettera compare una sola volta in ogni riga e in ogni colonna. Le caselle del trattamento A sono evidenziate in entrambe le griglie.">A sinistra il trattamento A sta tutto sul terreno peggiore. A destra ogni trattamento compare una volta per riga e per colonna, e il quadrato da usare si sceglie a sorte.[[fisher1935]]</fig>
+
+<p><em>The Design of Experiments</em>, del 1935, comincia con una signora che dice di riconoscere al gusto se nella tazza è stato versato prima il tè o il latte. Fisher prepara otto tazze, quattro per tipo, in ordine casuale. I modi di sceglierne quattro sono 70: tirando a indovinare le si indica tutte una volta su 70. Con tre giuste su quattro si sale a 17 su 70, troppo per escludere il caso.[[fisher1935]] «La signora tira a indovinare» è l’{g:ipotesi-nulla|ipotesi nulla}: un esperimento può smentirla, mai dimostrarla.</p>
+
+<nota tipo="merito" titolo="Tre nomi dietro tre sigle">
+<p>La signora è con ogni probabilità {p:bristol|Muriel Bristol}, studiosa di alghe a Rothamsted; secondo un testimone riconobbe tutte le tazze.[[salsburg2001; box1978]] «W. A. Mackenzie» è Winifred Mackenzie, «Student» è Gosset. In tutti e tre i casi il nome intero è arrivato tardi.</p>
+</nota>
+
+<cue>Rifate il conto con sei tazze, tre e tre: 20 modi, una probabilità su 20. Con dodici i modi sono 924 e ci si può permettere un errore: 37 casi su 924, il 4 per cento.</cue>
+</stazione>
+
+</parte>
+
+<vetrina id="campione-piccolo" titolo="Il campione piccolo di Student" dati="simulati">
+<p>Si estraggono molti campioni di \(n\) misure da una popolazione normale. Per ciascuno si divide la media per il suo errore stimato e si mette il risultato nell’istogramma. Si parte come Student: 750 campioni di quattro.</p>
+<widget nome="02-student"></widget>
+<ul>
+<li>Con quattro misure l’istogramma ha code che la normale (tratteggiata) non prevede e la \(t\) sì.</li>
+<li>Sotto, i primi cinquanta intervalli costruiti con la soglia 1,96: quelli colorati mancano la media vera. Dovrebbero essere uno su venti.</li>
+<li>Al crescere di \(n\) le due curve si avvicinano.</li>
+</ul>
+<esperti titolo="t, F e la distribuzione di randomizzazione">
+<p>Per \(x_1,\dots,x_n\) normali indipendenti, \(\bar x\) e \(s^2\) sono indipendenti, \((n-1)s^2/\sigma^2 \sim \chi^2_{n-1}\) e</p>
+\[ t = \frac{\bar x - \mu}{s/\sqrt{n}} \sim t_{n-1}, \qquad f_\nu(t) = \frac{\Gamma\!\left(\frac{\nu+1}{2}\right)}{\sqrt{\nu\pi}\;\Gamma\!\left(\frac{\nu}{2}\right)}\left(1 + \frac{t^2}{\nu}\right)^{-\frac{\nu+1}{2}} \]
+<p>è pivotale: non dipende da \(\sigma\). Con \(\nu = 3\), \(P(|t| \gt 1{,}96) = 0{,}145\) e la soglia al 5% è 3,18. Inoltre \(t_\nu^2 = F_{1,\nu}\): nell’analisi della varianza a una via l’identità</p>
+\[ \sum_{i,j}(y_{ij}-\bar y)^2 = \sum_i n_i(\bar y_i - \bar y)^2 + \sum_{i,j}(y_{ij}-\bar y_i)^2 \]
+<p>separa due forme quadratiche indipendenti sotto l’ipotesi nulla, e il rapporto tra le loro medie segue \(F_{k-1,\,N-k}\).</p>
+<p>La randomizzazione dà un fondamento senza normalità. Per il tè la statistica è ipergeometrica: \(P(X=4) = 1/\binom{8}{4} = 1/70\). Per quindici coppie di piante di Darwin, Fisher enumera i \(2^{15} = 32.768\) modi di dare un segno alle differenze: 1.726 danno una somma estrema almeno quanto l’osservata, il 5,27%, contro il 4,97% del test \(t\) (\(t = 2{,}148\), 14 gradi). Il \(t\) vale come approssimazione di questo conto.[[fisher1935]]</p>
+</esperti>
+</vetrina>
+
+<parte id="usi" titolo="Gli strumenti al lavoro" intro="Negli anni Trenta gli attrezzi ci sono tutti. Si discute su come usarli per decidere, e si rileggono con essi Mendel e Darwin. C’è chi vuole applicarli al governo delle nascite.">
+
+<stazione id="neyman-pearson" quando="1928–1937" fili="mis" titolo="Due modi di sbagliare">
+<p>Fisher guarda un’ipotesi alla volta e chiede quanto i dati la contraddicano. A {p:pearson-egon|Egon Pearson}, figlio di Karl, non basta: per scegliere un test bisogna dire contro che cosa si prova. Ci lavora dal 1928 con il matematico polacco {p:neyman|Jerzy Neyman}.[[lehmann1993]]</p>
+
+<p>Le ipotesi sono due, e due gli errori. Respingere l’ipotesi di partenza quando è vera: primo tipo. Non respingerla quando è vera l’altra: secondo tipo. Fissata la probabilità del primo, \(\alpha\), il test migliore rende minima quella del secondo, \(\beta\), cioè massima la {g:potenza|potenza} \(1-\beta\). Nel 1933 dimostrano qual è: quello che decide in base al rapporto tra le verosimiglianze.[[neyman1933]]</p>
+
+<fig src="02-errori" alt="Due curve a campana uguali affiancate lungo lo stesso asse: a sinistra la distribuzione della statistica se vale l’ipotesi nulla, a destra se vale l’alternativa. Una linea verticale segna la soglia di rifiuto. La piccola coda della curva di sinistra oltre la soglia è indicata come alfa, falso allarme o errore di primo tipo; la parte della curva di destra che resta prima della soglia è indicata come beta, effetto mancato o errore di secondo tipo; il resto della curva di destra è la potenza, uno meno beta.">Spostare la soglia scambia falsi allarmi con effetti mancati. Per ridurre entrambi bisogna misurare di più. Qui \(\alpha = 0{,}05\) e \(\beta = 0{,}12\).</fig>
+
+<p>Ne viene una regola che Fisher non aveva: chi sa quale differenza cerca e quali rischi accetta può calcolare prima quante osservazioni servono. Le sperimentazioni cliniche della {s:6|sala VI} si progettano così. Nel 1937 Neyman aggiunge gli {g:intervallo-di-confidenza|intervalli di confidenza}: una procedura che, ripetuta, racchiude il valore vero in una quota fissata dei casi.[[neyman1937]]</p>
+
+<fig src="02-strumenti" alt="Una linea del tempo verticale con dieci tappe dal 1886 al 1937. Per ciascuna: l’anno, lo strumento statistico, chi lo introduce e su quale problema. Nell’ordine: regressione verso la media, Galton, stature di genitori e figli; correlazione, Galton, statura e avambraccio; chi quadrato, Karl Pearson, dadi e granchi; test t, Student, orzo e luppolo alla Guinness; varianza e sue componenti, Fisher, la somiglianza tra parenti; massima verosimiglianza, Fisher; analisi della varianza, Fisher e Mackenzie, patate e concimi; randomizzazione, Fisher, parcelle e tazze di tè; errori di primo e secondo tipo, Neyman ed Egon Pearson; intervalli di confidenza, Neyman.">Dieci strumenti in cinquant’anni, ciascuno nato da un problema concreto.</fig>
+
+<nota tipo="contesa" titolo="Fisher contro Neyman">
+<p>La rottura arriva nel 1935, quando Neyman critica in pubblico l’analisi degli esperimenti agrari di Fisher, e non si ricompone. Per Fisher il valore p misura la forza della prova contro un’ipotesi in un singolo esperimento; «accettare» ipotesi e contare errori a lungo andare è collaudo industriale. Per Neyman un test è una regola di comportamento.[[lehmann1993; box1978]] Ciò che oggi si insegna, un valore p confrontato con una soglia fissata, combina le due teorie in un modo che nessuno dei due ha sottoscritto.[[lehmann1993]]</p>
+</nota>
+
+<esperti titolo="Il lemma di Neyman–Pearson">
+<p>Due ipotesi semplici con densità \(f_0\) e \(f_1\). Una regione critica \(C\) ha ampiezza \(\alpha = \int_C f_0\) e potenza \(\int_C f_1\). Tra le regioni di ampiezza \(\alpha\) ha potenza massima</p>
+\[ C^\ast = \left\{ x : \frac{f_1(x)}{f_0(x)} \gt k \right\}, \qquad k \text{ tale che } \int_{C^\ast} f_0 = \alpha. \]
+<p>Infatti per ogni altra \(C\), \(\int_{C^\ast} f_1 - \int_C f_1 = \int (\mathbf 1_{C^\ast} - \mathbf 1_C)(f_1 - k f_0) \ge 0\): i due fattori hanno ovunque lo stesso segno. Con rapporto di verosimiglianza monotono il test è uniformemente il più potente da un lato. Per la media di una normale con \(\sigma\) nota e scostamento \(\delta\),</p>
+\[ 1 - \beta = \Phi\!\left(\frac{\delta\sqrt{n}}{\sigma} - z_{1-\alpha}\right), \qquad n = \left(\frac{(z_{1-\alpha} + z_{1-\beta})\,\sigma}{\delta}\right)^{2}, \]
+<p>la formula della dimensione campionaria. Per ipotesi composte \(-2\log\) del rapporto generalizzato tende a un \(\chi^2\) (Wilks, 1938).[[neyman1933; lehmann1993]]</p>
+</esperti>
+</stazione>
+
+<stazione id="mendel-fisher" quando="1936" fili="mis mol" titolo="Troppo belli per essere veri">
+<p>Nel 1936 Fisher punta il chi quadrato sui {s:1#mendel|conteggi di Mendel}. Il test serve di solito a scoprire dati troppo lontani dalla teoria, ma si legge anche dall’altra parte: il caso produce sempre un po’ di scarto, e dati troppo vicini all’atteso sono altrettanto sospetti.</p>
+
+<p>Sommando tutti gli esperimenti ottiene 41,6 con 84 gradi di libertà, dove il caso farebbe attendere circa 84. Un accordo così buono capiterebbe, scrive, 7 volte su 100.000; il conto esatto dà 3 su 100.000.[[fisher1936; pires2010]]</p>
+
+<citazione di="Ronald Fisher, 1936" fonte="fisher1936">I dati della maggior parte degli esperimenti, se non di tutti, sono stati falsificati in modo da accordarsi strettamente con le attese di Mendel.</citazione>
+
+<p>Fisher ammira Mendel e non lo accusa: suppone un assistente «che sapeva troppo bene che cosa ci si aspettava».[[fisher1936]] L’articolo resta quasi ignorato fino al centenario degli esperimenti, negli anni Sessanta.[[pires2010]]</p>
+
+<nota tipo="contesa" titolo="Che cosa se ne pensa oggi">
+<p>Il conto regge: l’accordo è migliore di quanto il caso lasci attendere. Sulla spiegazione non c’è consenso. Un riesame del 2008 conferma il lato «troppo bello» dei dati ma non trova prove di frode.[[franklin2008]] Un modello del 2010 riproduce i numeri supponendo che Mendel abbia ripetuto alcuni esperimenti venuti male e riferito il migliore dei due: un vizio di selezione, senza malafede.[[pires2010]] L’accordo molto stretto lo aveva già notato Weldon nel 1902.[[weldon1902]]</p>
+</nota>
+</stazione>
+
+<stazione id="genetica-popolazioni" quando="1924–1932" fili="mis mol" titolo="L’evoluzione messa in conto">
+<p>Se i geni sono mendeliani e i caratteri seguono Galton, l’evoluzione si può calcolare. Dal 1924 {p:haldane|J. B. S. Haldane} calcola quante generazioni servono alla selezione per sostituire un gene con un altro, e applica il conto alle falene scure delle città industriali.[[provine1971]] Fisher, nel 1930, pubblica <em>The Genetical Theory of Natural Selection</em>: la selezione agisce su popolazioni grandi, un piccolo vantaggio alla volta, tanto più in fretta quanta più varianza genetica trova.[[fisher1930]]</p>
+
+<p>{p:wright|Sewall Wright} ha incrociato cavie consanguinee per dieci anni al Dipartimento dell’Agricoltura degli Stati Uniti. Ne ricava un’idea: nelle popolazioni piccole le frequenze dei geni cambiano anche senza selezione, perché ogni generazione è un campione casuale della precedente. È la {g:deriva-genetica|deriva genetica}, al centro del suo articolo del 1931.[[wright1931]]</p>
+
+<p>Fisher e Wright litigheranno per il resto della vita su quanto conti la deriva.[[provine1971]] Ma parlano la stessa lingua: frequenze, varianze, campionamento. Darwin e Mendel diventano una sola teoria, con equazioni. La {s:12|sala XII} riparte da qui.</p>
+
+<esperti titolo="La deriva nel modello di Wright–Fisher">
+<p>\(N\) individui diploidi, generazioni separate, accoppiamento casuale. Se l’allele ha frequenza \(p_t\),</p>
+\[ 2N\,p_{t+1} \sim \mathrm{Bin}(2N,\ p_t), \qquad \mathrm{E}[p_{t+1}\mid p_t] = p_t, \qquad \mathrm{Var}[p_{t+1}\mid p_t] = \frac{p_t(1-p_t)}{2N}. \]
+<p>La frequenza è una martingala: in media sta ferma, ma oscilla finché l’allele si fissa o si perde. Un allele neutro si fissa con probabilità pari alla sua frequenza, \(1/2N\) per una mutazione nuova. L’eterozigosi \(H_t = 2p_t(1-p_t)\) decade come</p>
+\[ \mathrm{E}[H_t] = H_0\left(1 - \frac{1}{2N}\right)^{t} \approx H_0\,e^{-t/2N}, \]
+<p>e \(F_t = 1 - (1-1/2N)^t\) è il coefficiente di consanguineità di Wright. La deriva domina quando \(N\) è piccolo, la selezione di coefficiente \(s\) quando \(Ns \gg 1\). Per \(N\) grande il processo tende a una diffusione: è la strada di Kimura verso la teoria neutrale e, a ritroso nel tempo, verso il coalescente ({s:12|sala XII}).[[wright1931; fisher1930]]</p>
+</esperti>
+</stazione>
+
+<stazione id="eugenetica" quando="1883–2020" fili="mis" titolo="Il lato in ombra: l’eugenetica">
+<p>Quasi tutti i protagonisti di questa sala sono eugenisti. La parola è di Galton, che la conia nel 1883: migliorare la specie umana favorendo i figli dei «migliori» e scoraggiando quelli degli altri.[[kevles1985]] Alla morte, nel 1911, lascia allo University College i fondi per una cattedra di {g:eugenetica|eugenetica}. Il primo a occuparla è Karl Pearson. Il secondo, dal 1933, è Fisher.[[porter2004; yates1963]]</p>
+
+<nota tipo="ombra" titolo="Strumenti buoni, usati per questo">
+<p>Nel 1925 Pearson apre il primo numero dei suoi <em>Annals of Eugenics</em> con uno studio su seicento bambini ebrei di una scuola di Londra, figli di immigrati. Conclude che quella popolazione è «alquanto inferiore, fisicamente e mentalmente» a quella nativa, e ne trae argomenti contro l’immigrazione.[[pearson1925]] Le correlazioni sono calcolate con cura; il rigore manca nel passaggio dai conti alle conclusioni.[[delzell2013]]</p>
+<p>Fisher contribuisce nel 1911 a fondare la società eugenetica di Cambridge. Gli ultimi capitoli del suo libro del 1930 attribuiscono il declino delle civiltà alla scarsa fecondità delle classi alte. È favorevole alla sterilizzazione volontaria, non a quella obbligatoria, e siede nella commissione che nel 1934 la raccomanda. In Gran Bretagna la legge non passa.[[fisher1930; bodmer2021]]</p>
+</nota>
+
+<p>Altrove passa. L’Indiana approva nel 1907 la prima legge di sterilizzazione eugenetica. Il 2 maggio 1927 la Corte Suprema degli Stati Uniti dichiara legittima, otto voti a uno, la sterilizzazione forzata di {p:buck|Carrie Buck}, vent’anni, internata in Virginia. Il giudice Holmes scrive: «Tre generazioni di imbecilli sono sufficienti».[[buck1927]] Alla seconda guerra mondiale gli sterilizzati negli Stati Uniti sono circa 60.000. In Germania la legge del 14 luglio 1933 porta in meno di dieci anni ad almeno 400.000 sterilizzazioni.[[reilly2015; kevles1985]]</p>
+
+<nota tipo="oggi" titolo="I nomi sulle porte">
+<p>Nel giugno 2020 lo University College toglie i nomi di Galton e di Pearson da due aule e da un edificio; le società statistiche ritirano il nome di Fisher dal loro premio più noto, e il suo college di Cambridge decide di rimuovere la vetrata che lo ricorda.[[ucl2020; copss2020; bodmer2021]] C’è chi ricorda che Fisher respinse la coercizione, e chi che nel 1952 dissentiva ancora dalla dichiarazione dell’UNESCO sulla razza.[[bodmer2021]] I metodi funzionano allo stesso modo qualunque cosa pensasse chi li ha scritti. Conviene sapere lo stesso a che cosa dovevano servire.</p>
+</nota>
+</stazione>
+
+</parte>

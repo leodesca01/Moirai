@@ -136,7 +136,9 @@ const widgetDisponibili = new Set(
   esiste(path.join(SRC, 'widgets')) ? fs.readdirSync(path.join(SRC, 'widgets')).filter((f) => f.endsWith('.js')).map((f) => f.slice(0, -3)) : []
 );
 const libDi = (nome) => {
-  const t = leggi(path.join(SRC, 'widgets', nome + '.js'));
+  const f = path.join(SRC, 'widgets', nome + '.js');
+  if (!esiste(f)) return []; // la vetrina mancante è già segnalata tra gli avvisi
+  const t = leggi(f);
   const m = /^\/\/\s*@richiede\s+(.+)$/m.exec(t);
   return m ? m[1].trim().split(/[\s,]+/) : [];
 };

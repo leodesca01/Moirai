@@ -1,0 +1,237 @@
+<parte id="cifrario" titolo="Un cifrario da indovinare" intro="Quattro basi da una parte, venti amminoacidi dall’altra. Per sette anni il problema si affronta con carta e matita, da fisici e da crittografi. Le soluzioni proposte sono eleganti, e quasi tutte sbagliate.">
+
+<stazione id="gamow" quando="1954–1956" fili="calc mol" titolo="Venti cavità, venti amminoacidi">
+<p>La {s:4#nature|doppia elica} dice come il DNA si copia. Non dice come una fila di quattro {g:base-azotata|basi} possa ordinare la costruzione di una proteina, che è una fila di venti {g:amminoacido|amminoacidi} diversi. Il primo a trattare la questione come un problema di cifratura è un fisico. {p:gamow|George Gamow} ha spiegato il decadimento alfa dei nuclei ed è tra i sostenitori del Big Bang; di biochimica sa poco.</p>
+<p>Il 13 febbraio 1954 pubblica su <em>Nature</em> una nota di una colonna. Tra le basi dei due filamenti, osserva, si aprono cavità a forma di rombo, ciascuna delimitata da quattro basi. Contando i rombi diversi ne trova venti. Ogni cavità, propone, accoglie un amminoacido.[[gamow1954]]</p>
+<margine titolo="Il club della cravatta">Nel 1954 Gamow fonda l’RNA Tie Club: venti soci scelti, quanti gli amminoacidi, ciascuno con la sua cravatta. Il club non si riunisce mai, ma tra i soci circolano note mai pubblicate che pesano più di molti articoli.[[nlm-crick]]</margine>
+<p>L’idea non regge: le proteine non si fabbricano sul DNA, e il venti è una coincidenza. Ma la domanda è posta nella forma giusta, e ha una conseguenza che si può controllare. Nel codice di Gamow due rombi vicini hanno basi in comune. Le parole si sovrappongono, quindi non tutti gli amminoacidi possono stare accanto a tutti gli altri.</p>
+<p>Nel settembre 1956 {p:brenner|Sydney Brenner}, che da Johannesburg sta per trasferirsi a Cambridge, chiude la questione per tutti i codici di questo tipo. Prende le sequenze di proteine note e conta, per ogni amminoacido, quanti vicini diversi ha. Sono troppi: a un codice di terne sovrapposte servirebbero almeno 70 terne, e con quattro basi se ne scrivono 64.[[brenner1956]]</p>
+<esperti titolo="Venti per simmetria, settanta per conteggio">
+<p>Un rombo di Gamow è fissato da tre scelte: la coppia di basi al centro e le due basi ai vertici, sopra e sotto, su filamenti opposti. Le configurazioni sono \(4^3=64\). Gamow considera equivalenti i rombi che si ottengono l’uno dall’altro per ribaltamento: scambiando i due vertici, oppure voltando la coppia centrale, così che A·T diventa T·A. Il gruppo ha quattro elementi e il lemma di Burnside dà il numero delle classi:</p>
+\[ \frac{1}{4}\left(64+16+0+0\right)=20 \]
+<p>L’identità fissa tutte le 64 configurazioni; lo scambio dei vertici fissa le 16 che li hanno uguali; i due ribaltamenti della coppia non ne fissano nessuna, perché una base non è complementare a se stessa. Si arriva allo stesso numero contando 2 tipi di coppia per 10 scelte non ordinate dei vertici.[[gamow1954; nobel1968]]</p>
+<p>L’argomento di Brenner non dipende da come le 64 terne sono ripartite tra gli amminoacidi. Se terne consecutive condividono due basi, la terna \(XYZ\) può essere seguita solo dalle quattro terne \(YZ{\ast}\) e preceduta solo dalle quattro \({\ast}XY\). Un amminoacido che nelle sequenze note ha \(n_C\) vicini diversi dopo di sé e \(n_N\) prima deve quindi disporre di almeno</p>
+\[ t=\left\lceil \frac{\max(n_N,\,n_C)}{4}\right\rceil \]
+<p>terne. La lisina, con 17 vicini diversi dopo di sé, ne richiede 5; il triptofano, con 3, una sola. Sommando sulla tabella di Brenner si ottiene \(\sum t = 70 > 64\).[[brenner1956]] È il principio dei cassetti, e non lascia vie d’uscita.</p>
+</esperti>
+</stazione>
+
+<stazione id="insulina" quando="1951–1955" fili="mol" titolo="Una proteina ha una sequenza">
+<p>Che cosa deve specificare, esattamente, un codice? Negli anni Quaranta si sa che le proteine sono catene di amminoacidi. Non si sa se ogni proteina abbia un ordine preciso, uguale in tutte le sue molecole, o se sia una miscela di catene simili.</p>
+<p>{p:sanger|Frederick Sanger}, a Cambridge, sceglie l’insulina. Marca con un reagente l’amminoacido in testa alla catena, spezza la proteina in frammenti, li separa su carta e li identifica; poi ricostruisce l’ordine facendo combaciare i frammenti che si sovrappongono. Con il biochimico austriaco Hans Tuppy, a Cambridge per un anno, risolve la catena più lunga, di 30 amminoacidi.[[sanger1951]] Seguono l’altra catena, di 21, e nel 1955 i ponti che le uniscono.</p>
+<p>Il risultato è una sequenza unica di 51 amminoacidi. Le proteine, conclude Sanger, sono sostanze chimiche definite: in ogni posizione c’è un amminoacido e uno solo. E nell’ordine non c’è alcuna periodicità, nessuna regola che permetta di prevedere il successivo.[[sanger1958]] Quell’ordine deve dunque essere scritto da qualche parte, e l’unico posto plausibile sono i geni.</p>
+<p>Sanger confronta poi l’insulina bovina con quella di altre quattro specie. Una catena è identica in tutte; nell’altra cambiano tre amminoacidi vicini.[[sanger1958]] È un confronto tra sequenze fatto a occhio, su cinque righe. Nella {s:7#dayhoff|sala VII} diventerà un mestiere.</p>
+</stazione>
+
+<stazione id="ingram" quando="1956–1957" fili="mol" titolo="Una mutazione, un amminoacido">
+<p>Nel 1949 {p:pauling|Linus Pauling} aveva mostrato che l’emoglobina dei malati di anemia falciforme ha una carica elettrica diversa da quella normale: {s:3#pauling-falciforme|una malattia molecolare}. Restava da trovare la differenza, in una proteina di centinaia di amminoacidi che nessuno sapeva ancora mettere in sequenza.</p>
+<p>{p:ingram|Vernon Ingram}, a Cambridge, aggira l’ostacolo. Taglia le due emoglobine con la tripsina, un enzima che spezza la catena in punti fissi, e separa i frammenti su un foglio di carta: in una direzione con un campo elettrico, nell’altra per cromatografia. Ogni proteina lascia una costellazione di macchie, la sua «impronta digitale». Le due impronte coincidono, tranne che per una macchia.[[ingram1956]]</p>
+<p>L’anno dopo Ingram analizza quel frammento. La differenza è un solo amminoacido: dove l’emoglobina normale ha un acido glutammico, quella falciforme ha una valina.[[ingram1957]] Una mutazione che si eredita secondo le leggi di Mendel cambia un punto, e uno solo, di una catena. Gene e proteina cominciano a sembrare due scritture della stessa riga.</p>
+</stazione>
+
+<stazione id="adattatore" quando="1955–1962" fili="mol" titolo="L’adattatore">
+<p>{p:crick|Francis Crick} parte da un’obiezione chimica. Un acido nucleico offre a chi gli si avvicina una fila di {g:legame-idrogeno|legami a idrogeno}, e poco altro. Molti amminoacidi sono oleosi e non hanno appigli. Dove sono, chiede, le superfici capaci di distinguere la valina dalla leucina e dall’isoleucina?</p>
+<p>Nel gennaio 1955 fa circolare tra i soci del club di Gamow una nota che non pubblicherà mai. Tra l’acido nucleico e l’amminoacido, scrive, deve esserci un intermediario: piccole molecole adattatrici, una per amminoacido, e altrettanti enzimi che caricano ciascun adattatore con l’amminoacido giusto. All’acido nucleico l’adattatore si appaia con le regole delle basi.[[crick1955; crick1958]]</p>
+<p>In quegli anni, a Boston, il gruppo di {p:zamecnik|Paul Zamecnik} fabbrica proteine in provetta con estratti di fegato di ratto. {p:hoagland|Mahlon Hoagland} e i colleghi trovano che gli amminoacidi radioattivi, prima di entrare nelle proteine, si attaccano a un piccolo RNA sciolto nel liquido della cellula. Lo chiamano RNA solubile.[[hoagland1958]] È l’adattatore: oggi si chiama {g:rna-transfer|RNA transfer}.</p>
+<p>La prova più netta arriva nel 1962. Si prende una cisteina già attaccata al suo RNA transfer e la si trasforma chimicamente in alanina. Il ribosoma la inserisce là dove il messaggio chiede cisteina.[[chapeville1962]] A leggere è l’adattatore; l’amminoacido è un passeggero. Il codice genetico non discende da un’affinità chimica: sta scritto negli enzimi che accoppiano ogni adattatore al suo carico.</p>
+</stazione>
+
+<stazione id="dogma" quando="19 settembre 1957" fili="mol calc" titolo="In che verso scorre l’informazione">
+<p>Il 19 settembre 1957, a un simposio allo University College di Londra, Crick mette in fila quello che si sa e quello che si suppone sulla sintesi delle proteine. La conferenza, stampata l’anno dopo, contiene due principi che reggono ancora.[[crick1958; cobb2017]]</p>
+<p>Il primo è l’<strong>ipotesi della sequenza</strong>: la specificità di un tratto di acido nucleico sta soltanto nell’ordine delle sue basi, e quell’ordine è un codice per l’ordine degli amminoacidi di una proteina. Il secondo ha un nome destinato a creare equivoci: <strong>{g:dogma-centrale|dogma centrale}</strong>.</p>
+<citazione di="Francis Crick, 1957" fonte="crick1958">Una volta che l’informazione è passata in una proteina, non può più uscirne.</citazione>
+<p>Per informazione Crick intende una cosa precisa: la determinazione esatta di una sequenza. Il passaggio da acido nucleico ad acido nucleico, o da acido nucleico a proteina, può avvenire. Da proteina a proteina, o da proteina ad acido nucleico, no. Avverte anche che le prove dirette, per entrambe le idee, mancano del tutto.</p>
+<fig src="05-dogma" alt="Tre riquadri ai vertici di un triangolo: DNA, RNA, proteina. Frecce piene per i passaggi generali: da DNA a DNA, da DNA a RNA, da RNA a proteina. Frecce tratteggiate per i passaggi speciali: da RNA a RNA, da RNA a DNA, da DNA a proteina. Nessuna freccia parte dalla proteina.">Il dogma centrale nella forma che Crick gli dà nel 1970. Le frecce piene sono i passaggi che avvengono in ogni cellula; quelle tratteggiate avvengono solo in casi particolari, come in certi virus. Dalla proteina non parte nessuna freccia: è questo il contenuto del dogma.[[crick1970]]</fig>
+<p>Nella stessa conferenza c’è una previsione che riguarda il seguito di questa mostra. Presto, dice Crick, esisterà una «tassonomia delle proteine»: il confronto delle sequenze tra una specie e l’altra, dove potrebbe nascondersi una quantità enorme di informazione sull’evoluzione.[[crick1958]] È il programma della {s:7#orologio|sala VII}.</p>
+<nota tipo="contesa" titolo="Dogma, cioè ipotesi">
+<p>La versione che finisce nei manuali, il DNA fa l’RNA che fa la proteina, è di Watson, ed è più rigida di quella di Crick. Quando nel 1970 si scopre un enzima che copia l’RNA in DNA, la {s:8#trascrittasi|trascrittasi inversa}, <em>Nature</em> titola che il dogma centrale è stato rovesciato. Crick risponde con un articolo: quel passaggio non l’aveva mai escluso. Ciò che il dogma vieta è il ritorno della sequenza dalla proteina all’acido nucleico.[[crick1970; cobb2017]]</p>
+<p>Quanto alla parola, Crick riconobbe in seguito di averla scelta male. Voleva sottolineare che si trattava di una congettura; fu Jacques Monod a spiegargli che un dogma è l’opposto, una verità che non si discute.[[cobb2017]]</p>
+</nota>
+</stazione>
+
+<stazione id="senza-virgole" quando="1957" fili="calc mol" titolo="Il codice senza virgole">
+<p>Se le parole sono terne che non si sovrappongono, nasce un problema nuovo. La stessa fila di basi si può dividere in terne in tre modi, secondo la base da cui si comincia: tre {g:cornice-lettura|cornici di lettura}, tre messaggi diversi. Come si sceglie quella giusta, se tra una parola e l’altra non c’è alcun segno?</p>
+<p>Crick, {p:griffith|John Griffith} e {p:orgel|Leslie Orgel} trovano una risposta di rara eleganza. Supponiamo che solo alcune terne abbiano significato, e che siano scelte in modo che, accostando due parole qualsiasi, a cavallo tra l’una e l’altra non compaia mai una terza parola. Allora il messaggio si legge in un modo solo, senza punteggiatura. Quante parole può avere, al massimo, un dizionario così? Il conto dà venti.[[crick1957]]</p>
+<p>Dal numero quattro esce il numero venti, senza altre ipotesi. Gli autori restano prudenti, e Crick l’anno dopo scrive che potrebbe essere una completa sciocchezza oppure il cuore della questione: lo dirà il tempo.[[crick1958]] Il tempo dice sciocchezza. Nel 1961 la prima parola decifrata sarà UUU, che in un codice senza virgole non può esistere. La soluzione della cellula si rivelerà la più banale: un segnale di inizio, e poi si conta di tre in tre.</p>
+<p>La matematica sopravvive alla biologia. Nel 1958 Solomon Golomb, Basil Gordon e Lloyd Welch generalizzano il problema a parole di qualsiasi lunghezza su qualsiasi alfabeto, e i codici senza virgole entrano nella teoria dei codici.[[golomb1958]]</p>
+<esperti titolo="Perché esattamente venti">
+<p>Un dizionario \(D\) di terne è senza virgole se, per ogni coppia di parole \(x_1x_2x_3\) e \(y_1y_2y_3\) di \(D\), anche uguali, né \(x_2x_3y_1\) né \(x_3y_1y_2\) appartengono a \(D\). Due conseguenze immediate. Nessuna parola può essere \(XXX\), che ripetuta si rilegge identica fuori fase. E delle tre rotazioni \(XYZ\), \(YZX\), \(ZXY\) se ne può tenere al massimo una, perché \(XYZ\,XYZ\) contiene le altre due. Le 60 terne non costanti formano 20 classi di rotazione, quindi \(|D|\le 20\).</p>
+<p>Il limite si raggiunge. Ordinate le quattro lettere, si prendano le parole \(XYZ\) con \(X \lt Y\) e \(Z\le Y\): sono \(2+6+12=20\). A cavallo di due parole si leggono \(x_2x_3y_1\), in cui la seconda lettera non supera la prima, e \(x_3y_1y_2\), in cui la terza supera la seconda: nessuna delle due è nel dizionario. Crick, Griffith e Orgel contano 288 soluzioni tra quelle che riescono a trovare; una ricerca esaustiva sulle \(3^{20}\) scelte possibili, oggi questione di un istante, ne dà 408.[[crick1957]]</p>
+<p>Per parole di \(k\) lettere su \(n\) simboli lo stesso ragionamento porta al numero delle classi di rotazione di parole non periodiche:</p>
+\[ W_k(n)\;\le\;\frac{1}{k}\sum_{d\mid k}\mu(d)\,n^{k/d} \]
+<p>dove \(\mu\) è la funzione di Möbius; per \(k=3\) vale \((n^3-n)/3\). Golomb, Gordon e Welch dimostrano il limite e lo trovano raggiunto per tutti i \(k\) dispari che controllano, fino a 15.[[golomb1958]] Per \(k\) pari in generale non lo è: già con \(k=2\) e \(n=4\) il limite sarebbe 6, e non si va oltre 5.[[crick1957]]</p>
+</esperti>
+</stazione>
+</parte>
+
+<vetrina id="lettere" titolo="Quante lettere per parola?" dati="calcolati">
+<p>Tre conti che si potevano fare prima di qualsiasi esperimento, e che furono fatti. Quante parole si scrivono con quattro lettere. Che cosa comporta un codice in cui le parole si sovrappongono. Quante parole può avere un dizionario che si legge senza virgole. Tutto è calcolato dal tuo browser.</p>
+<widget nome="05-lettere"></widget>
+<ul>
+<li><strong>Quante lettere</strong>: con due lettere per parola le parole sono 16 e non bastano. Tre è il minimo, e ne avanzano 44.</li>
+<li><strong>Sovrapposto o no</strong>: tocca una base e guarda quante parole la contengono. In un codice sovrapposto una sola mutazione cambierebbe tre amminoacidi di fila. Ingram ne ha trovato uno.</li>
+<li><strong>Senza virgole</strong>: prova a comporre un dizionario di venti parole senza conflitti. Poi guarda la soluzione del 1957.</li>
+</ul>
+<cue>Fate costruire il dizionario senza virgole al pubblico, una parola a testa. Quando si blocca, mostrate la soluzione del 1957. Poi dite che era sbagliata: è il modo più rapido per spiegare che in biologia l’eleganza non è una prova.</cue>
+<esperti titolo="Lo stesso conto, in bit">
+<p>Un amminoacido scelto tra venti equiprobabili porta \(\log_2 20 = 4{,}32\) bit; una base, al massimo 2. Servono quindi almeno \(4{,}32/2 = 2{,}16\) basi per amminoacido: tre, se il numero deve essere intero. Una terna ha una capacità di 6 bit. Nel codice reale, con i 64 codoni equiprobabili, l’entropia della parola tradotta (venti amminoacidi più lo stop) è</p>
+\[ H=-\sum_{a}\frac{n_a}{64}\log_2\frac{n_a}{64}=4{,}22\ \text{bit} \]
+<p>dove \(n_a\) è il numero di codoni che indicano \(a\). Gli altri 1,78 bit per codone sono ridondanza. Il codice sovrapposto di Gamow tenta l’impossibile nel senso opposto: \(L\) amminoacidi in \(L+2\) basi, cioè al più \(4^{L+2}\) messaggi contro \(20^{L}\) sequenze. Per \(L=2\) sono 256 contro 400, ed è il limite che la vetrina mostra; al crescere di \(L\) la frazione di sequenze che si possono scrivere scende come \(16\cdot 5^{-L}\).</p>
+</esperti>
+</vetrina>
+
+<parte id="messaggio" titolo="Il messaggio e l’interruttore" intro="Tra il 1959 e il 1961, fra Parigi, Cambridge e Pasadena, si capisce come un gene viene acceso e spento e quale molecola ne porta la copia ai ribosomi. Poi la genetica stabilisce che le parole sono di tre lettere, e a Bethesda una provetta legge la prima.">
+
+<stazione id="operone" quando="1959–1961" fili="mol" titolo="L’interruttore del lattosio">
+<p>All’Istituto Pasteur di Parigi {p:monod|Jacques Monod} studia da anni un’abitudine di <em>Escherichia coli</em>. Il batterio fabbrica la β-galattosidasi, l’enzima che spezza il lattosio, solo quando il lattosio c’è. Qualcosa accende il gene a comando.</p>
+<p>Per capire che cosa, Monod, {p:jacob|François Jacob} e l’americano {p:pardee|Arthur Pardee}, a Parigi per un anno, sfruttano il fatto che i batteri si passano i geni: un batterio «maschio» inietta il proprio cromosoma in una «femmina». Trasferiscono così il gene dell’enzima, <em>z</em>, e un gene vicino, <em>i</em>, in batteri che ne hanno versioni difettose. Dalle iniziali dei tre l’esperimento prende il nome di PaJaMo.[[pardee1959]]</p>
+<margine titolo="Il blu di questa sala">Il colore delle pareti è quello che compare quando la β-galattosidasi spezza l’X-gal, un finto lattosio incolore. I laboratori lo usano ancora per vedere a occhio se un gene è acceso: colonie blu, colonie bianche.</margine>
+<p>I risultati sono due. Il gene <em>z</em> appena entrato comincia a funzionare senza ritardo misurabile, e a pieno ritmo. E il gene <em>i</em> fabbrica una sostanza che si diffonde nella cellula e tiene spento <em>z</em> finché non arriva il lattosio: un {g:repressore|repressore}.[[jacob1965]]</p>
+<p>Nel 1961 Jacob e Monod ne ricavano un modello generale. I geni per usare il lattosio sono tre, stanno in fila e vengono copiati insieme: formano un {g:operone|operone}. Accanto c’è un tratto di DNA, l’operatore, a cui il repressore si attacca bloccando la copia. Un derivato del lattosio, l’{g:induttore|induttore}, si lega al repressore e lo stacca.[[jacob1961]] Esistono dunque geni il cui solo compito è regolarne altri. Nel 1965 Jacob e Monod ricevono il Nobel, insieme ad André Lwoff.</p>
+<fig src="05-operone" alt="Due schemi dell’operone del lattosio. Sopra, senza lattosio: il gene i produce il repressore, che è legato all’operatore; i tre geni z, y e a non vengono copiati. Sotto, con il lattosio: l’induttore si lega al repressore, che si stacca dall’operatore; i tre geni sono copiati in un unico RNA messaggero, da cui si fabbricano tre proteine.">L’operone del lattosio secondo Jacob e Monod. Il gene <em>i</em> produce il repressore; <em>z</em>, <em>y</em> e <em>a</em> sono i geni della β-galattosidasi, della permeasi che fa entrare il lattosio e di una transacetilasi. Spento sopra, acceso sotto.[[jacob1961; jacob1965]]</fig>
+<p>Per cinque anni il repressore resta un’entità dedotta dagli incroci. Nel 1966, a Harvard, {p:gilbert|Walter Gilbert} e {p:muller-hill|Benno Müller-Hill} lo isolano: è una proteina.[[gilbert1966]]</p>
+<esperti titolo="La repressione come funzione di Hill">
+<p>Siano \(R\) il repressore libero, \(I\) l’induttore, \(O\) l’operatore. Se \(n\) molecole di induttore inattivano un repressore, e il repressore attivo occupa l’operatore, all’equilibrio</p>
+\[ K_1=\frac{[R]\,[I]^n}{[RI_n]},\qquad K_2=\frac{[R]\,[O]}{[RO]} \]
+<p>La velocità di sintesi dell’enzima, come frazione \(\alpha\) del massimo, è la frazione di operatori liberi. Se il repressore totale \(R_t\) è molto più abbondante degli operatori,</p>
+\[ \alpha=\frac{1}{1+[R]/K_2}=\frac{1+[I]^n/K_1}{1+[I]^n/K_1+R_t/K_2} \]
+<p>Senza induttore resta il livello di base \(\alpha_b=(1+R_t/K_2)^{-1}\). Riordinando,</p>
+\[ \log\!\left[\frac{\alpha}{1-\alpha}-\frac{\alpha_b}{1-\alpha_b}\right]=n\log[I]+\log\frac{\alpha_b}{1-\alpha_b}-\log K_1 \]
+<p>cioè una retta di pendenza \(n\): è la forma di Hill, la stessa che descrive il legame dell’ossigeno all’emoglobina. Per l’operone del lattosio indotto con IPTG, un analogo sintetico del lattosio, Yagil e Yagil ricavano \(n=2\) e \(K_1=(50\pm 20)\cdot 10^{-12}\ \mathrm{M}^2\): metà del repressore è inattivata a \(\sqrt{K_1}\approx 7\ \mu\mathrm{M}\).[[yagil1971]] Un esponente maggiore di uno rende la risposta sigmoide: sotto una soglia il gene è quasi spento, sopra è quasi del tutto acceso. Un interruttore.</p>
+</esperti>
+</stazione>
+
+<stazione id="messaggero" quando="1960–1961" fili="mol" titolo="Una copia di breve durata">
+<p>L’esperimento di Parigi contiene un secondo enigma. Si pensava che ogni {g:ribosoma|ribosoma}, la particella su cui si montano le proteine, portasse in sé lo stampo di un solo gene: un gene, un ribosoma, un enzima. Ma un gene che lavora a pieno ritmo dal primo istante non può aspettare che si accumulino ribosomi nuovi. Lo stampo deve essere altro.[[jacob1965]]</p>
+<p>Il 15 aprile 1960, Venerdì Santo, Jacob è a Cambridge, al King’s College, con Brenner, Crick e pochi altri. I dati di Parigi vengono accostati a un’osservazione di quattro anni prima: nei batteri infettati da un fago compare un RNA in piccola quantità, che per composizione somiglia al DNA del virus. Tra il gene e il ribosoma viaggia una copia: un messaggero.[[nlm-crick]]</p>
+<p>A giugno Brenner e Jacob sono a Pasadena, da {p:meselson|Matthew Meselson}, e usano {s:4#meselson-stahl|il suo metodo} per distinguere i ribosomi vecchi dai nuovi. In poche settimane mostrano che l’RNA prodotto dal fago si associa a ribosomi fabbricati tutti prima dell’infezione, e che su quelli si montano le proteine del virus.[[brenner1961; jacob1965]] Lo stesso ribosoma può fare proteine diverse. Il programma glielo porta un’altra molecola, l’{g:rna-messaggero|RNA messaggero}.</p>
+<p>A Harvard, negli stessi mesi, {p:gros|François Gros} e il gruppo di {p:watson|James Watson} trovano un RNA instabile dello stesso tipo nei batteri non infettati.[[gros1961]] I due articoli escono uno dopo l’altro su <em>Nature</em> il 13 maggio 1961.</p>
+<nota tipo="merito" titolo="Una scoperta senza scopritore">
+<p>Chi ha scoperto l’RNA messaggero? Elliot Volkin e Lazarus Astrachan lo avevano visto nel 1956 senza poterlo interpretare. Jacob e Monod gli diedero nome e funzione. Due gruppi, nove firme in tutto, lo dimostrarono. Lo storico Matthew Cobb, che ha ricostruito la vicenda, fa notare che per questa scoperta non è mai stato assegnato un Nobel.[[cobb2015]]</p>
+</nota>
+</stazione>
+
+<stazione id="triplette" quando="1961" fili="mol calc" titolo="Tre più, tre meno">
+<p>Che le parole siano di tre lettere, fin qui, è solo il conto più economico. La dimostrazione arriva da Cambridge, ed è fatta di soli incroci tra virus. Crick, {p:barnett|Leslie Barnett}, Brenner e {p:watts-tobin|Richard Watts-Tobin} lavorano su un gene del fago T4 con il sistema di {p:benzer|Seymour Benzer}: i mutanti si riconoscono perché non crescono su un certo ceppo di batteri.</p>
+<p>Usano la proflavina, una sostanza che, sostengono, aggiunge o toglie una base al DNA. Partono da un mutante e cercano i fagi che, grazie a una seconda mutazione lì accanto, hanno ripreso a funzionare. Chiamano «più» la prima mutazione e «meno» quelle che la compensano, e ne raccolgono un’ottantina. Poi le combinano. Un più e un meno vicini danno un gene che funziona. Due più, o due meno, no. Tre più sì, e tre meno anche.[[crick1961]]</p>
+<p>La spiegazione è una. Il messaggio si legge a gruppi di tre basi, da un punto di partenza fisso e senza segni di separazione. Una base in più fa scivolare la lettura, e da lì ogni parola è un’altra: una {g:scivolamento|mutazione per scivolamento}. Una base in meno poco più avanti la rimette in fase. Tre basi in più aggiungono una parola e lasciano intatte le altre.</p>
+<p>C’è una seconda conclusione, meno vistosa. Tra un più e un meno il gene è letto fuori fase, eppure la proteina spesso funziona. Quasi tutte le terne devono dunque avere un significato: se 44 su 64 non ne avessero, come vuole il codice senza virgole, quel tratto sarebbe illeggibile. Il codice è {g:degenerazione|degenerato}, cioè più terne indicano lo stesso amminoacido. L’articolo esce il 30 dicembre 1961 e prevede che il codice sarà risolto entro un anno. Ce ne vorranno cinque.</p>
+<esperti titolo="L’aritmetica delle cornici">
+<p>Sia \(n\) il numero di basi per parola. A ogni mutazione si assegni lo spostamento che produce nella cornice: \(+1\) per una base aggiunta, \(-1\) per una tolta. Dopo un gruppo di mutazioni vicine la lettura torna in fase se e solo se la somma degli spostamenti è \(\equiv 0 \pmod n\).</p>
+<div class="tab-s"><table class="tab">
+<thead><tr><th>Combinazione</th><th>Somma</th><th>Il fago</th><th>Che cosa dice di \(n\)</th></tr></thead>
+<tbody>
+<tr><td>(+) da solo</td><td>1</td><td>mutante</td><td>\(n\neq 1\)</td></tr>
+<tr><td>(+, −)</td><td>0</td><td>normale o quasi</td><td>niente</td></tr>
+<tr><td>(+, +) oppure (−, −)</td><td>±2</td><td>mutante</td><td>\(n\) non divide 2</td></tr>
+<tr><td>(+, +, +) oppure (−, −, −)</td><td>±3</td><td>normale o quasi</td><td>\(n\) divide 3</td></tr>
+</tbody>
+</table></div>
+<p>Resta \(n=3\). Gli autori sono più cauti: non sapendo se la proflavina sposta la lettura di una base o di \(m\) basi, concludono che \(n\) è 3 oppure, meno probabilmente, un multiplo di 3.[[crick1961]]</p>
+<p>Sulla degenerazione si può fare una stima. Se una frazione \(q\) delle terne fosse priva di senso, un tratto di \(L\) codoni letto fuori fase resterebbe leggibile con probabilità \((1-q)^L\), trattando le terne come indipendenti. Con \(q=44/64\) e \(L=10\) si ottiene \(9\cdot10^{-6}\). Con \(q=3/64\), il valore del codice reale, 0,62.</p>
+</esperti>
+</stazione>
+
+<stazione id="nirenberg" quando="27 maggio 1961" fili="mol" titolo="La prima parola">
+<p>La prima parola del codice, però, non la legge nessuno dei gruppi che lo inseguono da anni. {p:nirenberg|Marshall Nirenberg} ha poco più di trent’anni, lavora ai National Institutes of Health di Bethesda e in questo campo non ha né esperienza né nome. Con lui c’è un biochimico tedesco, {p:matthaei|Heinrich Matthaei}.</p>
+<p>Il loro strumento è un {g:sistema-acellulare|sistema acellulare}: batteri <em>Escherichia coli</em> rotti e centrifugati, che in provetta continuano a fabbricare proteine se ricevono energia, amminoacidi e un RNA da leggere. L’idea è dare all’estratto un RNA artificiale e vedere che cosa ne esce. Il più semplice è fatto di una sola base ripetuta, l’uracile: il poli-U. Matthaei prepara venti miscele di amminoacidi. In ciascuna uno solo dei venti è radioattivo.</p>
+<p>Alle tre del mattino del 27 maggio 1961 una provetta risponde, quella con la fenilalanina.[[ginsberg2011]] Nella tabella che verrà pubblicata il conteggio passa da 44 colpi al minuto senza poli-U a 39.800 con 10 microgrammi di poli-U. Gli altri RNA artificiali provati non danno nulla. Il prodotto è una catena di sola fenilalanina.[[nirenberg1961]]</p>
+<numeri>
+<numero v="39.800" u="colpi al minuto">Fenilalanina radioattiva incorporata con il poli-U, per milligrammo di proteina.</numero>
+<numero v="44" u="colpi al minuto">La stessa provetta senza poli-U.</numero>
+<numero v="10" u="microgrammi">Il poli-U aggiunto alla provetta.</numero>
+</numeri>
+<p>L’articolo è prudente: una o più U sono il codice della fenilalanina, e resta da stabilire se le parole siano di una, due o tre lettere. Ma il principio è dimostrato. Un RNA qualsiasi, anche inventato, viene tradotto, e il cifrario si può interrogare una parola per volta.</p>
+<p>Ad agosto Nirenberg presenta i dati al Congresso internazionale di biochimica, a Mosca, davanti a una trentina di persone. Crick, avvertito, gli fa ripetere la relazione in una seduta plenaria.[[ginsberg2011; nlm-crick]] Da quel momento è una gara. Nel laboratorio di {p:ochoa|Severo Ochoa}, a New York, una ventina di ricercatori si mette a provare altri RNA artificiali; a Bethesda si lavora a turni, giorno e notte.</p>
+<nota tipo="merito" titolo="Chi era sveglio alle tre">
+<p>Quella notte Nirenberg era in California; al bancone c’era Matthaei. Gli RNA artificiali venivano da due colleghi dei National Institutes of Health, Leon Heppel e {p:singer|Maxine Singer}, ringraziati in fondo all’articolo. Nei mesi seguenti un terzo collega, Robert Martin, mise da parte le proprie ricerche per sintetizzare quelli che servivano.[[nirenberg1961; ginsberg2011]] Nel 1968 il Nobel andò a Nirenberg, insieme a Khorana e Holley. Matthaei non fu incluso.[[nobel1968]]</p>
+</nota>
+</stazione>
+</parte>
+
+<vetrina id="provetta" titolo="La provetta di Nirenberg" dati="storici">
+<p>I numeri di questa vetrina sono quelli pubblicati da Nirenberg e Matthaei nell’ottobre 1961: colpi al minuto per milligrammo di proteina, cioè quanta fenilalanina radioattiva è finita in una catena. Scegli una domanda, poi tocca una provetta. Un esperimento convince quando le provette di controllo restano spente, e qui i controlli sono quasi tutto.[[nirenberg1961]]</p>
+<widget nome="05-nirenberg"></widget>
+<cue>Lasciate la scala lineare e chiedete quante provette si vedono: una. Poi passate alla scala logaritmica. Il fondo non è zero, e sapere quanto vale è ciò che distingue 39.800 da un errore.</cue>
+</vetrina>
+
+<parte id="decifrazione" titolo="Sessantaquattro parole" intro="Dopo UUU restano sessantatré terne. Per assegnarle servono cinque anni, due metodi che si correggono a vicenda e la prima sequenza completa di un acido nucleico.">
+
+<stazione id="khorana" quando="1963–1966" fili="mol" titolo="Messaggi scritti a mano">
+<p>Gli RNA artificiali di Ochoa e di Nirenberg hanno un limite: quando le basi sono più d’una, vi entrano a caso. Si scopre quali lettere compongono un {g:codone|codone}, non in che ordine stanno. {p:khorana|Gobind Khorana}, chimico, a Madison nel Wisconsin, decide di scrivere i messaggi lettera per lettera.</p>
+<p>Sintetizza per via chimica brevi tratti di DNA dalla sequenza ripetuta, li fa allungare da una {s:4#polimerasi|DNA polimerasi} e trascrivere in RNA. Ottiene messaggeri in cui due, tre o quattro basi si ripetono in ordine noto, e li dà al sistema acellulare.[[nobel1968]]</p>
+<p>I risultati si possono prevedere con carta e matita, ed è questa la loro forza. Due basi alternate, UCUCUC…, lette a terne danno due codoni che si alternano, UCU e CUC, da qualunque punto si cominci: ne esce una catena in cui serina e leucina si alternano.[[nishimura1965]] Se le parole fossero di due lettere, o di quattro, si otterrebbe un solo amminoacido ripetuto. Tre basi ripetute, AAGAAG…, danno tre catene, ciascuna di un solo amminoacido, secondo la cornice in cui capita di cominciare: lisina, arginina o acido glutammico. Quattro basi ripetute danno un motivo di quattro amminoacidi. E certi messaggi producono solo frammenti cortissimi: contengono terne che non indicano nulla e fermano la catena.[[nobel1968]]</p>
+<p>Nessuna previsione fallisce. Le parole sono di tre lettere, non si sovrappongono e si leggono in una direzione sola.</p>
+</stazione>
+
+<stazione id="leder" quando="1964" fili="mol" titolo="Tre lettere su un filtro">
+<p>Nirenberg, intanto, cerca un metodo più rapido che fabbricare una proteina per ogni domanda. Con {p:leder|Philip Leder} scopre che non serve un messaggero intero. Basta una terna di nucleotidi perché il ribosoma trattenga l’RNA transfer giusto, con il suo amminoacido. Il complesso è grosso e resta su un filtro di nitrocellulosa; l’RNA transfer libero passa. Si marca un amminoacido alla volta, si filtra, si conta la radioattività rimasta.[[nirenberg1964]]</p>
+<p>La terna UUU trattiene la fenilalanina, AAA la lisina, CCC la prolina. Le coppie di nucleotidi non trattengono nulla. In una prova con la lisina restano sul filtro, senza alcuna terna, 0,49 picomoli; la coppia AA non aggiunge niente; la terna AAA ne aggiunge 1,92.[[nobel1968]] Il codone si può misurare, ed è lungo tre basi.</p>
+<p>Si tratta ora di sintetizzare le 64 terne e provarle una per una contro i venti amminoacidi. Il saggio ha i suoi difetti: alcuni segnali sono deboli, qualche terna lega l’RNA transfer sbagliato, e Khorana lo scrive senza giri di parole. Ma dove il filtro è incerto decidono i messaggi di Madison, e viceversa. Tre terne non legano niente: UAA, UAG e UGA.[[nobel1968]]</p>
+</stazione>
+
+<stazione id="trna" quando="1965–1966" fili="mol" titolo="L’adattatore, lettera per lettera">
+<p>Resta da vedere com’è fatto l’adattatore. {p:holley|Robert Holley} ci lavora dal 1956, quasi sempre alla Cornell University. La difficoltà è averne abbastanza, e puro: gli RNA transfer di una cellula sono almeno venti e si somigliano molto. Nei tre anni dedicati alla struttura il gruppo consuma un grammo di RNA transfer dell’alanina, ricavato da 200 grammi di miscela, a loro volta estratti da circa 140 chili di lievito da panettiere.[[nobel1968]]</p>
+<p>Il metodo è quello di Sanger, portato sugli acidi nucleici: due enzimi che tagliano l’RNA in punti diversi, frammenti da leggere, sovrapposizioni da far combaciare. Il 19 marzo 1965 <em>Science</em> pubblica il risultato: 77 nucleotidi, alcuni dei quali sono basi modificate che nel DNA non esistono. È la prima sequenza di un acido nucleico.[[holley1965]]</p>
+<p>Scritta su un foglio, la catena si può ripiegare su se stessa in tre anse, come un trifoglio. A un’estremità si attacca l’alanina. Nell’ansa di mezzo stanno tre basi, I, G e C, complementari ai codoni dell’alanina: l’{g:anticodone|anticodone}. La I è l’inosina, una delle basi insolite.</p>
+<fig src="05-trna" alt="Schema a trifoglio di un RNA transfer: un gambo con le due estremità della catena, a cui è attaccata l’alanina, e tre anse. L’ansa in basso porta le tre basi dell’anticodone, C, G e I, appaiate alle tre basi G, C e C di un codone sull’RNA messaggero disegnato sotto.">L’RNA transfer dell’alanina del lievito, in schema. In alto l’estremità che porta l’amminoacido; in basso l’anticodone, appaiato a un codone dell’alanina sul messaggero. Messaggero e adattatore corrono in versi opposti, come i due filamenti del DNA.[[holley1965]]</fig>
+<p>C’è un dettaglio che non torna. Quell’unico RNA transfer riconosce tre codoni diversi: GCU, GCC e GCA.[[nobel1968]] Nel 1966 Crick propone la spiegazione. Le prime due basi del codone si appaiano secondo le regole; la terza ha un certo gioco. Lo chiama <em>wobble</em>, {g:tentennamento|tentennamento}.[[crick1966]] La degenerazione del codice, concentrata sulla terza lettera, smette di essere una stranezza: dipende da come l’adattatore tocca il messaggio.</p>
+<esperti titolo="Le regole del tentennamento e il conto degli adattatori">
+<div class="tab-s"><table class="tab">
+<thead><tr><th>Prima base dell’anticodone</th><th>Terza base del codone che può leggere</th></tr></thead>
+<tbody>
+<tr><td>C</td><td>G</td></tr>
+<tr><td>A</td><td>U</td></tr>
+<tr><td>U</td><td>A, G</td></tr>
+<tr><td>G</td><td>U, C</td></tr>
+<tr><td>I (inosina)</td><td>U, C, A</td></tr>
+</tbody>
+</table></div>
+<p>Dalla tabella seguono previsioni controllabili. Nessun anticodone legge quattro codoni: gli otto amminoacidi che hanno una casella intera, cioè quattro codoni con le stesse prime due basi, richiedono almeno due RNA transfer ciascuno. Nessun anticodone distingue U da C in terza posizione, e infatti nel codice non c’è casella in cui XYU e XYC abbiano significati diversi. Nessun anticodone legge soltanto A: AUA è isoleucina insieme ad AUU e AUC, e AUG resta alla metionina.[[crick1966]]</p>
+<p>Il conto minimo: le 8 caselle intere richiedono 16 anticodoni; le altre 8, divise tra due significati, ne richiedono 15, perché nella casella UA due codoni sono segnali di stop. Con l’RNA transfer che dà inizio alla catena fanno 32 adattatori per 61 codoni. È un conto fatto con le regole del 1966.</p>
+</esperti>
+</stazione>
+
+<stazione id="tabella" quando="1966" fili="mol calc" titolo="La tabella">
+<p>Nel 1966 il simposio annuale di Cold Spring Harbor è dedicato al codice genetico. La tabella è completa per tutti e venti gli amminoacidi.[[nlm-crick]] Resta senza assegnazione certa una sola casella, UGA, che si rivelerà il terzo segnale di stop.[[crick1966]]</p>
+<p>Si legge così. I {g:codone|codoni} sono 64. Sessantuno indicano un amminoacido; tre, i {g:codone-stop|codoni di stop}, chiudono la catena. Metionina e triptofano hanno un codone solo; leucina, serina e arginina ne hanno sei. I sinonimi differiscono quasi sempre per la terza base. Il codone della metionina, AUG, serve anche da segnale di inizio.</p>
+<fig src="05-ruota" alt="Il codice genetico disegnato come una ruota. Al centro le quattro basi della prima lettera; nel secondo anello le sedici combinazioni delle prime due; nel terzo le sessantaquattro terne. All’esterno, accanto a ogni gruppo di terne, la sigla dell’amminoacido corrispondente o la parola stop.">Il {g:codice-genetico|codice genetico} standard. Si legge dal centro verso l’esterno: prima, seconda e terza base del codone, poi l’amminoacido. Gli archi esterni mostrano la degenerazione: quasi sempre i codoni di uno stesso amminoacido sono vicini e cambiano solo nell’ultima lettera.[[ncbi-codici]]</fig>
+<p>E la tabella è la stessa ovunque la si controlli. Nel laboratorio di Nirenberg gli RNA transfer di un batterio, di un anfibio e di un mammifero rispondono alle stesse terne.[[nobel1968]] Il codice sembra universale. Se lo è, un gene umano messo in un batterio verrebbe letto correttamente: nel 1966 è una frase al condizionale, nella {s:8|sala VIII} diventa una tecnica.</p>
+<numeri>
+<numero v="64" u="codoni">Tutte le terne che si scrivono con quattro basi.</numero>
+<numero v="61" u="con un amminoacido">Per venti amminoacidi: da uno a sei codoni ciascuno.</numero>
+<numero v="3" u="di stop">UAA, UAG e UGA.</numero>
+<numero v="5" u="anni">Da UUU, nel maggio 1961, alla tabella del 1966.</numero>
+</numeri>
+<p>Con la tabella tradurre diventa un’operazione meccanica. Data una sequenza di basi, la proteina si ricava per consultazione, a mano o a macchina, senza passare da una cellula. Manca chi sappia fornire le sequenze.</p>
+<cue>Chiedete quanti codoni ha il triptofano e quanti la leucina: uno e sei. Poi chiedete perché. Nessuno lo sa con certezza, ed è una buona occasione per dirlo.</cue>
+</stazione>
+</parte>
+
+<vetrina id="tabella-viva" titolo="La tabella, viva" dati="calcolati">
+<p>Scrivi una sequenza di DNA o scegline una pronta. Il browser la trascrive in RNA, la divide in codoni e la traduce con la tabella del 1966. Poi fai quello che Crick e Brenner fecero con i fagi: aggiungi una base, toglila, aggiungine tre. La sequenza della β-globina è l’inizio vero del gene umano (NCBI RefSeq NM_000518.5).</p>
+<widget nome="05-traduttore"></widget>
+<ul>
+<li><strong>Una base in più</strong> fa scivolare la {g:cornice-lettura|cornice di lettura}: da quel punto ogni amminoacido cambia, e di solito compare presto uno stop.</li>
+<li><strong>Una in più e una in meno</strong>, poco distanti, rimettono la lettura in fase: cambia solo il tratto in mezzo.</li>
+<li><strong>Tre in più</strong> aggiungono un amminoacido e lasciano intatto il resto.</li>
+<li><strong>Una base sostituita</strong> cambia al massimo un amminoacido, e spesso nessuno. Prova la β-globina falciforme: è la mutazione di Ingram, vista dal lato del DNA.</li>
+</ul>
+</vetrina>
+
+<parte id="quasi-universale" titolo="Universale, o quasi" intro="Per tredici anni il codice passa per identico in ogni essere vivente. Poi arrivano le eccezioni: poche, piccole, e istruttive.">
+
+<stazione id="eccezioni" quando="1979–2002" fili="mol calc" titolo="Le eccezioni">
+<p>Nel 1979, a Cambridge, si mette in sequenza il DNA dei mitocondri umani, gli organelli che producono energia e che hanno un piccolo genoma proprio. Un gene viene confrontato con la proteina corrispondente del bue, e i conti non tornano. La terna UGA, che dovrebbe fermare la catena, indica il triptofano. E AUA sembra valere metionina, non isoleucina.[[barrell1979]] I mitocondri usano un dialetto.</p>
+<p>Altri ne seguono. L’elenco ufficiale conta oggi 27 tabelle: mitocondri di vari gruppi di organismi, alcuni protozoi, alcuni lieviti, alcuni batteri. Sono varianti minime. Nessuna cambia più di sei codoni su 64, e in 23 casi su 25 c’è di mezzo un codone di stop.[[ncbi-codici]]</p>
+<p>Due eccezioni sono di un altro tipo, perché aggiungono amminoacidi. Nel 1986 due gruppi, studiando un enzima del topo e uno di <em>Escherichia coli</em>, trovano che in quei geni UGA fa inserire la selenocisteina, un amminoacido che contiene selenio: il ventunesimo.[[chambers1986; zinoni1986]] Nel 2002 tocca a UAG. In <em>Methanosarcina barkeri</em>, un archeo che produce metano, la terna che altrove significa stop fa inserire la pirrolisina, grazie a un RNA transfer e a un enzima dedicati: il ventiduesimo.[[srinivasan2002; hao2002]]</p>
+<p>Il titolo di questa mostra, all’ingresso, è scritto così: AUG UAG AUC CGU GAA. Con il codice standard si legge metionina, poi stop. Un organismo che legge UAG come pirrolisina arriva in fondo: metionina, pirrolisina, isoleucina, arginina, acido glutammico. Nelle sigle a una lettera sono M, O, I, R, E. Puoi verificarlo nella vetrina qui sopra.</p>
+<p>Le eccezioni dicono due cose. Il codice può cambiare, quindi ha una storia. E cambia pochissimo, perché ritoccare una parola usata in migliaia di geni è quasi sempre letale. Resta aperta la domanda se la tabella sia un accidente rimasto fissato o il risultato di una selezione. Una risposta parziale è venuta dal calcolo.</p>
+<esperti titolo="Uno su un milione">
+<p>Se la selezione avesse modellato il codice, la tabella dovrebbe attutire gli errori: una base sbagliata dovrebbe dare lo stesso amminoacido o uno chimicamente simile. David Haig e Laurence Hurst misurano questa proprietà con l’effetto medio di tutti i cambi di una sola base su una grandezza chimica dell’amminoacido, per esempio il requisito polare \(P\), una misura di affinità per l’acqua. In forma di scarto quadratico:</p>
+\[ \Delta=\frac{\sum_{c}\sum_{c'\in N(c)} w(c,c')\,\bigl[P(a_c)-P(a_{c'})\bigr]^2}{\sum_{c}\sum_{c'\in N(c)} w(c,c')} \]
+<p>dove \(N(c)\) sono i codoni che differiscono da \(c\) per una base e \(a_c\) è l’amminoacido di \(c\). Il termine di confronto sono codici generati a caso con la stessa ridondanza di quello naturale: gli stessi blocchi di sinonimi, con gli amminoacidi ridistribuiti, per un totale di \(20!\approx 2{,}4\cdot10^{18}\) codici possibili da campionare. Con pesi \(w\) uniformi, il codice naturale fa meglio di tutti i codici casuali tranne lo 0,02%.[[haig1991]] Stephen Freeland e Hurst introducono pesi realistici: transizioni più frequenti delle trasversioni, ed errori di traduzione distribuiti in modo diverso sulle tre posizioni. Su un milione di codici casuali ne trovano uno migliore di quello naturale.[[freeland1998]]</p>
+<p>Due cautele. Un caso su \(10^6\) prove dà per la proporzione un intervallo di confidenza esatto al 95% che va da \(2{,}5\cdot10^{-8}\) a \(5{,}6\cdot10^{-6}\): l’ordine di grandezza è solido, la cifra no. E il risultato dipende dalla grandezza scelta e dall’insieme di confronto. Dice che il codice è molto migliore del caso rispetto a quel criterio; non dice che sia il migliore possibile, né come lo sia diventato.</p>
+</esperti>
+</stazione>
+</parte>
