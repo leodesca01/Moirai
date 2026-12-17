@@ -10,7 +10,7 @@
 //   <fig src="04-elica" alt="" larga>didascalia</fig>     figura SVG in linea
 //   <numeri><numero v="5.386" u="basi">testo</numero></numeri>
 //   <citazione di="" fonte="chiave">testo</citazione>
-//   <cue>suggerimento per chi guida</cue>
+//   <cue>…</cue>                         ignorato (i suggerimenti per chi guida sono stati tolti)
 //   <margine titolo="Intanto">…</margine>                 nota breve a margine: va PRIMA del paragrafo che affianca
 //
 // Abbreviazioni in linea
@@ -144,7 +144,8 @@ export function trasforma(src, ctx) {
     return `<aside class="marg">${o.titolo ? `<p class="marg-k">${o.titolo}</p>` : ''}`;
   });
   h = h.replace(/<\/margine>/g, '</aside>');
-  h = h.replace(/<cue>/g, '<p class="cue"><b>Per chi guida.</b> ').replace(/<\/cue>/g, '</p>');
+  // i suggerimenti per chi guida non fanno più parte delle pagine
+  h = h.replace(/<cue>[\s\S]*?<\/cue>/g, '');
 
   // 3. rimandi in linea
   h = h.replace(/\[\[([^\]]+)\]\]/g, (_, dentro) => {

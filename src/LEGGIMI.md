@@ -31,7 +31,7 @@ Una mostra divulgativa: curiosa, precisa, senza enfasi. Si rivolge a un adulto c
 - Ogni sala finisce su ciò che ancora manca: è il passaggio alla sala successiva (`meta.eredita`).
 - Si distingue sempre ciò che è dimostrato da ciò che è promessa, soprattutto nelle sale sul presente. Le cifre recenti portano l’anno.
 
-Misure di una sala: 3.000–4.500 parole, 10–16 stazioni in 3–4 parti, 2–3 vetrine, 2–4 figure, 4–7 approfondimenti per esperti, 1–3 note a margine, 1–3 suggerimenti per chi guida, 25–40 fonti, 14–24 eventi.
+Misure di una sala: 3.000–4.500 parole, 10–16 stazioni in 3–4 parti, 2–3 vetrine, 2–4 figure, 4–7 approfondimenti per esperti, 1–3 note a margine, 25–40 fonti, 14–24 eventi.
 
 ## Il testo: `sale/NN.html`
 
@@ -212,3 +212,4 @@ Rapporto finale, breve: parole, stazioni, vetrine, figure, fonti e DOI confermat
 - Gli apici (10⁻⁸, 10¹⁰) prendono tutti lo stesso carattere (STIX Two Math, famiglia «Apici» in testa a tutte le pile): `M.sci` si può usare anche nelle letture.
 - `tools/controlli.mjs` dà al massimo cinque minuti a ogni pagina per larghezza (e scorre la pagina solo se ha vetrine): una vetrina bloccata (ciclo infinito) viene segnalata invece di fermare tutto.
 - Se il registro Crossref mette in testa un altro primo autore (per esempio un consorzio che nell'articolo è più in basso), si aggiunge alla fonte `autoreRegistro: 'Nome come nel registro'`: gli autori mostrati restano quelli giusti e il verificatore confronta con quel nome.
+- I bottoni «Livello esperto» e «Per chi guida» sono stati tolti dalla testata. I riquadri `<esperti>` restano chiusi e si aprono uno per uno; i blocchi `<cue>` vengono ignorati dal build e non vanno più scritti.

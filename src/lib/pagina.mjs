@@ -65,10 +65,6 @@ export function pagina({ titolo, descrizione, base = '', classe = '', corpo, scr
       ${link('metodo.html', 'Metodo', 'metodo')}
       ${link('cerca.html', 'Cerca', 'cerca')}
     </ul>
-    <div class="leve">
-      <button type="button" class="leva" id="levaEsperti" aria-pressed="false" title="Apre in ogni sala gli approfondimenti con formule e dettagli tecnici">Livello esperto</button>
-      <button type="button" class="leva" id="levaGuida" aria-pressed="false" title="Mostra i suggerimenti per chi accompagna un gruppo; le frecce ← → cambiano sala">Per chi guida</button>
-    </div>
   </nav>
   ${striscia(base, attiva)}
 </header>

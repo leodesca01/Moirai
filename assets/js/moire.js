@@ -262,31 +262,8 @@
   }
   function widget(nome, fn) { registro[nome] = fn; if (document.readyState !== 'loading') monta(); }
 
-  /* ---------- leve: livello esperto, per chi guida ---------- */
+  /* ---------- approfondimenti: se si arriva con un'ancora dentro un riquadro chiuso, lo si apre ---------- */
   function leve() {
-    const lE = $('#levaEsperti'), lG = $('#levaGuida');
-    const esperti = (si, ricorda = true) => {
-      lE && lE.setAttribute('aria-pressed', String(si));
-      document.body.classList.toggle('esperti', si);
-      $$('details.exp').forEach((d) => (d.open = si));
-      ricorda && memoria.scrivi('moire-esperti', si ? '1' : '0');
-    };
-    const guida = (si) => {
-      lG && lG.setAttribute('aria-pressed', String(si));
-      document.body.classList.toggle('guida', si);
-      memoria.scrivi('moire-guida', si ? '1' : '0');
-    };
-    lE && lE.addEventListener('click', () => esperti(lE.getAttribute('aria-pressed') !== 'true'));
-    lG && lG.addEventListener('click', () => guida(lG.getAttribute('aria-pressed') !== 'true'));
-    if (memoria.leggi('moire-esperti') === '1') esperti(true, false);
-    if (memoria.leggi('moire-guida') === '1') guida(true);
-    document.addEventListener('keydown', (e) => {
-      if (!document.body.classList.contains('guida') || e.altKey || e.ctrlKey || e.metaKey) return;
-      if (e.target.closest('input,textarea,select,button,[contenteditable],.widget')) return;
-      const dove = e.key === 'ArrowRight' ? document.body.dataset.succ : e.key === 'ArrowLeft' ? document.body.dataset.prec : null;
-      if (dove) location.href = dove;
-    });
-    // se si arriva con un'ancora dentro un approfondimento chiuso, lo si apre
     const apri = () => { const t = location.hash && document.getElementById(location.hash.slice(1)); const d = t && t.closest('details'); if (d) d.open = true; };
     addEventListener('hashchange', apri); apri();
   }

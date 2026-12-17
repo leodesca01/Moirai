@@ -187,10 +187,10 @@ export function ingresso(ctx) {
     <div class="vis-g">
       <div><h3>Stazioni</h3><p>Una sala è una fila di stazioni datate. La data sta nel margine, accanto ai segni dei fili. In testa a ogni sala un nastro mette gli eventi in ordine di tempo.</p></div>
       <div><h3>Vetrine</h3><p>Le fasce scure sono interattive: una lastra di diffrazione da ricalcolare, un allineamento da riempire, una sperimentazione da simulare. Un’etichetta dice sempre se i dati sono calcolati, simulati, reali o storici.</p></div>
-      <div><h3>Due livelli</h3><p>Il testo si legge senza formule. I riquadri <em>Per esperti</em> contengono la matematica e i dettagli di metodo; la leva <em>Livello esperto</em>, in alto, li apre tutti insieme.</p></div>
+      <div><h3>Due livelli</h3><p>Il testo si legge senza formule. I riquadri <em>Per esperti</em> contengono la matematica e i dettagli di metodo: sono chiusi, e si aprono con un clic.</p></div>
       <div><h3>Fonti</h3><p>I numeri tra parentesi quadre rimandano all’articolo originale. Il segno ✓ indica un DOI controllato sul registro degli editori. Come è stato fatto, e che cosa resta incerto, è scritto in <a href="${base}metodo.html">Metodo e limiti</a>.</p></div>
       <div><h3>Parole e persone</h3><p>I termini tecnici si aprono con una definizione breve e portano al <a href="${base}glossario.html">glossario</a>. I nomi portano alle <a href="${base}persone.html">schede biografiche</a>.</p></div>
-      <div><h3>Per chi guida</h3><p>La leva <em>Per chi guida</em> mostra in ogni sala domande e spunti per accompagnare un gruppo o una classe. Con i tasti ← e → si passa da una sala all’altra.</p></div>
+      <div><h3>Da una sala all’altra</h3><p>La striscia colorata sotto il menu porta a qualunque sala. In fondo a ogni sala un passaggio dice che cosa ne esce e porta alla precedente e alla successiva.</p></div>
     </div>
   </div>
 </section>`;
