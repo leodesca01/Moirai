@@ -28,8 +28,13 @@
   const s = (tag, attrs, ...figli) => applica(document.createElementNS('http://www.w3.org/2000/svg', tag), attrs, figli, true);
 
   /* ---------- numeri e caso ---------- */
-  const num = (x, cifre = 0) =>
-    Number.isFinite(x) ? x.toLocaleString('it-IT', { minimumFractionDigits: cifre, maximumFractionDigits: cifre }) : '–';
+  // numeri all'italiana; anche le migliaia di quattro cifre hanno il punto (4.361), come nei testi della mostra.
+  // Gli anni non passano di qui: si scrivono come sono.
+  const num = (x, cifre = 0) => {
+    if (!Number.isFinite(x)) return '–';
+    const t = x.toLocaleString('it-IT', { minimumFractionDigits: cifre, maximumFractionDigits: cifre });
+    return t.replace(/^(-?)(\d)(\d{3})(?=,|$)/, '$1$2.$3');
+  };
   // notazione scientifica leggibile: 3,2 × 10⁻⁸
   const APICI = { '-': '⁻', 0: '⁰', 1: '¹', 2: '²', 3: '³', 4: '⁴', 5: '⁵', 6: '⁶', 7: '⁷', 8: '⁸', 9: '⁹' };
   const sci = (x, cifre = 1) => {
@@ -142,6 +147,18 @@
     for (let v = Math.ceil(a / passo) * passo; v <= b + passo * 1e-9; v += passo) out.push(Math.abs(v) < passo * 1e-9 ? 0 : +v.toPrecision(12));
     return out;
   };
+  // testo leggibile negli SVG che si restringono: imposta --zoom (tra 1 e 1,6) in base alla larghezza logica w.
+  // Il testo che usa le classi w-asse o w-txt cresce di conseguenza. dopo(z) viene chiamata a ogni cambio.
+  function zoom(svg, w, dopo) {
+    const applica = (largo) => {
+      if (!(largo > 0)) return;
+      const z = Math.max(1, Math.min(1.6, w / largo));
+      svg.style.setProperty('--zoom', z.toFixed(2));
+      if (dopo) dopo(z);
+    };
+    if ('ResizeObserver' in window) new ResizeObserver(([e]) => applica(e.contentRect.width)).observe(svg);
+    return applica;
+  }
   // grafico cartesiano in SVG con assi coerenti in tutta la mostra
   function grafico({ w = 640, h: alt = 380, m = { t: 16, r: 18, b: 44, l: 54 }, x, y, titolo }) {
     const svg = s('svg', { viewBox: `0 0 ${w} ${alt}`, role: 'img', 'aria-label': titolo || 'Grafico' });
@@ -156,7 +173,9 @@
     const assi = s('g', { class: 'w-asse' });
     const tx = x.tacche || (x.log ? potenze(x.dom) : tacche(x.dom[0], x.dom[1], x.n || 6));
     const ty = y.tacche || (y.log ? potenze(y.dom) : tacche(y.dom[0], y.dom[1], y.n || 5));
-    const fx = x.fmt || ((v) => num(v, v % 1 ? 1 : 0));
+    // un asse di anni (interi tra 1000 e 2200) non prende il punto delle migliaia
+    const anni = tx.length > 0 && tx.every((v) => Number.isInteger(v) && v >= 1000 && v <= 2200);
+    const fx = x.fmt || ((v) => (anni ? String(v) : num(v, v % 1 ? 1 : 0)));
     const fy = y.fmt || ((v) => num(v, v % 1 ? 1 : 0));
     for (const v of ty) {
       assi.append(s('line', { x1: m.l, x2: w - m.r, y1: Y(v), y2: Y(v), 'stroke-dasharray': '2 4' }));
@@ -172,21 +191,15 @@
     if (etY) assi.append(etY);
     const g = s('g');
     svg.append(assi, g);
-    // quando il grafico si restringe il testo cresce in proporzione, entro un limite, e resta leggibile
-    if ('ResizeObserver' in window) {
-      new ResizeObserver(([e]) => {
-        const largo = e.contentRect.width;
-        if (!(largo > 0)) return;
-        const zoom = Math.max(1, Math.min(1.6, w / largo));
-        svg.style.setProperty('--zoom', zoom.toFixed(2));
-        // l'etichetta dell'asse y sale quanto serve per non toccare la prima tacca (può sporgere sopra il disegno)
-        if (etY) {
-          const corpo = 11.5 * zoom;
-          const sopra = Math.max(0, 1.75 * corpo - m.t - 2);
-          etY.setAttribute('y', (0.78 * corpo + 1 - sopra).toFixed(1));
-        }
-      }).observe(svg);
-    }
+    // quando il grafico si restringe il testo cresce in proporzione (zoom), e l'etichetta dell'asse y sale quanto
+    // serve per non toccare la prima tacca: il disegno si allunga verso l'alto invece di tagliarla
+    zoom(svg, w, (z) => {
+      if (!etY) return;
+      const corpo = 11.5 * z;
+      const sopra = Math.max(0, 1.75 * corpo - m.t - 2);
+      svg.setAttribute('viewBox', `0 ${(-sopra).toFixed(1)} ${w} ${(alt + sopra).toFixed(1)}`);
+      etY.setAttribute('y', (0.78 * corpo + 1 - sopra).toFixed(1));
+    });
     const linea = (punti, attrs = {}) => {
       const d = punti.map((p, i) => `${i ? 'L' : 'M'}${X(p[0]).toFixed(1)} ${Y(p[1]).toFixed(1)}`).join('');
       const el = s('path', { d, fill: 'none', stroke: 'currentColor', 'stroke-width': 2, 'stroke-linejoin': 'round', ...attrs });
@@ -360,7 +373,7 @@
     window.addEventListener('resize', () => { clearTimeout(attesa); attesa = setTimeout(aggiorna, 150); });
   }
 
-  window.Moire = { widget, stile, h, s, $, $$, num, sci, rng, normale, poisson, binomiale, cursore, scelta, bottone, campo, menu, letture, due, palco, pannello, nota, css, tela, grafico, tacche, anima, ridotto, memoria };
+  window.Moire = { widget, stile, h, s, $, $$, num, sci, rng, normale, poisson, binomiale, cursore, scelta, bottone, campo, menu, letture, due, palco, pannello, nota, css, tela, grafico, zoom, tacche, anima, ridotto, memoria };
 
   const via = () => { leve(); schede(); striscia(); figure(); monta(); };
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', via);

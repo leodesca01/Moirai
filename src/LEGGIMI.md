@@ -206,3 +206,8 @@ Rapporto finale, breve: parole, stazioni, vetrine, figure, fonti e DOI confermat
 - `node build.mjs --sala=N` non rigenera le pagine trasversali: dopo aver aggiunto persone, voci o fonti si fa un build completo prima dei controlli, altrimenti `#p-…` risulta inesistente.
 - `tools/verifica-doi.mjs` tollera una lettera di differenza nel cognome del primo autore (errori del registro), purché titolo e anno coincidano.
 - Rimandi con ancora verso sale non ancora scritte: finché la sala non esiste si rimanda alla sala intera (`{s:7|…}`), e si annota l'ancora desiderata nel rapporto finale.
+- `M.num` mette il punto anche nelle migliaia di quattro cifre (4.361), come nei testi. Gli anni non vanno passati a `M.num`: si scrivono come sono. Sugli assi di `M.grafico` le tacche che sono tutte anni (interi tra 1000 e 2200) restano senza punto.
+- `M.zoom(svg, w, dopo)` imposta `--zoom` su un SVG fatto a mano con larghezza logica `w`, come fa `M.grafico`; il testo con classe `w-txt` o dentro `.w-asse` cresce di conseguenza. `dopo(z)` viene chiamata a ogni cambio, per spostare etichette se serve.
+- In `M.grafico` l'etichetta dell'asse y non viene più tagliata: quando lo zoom cresce il disegno si allunga verso l'alto (cambia il `viewBox`). Non serve più alzare `m.t` a mano.
+- Gli apici (10⁻⁸, 10¹⁰) prendono tutti lo stesso carattere (STIX Two Math, famiglia «Apici» in testa a tutte le pile): `M.sci` si può usare anche nelle letture.
+- `tools/controlli.mjs` dà al massimo due minuti a ogni pagina per larghezza: una vetrina bloccata (ciclo infinito) viene segnalata invece di fermare tutto.

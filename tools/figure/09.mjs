@@ -48,11 +48,14 @@ const freccia = (x1, y1, x2, y2, cls = 'fg2') => {
       }
       return v;
     };
+    // ogni riga è scalata sul suo picco più alto, così le lettere restano sopra il tracciato
+    let tetto = 0;
+    for (let c = 0; c < 4; c++) for (let k = 0; k <= 300; k++) tetto = Math.max(tetto, val(c, t0 + ((t1 - t0) * k) / 300));
     for (let c = 0; c < 4; c++) {
       let d = '';
       for (let k = 0; k <= 300; k++) {
         const t = t0 + ((t1 - t0) * k) / 300;
-        d += `${k ? 'L' : 'M'}${f(X(t))} ${f(riga.y - val(c, t) * alt)}`;
+        d += `${k ? 'L' : 'M'}${f(X(t))} ${f(riga.y - (val(c, t) / tetto) * alt)}`;
       }
       s += `<path class="pi ${BASI[c]}" d="${d}"/>`;
     }

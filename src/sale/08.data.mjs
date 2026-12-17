@@ -8,7 +8,7 @@ export default {
     parole: ['enzima di restrizione', 'DNA ricombinante', 'sequenziamento', 'PCR', 'impronta genetica'],
     ereditaTitolo: 'Che cosa esce da questa sala',
     eredita:
-      '<p>Nel 1990 un biologo sa tagliare il DNA dove vuole, incollarlo in un batterio, copiarlo a piacere e leggerne alcune centinaia di basi alla volta, con strumenti che cominciano a scrivere da soli su un calcolatore. Ha trovato geni di malattie partendo soltanto dalla loro posizione. Ma un gene come quello della fibrosi cistica è costato anni di cammino lungo il cromosoma, e un genoma umano conta circa tre miliardi di basi. Leggerlo tutto è un’impresa di un altro ordine di grandezza: industriale, statistica e informatica insieme. È la {s:9|sala IX}.</p>',
+      '<p>Nel 1990 un biologo sa tagliare il DNA dove vuole, incollarlo in un batterio, copiarlo a piacere e leggerne alcune centinaia di basi alla volta, con strumenti che cominciano a scrivere da soli su un calcolatore. Ha trovato geni di malattie partendo soltanto dalla loro posizione. Ma un gene come quello della fibrosi cistica è costato anni di cammino lungo il cromosoma, e un genoma umano conta circa tre miliardi di basi. Leggerlo tutto è un’impresa di un altro ordine di grandezza: industriale, statistica e informatica insieme. È la {s:9#progetto|sala IX}.</p>',
   },
 
   eventi: [

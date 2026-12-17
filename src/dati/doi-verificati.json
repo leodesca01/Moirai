@@ -3924,6 +3924,21 @@
   "firma": "a low number wins the genesweep pool 2003 pennisi e",
   "motivo": "DOI inesistente"
  },
+ "10.1126/science.300.5625.1484b": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "a low number wins the genesweep pool 2003 pennisi e",
+  "registro": "Crossref",
+  "titolo": "A Low Number Wins the GeneSweep Pool",
+  "anni": [
+   2003,
+   2003,
+   2003
+  ],
+  "rivista": "Science",
+  "vol": "300",
+  "pagine": "1484-1484"
+ },
  "10.1126/science.3033825": {
   "ok": true,
   "data": "2026-12-17",
@@ -4074,6 +4089,21 @@
   "vol": "269",
   "pagine": "496-512"
  },
+ "10.1126/science.8310287": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "nih drops bid for gene patents 1994 anderson c",
+  "registro": "Crossref",
+  "titolo": "NIH Drops Bid for Gene Patents",
+  "anni": [
+   1994,
+   1994,
+   1994
+  ],
+  "rivista": "Science",
+  "vol": "263",
+  "pagine": "909-910"
+ },
  "10.1126/science.97.2510.137": {
   "ok": true,
   "data": "2026-12-17",
@@ -4088,6 +4118,21 @@
   "rivista": "Science",
   "vol": "97",
   "pagine": "137-138"
+ },
+ "10.1126/science.abj6987": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "the complete sequence of a human genome 2022 nurk s koren s rhie a et al",
+  "registro": "Crossref",
+  "titolo": "The complete sequence of a human genome",
+  "anni": [
+   2022,
+   2022,
+   2022
+  ],
+  "rivista": "Science",
+  "vol": "376",
+  "pagine": "44-53"
  },
  "10.1128/jb.63.3.399-406.1952": {
   "ok": true,

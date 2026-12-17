@@ -1,3 +1,6 @@
+/* apici (10⁻⁸, 10¹⁰): nessun carattere della mostra li ha tutti, li prende tutti da STIX Two Math
+   così non escono a altezze diverse; il file si scarica solo dove servono */
+@font-face{font-family:'Apici';font-style:normal;font-weight:100 900;font-display:swap;src:url(../fonts/stix-two-math.woff2) format('woff2');unicode-range:U+00B2-00B3,U+00B9,U+2070-207F}
 /* MOIRE
    VOCE     una mostra divulgativa: curiosa, precisa, senza enfasi; la formula c'è, un livello più sotto
    IDEA     ogni sala è dipinta con il colorante o il supporto della sua epoca (carminio, pellicola, etidio, viridis…);
@@ -15,9 +18,9 @@
   --mol-l:#F0708F;--calc-l:#7FA6F5;--mis-l:#E8B23A;
   --nA:#2E9E5B;--nC:#2F6FDE;--nG:#C98A04;--nT:#D9432B;
   --wall:#0E1012;--on:#ECE8DF;--on2:#A7A69F;--acc:#3D4C63;--luce:#FFB84D;
-  --testo:"STIX Two Text","STIX Two","Times New Roman",Times,serif;
-  --mono:"IBM Plex Mono",ui-monospace,"SF Mono",Menlo,Consolas,monospace;
-  --num:"Xanh Mono","IBM Plex Mono",ui-monospace,monospace;
+  --testo:"Apici","STIX Two Text","STIX Two","Times New Roman",Times,serif;
+  --mono:"Apici","IBM Plex Mono",ui-monospace,"SF Mono",Menlo,Consolas,monospace;
+  --num:"Apici","Xanh Mono","IBM Plex Mono",ui-monospace,monospace;
   --col:37rem;
 }
 *{box-sizing:border-box;min-width:0}
@@ -564,5 +567,3 @@ table.tab{border-collapse:collapse;font-size:15.5px;line-height:1.35;width:100%}
 
 /* l'attributo hidden vince sempre, anche dove una regola imposta display */
 [hidden]{display:none!important}
-/* i grafici delle vetrine lasciano sporgere l'etichetta dell'asse y */
-.widget svg:has(>.w-asse){overflow:visible}
