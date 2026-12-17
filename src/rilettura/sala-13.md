@@ -29,3 +29,6 @@ Gelsinger (13 e 17 settembre 1999, 18 anni), Ashanti DeSilva (14 settembre 1990)
 - Nusinersen: «121 neonati» sono i trattati in ENDEAR (80 e 41); l’analisi finale del NEJM ne conta 110.
 - La data di Ashanti: una scheda NIH dà il 19 settembre; genome.gov e il Clinical Center il 14.
 - Non ho letto direttamente Lander 2016 (cell.com non scaricabile) né Ishino 1987 (cinque ripetizioni di 29 basi separate da 32: confermato solo da retrospettive).
+
+## Dopo la seconda lettura
+- Il curatore ha applicato alla vetrina `clinica` le correzioni segnalate: Elevidys approvato il 22 giugno 2023; Glybera con l'autorizzazione non rinnovata nel 2017 e i 53.000 euro per fiala come prezzo richiesto nel 2014; Hemgenix con i 54 pazienti dello studio HOPE-B; Zynteglo con 36 pazienti valutabili su 41 trattati.
