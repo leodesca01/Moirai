@@ -11,10 +11,10 @@
 
   M.stile('13-brevetti', `
 .bv-det{min-height:150px;font-size:15px;line-height:1.45}
-.bv-det h4{margin:0 0 4px;font-size:16px}
+.bv-det h4{margin:0 0 4px;font-size:16.5px;font-weight:650;line-height:1.25}
 .bv-det .bv-q{font:500 12px var(--mono);color:var(--w-fg2);margin:0 0 6px}
 .bv-det .bv-d{font-size:13px;color:var(--w-fg2);margin:8px 0 0}
-.bv-lista{display:grid;gap:4px;max-height:260px;overflow:auto;margin:0;padding:0;list-style:none}
+.bv-lista{display:grid;gap:4px;max-height:260px;overflow:auto;margin:0 0 10px;padding:0;list-style:none;scrollbar-width:thin}
 .bv-lista button{width:100%;text-align:left;background:transparent;border:1px solid var(--w-riga);border-radius:8px;color:var(--w-fg);padding:5px 9px;font:inherit;font-size:14px;cursor:pointer}
 .bv-lista button[aria-pressed=true]{border-color:var(--w-acc);background:color-mix(in srgb,var(--w-acc) 14%,transparent)}
 `);
@@ -54,25 +54,49 @@
       svg.append(s('line', { x1: X(a), x2: X(a), y1: mt - 6, y2: Hh - mb, stroke: 'var(--w-riga)', 'stroke-dasharray': '2 4' }));
       svg.append(s('text', { x: X(a), y: Hh - 10, 'text-anchor': 'middle', class: 'w-txt', fill: 'var(--w-fg2)', text: String(a) }));
     }
-    CORSIE.forEach((n, c) => {
+    const nomiCorsie = CORSIE.map((n, c) => {
       svg.append(s('line', { x1: ml, x2: W - mr, y1: Y(c), y2: Y(c), stroke: 'var(--w-riga)' }));
-      svg.append(s('text', { x: ml + 2, y: Y(c) - 9, class: 'w-txt', fill: 'var(--w-fg2)', text: n }));
+      const t = s('text', { x: ml + 2, y: Y(c) - 15, class: 'w-txt', fill: 'var(--w-fg2)', text: n });
+      svg.append(t);
+      return t;
     });
     const colori = ['var(--calc-l)', 'var(--mol-l)', 'var(--w-acc)', 'var(--mis-l)'];
+    // due eventi a pochi giorni di distanza nella stessa corsia (dicembre 2012 e gennaio 2013): un pallino sale e
+    // l'altro scende di un raggio, così si vedono e si cliccano tutti e due
+    const sopra = EV.map(() => 0);
+    EV.forEach((e, i) => { const j = i - 1; if (j >= 0 && EV[j].c === e.c && X(e.t) - X(EV[j].t) < 14 && !sopra[j]) { sopra[j] = -1; sopra[i] = 1; } });
     EV.forEach((e, i) => {
-      const dx = (i % 2 ? 0 : 0);
-      const p = s('circle', { cx: X(e.t) + dx, cy: Y(e.c), r: 6.5, fill: colori[e.c], stroke: 'var(--w-bg)', 'stroke-width': 2, style: { cursor: 'pointer' }, on: { click: () => scegli(i) } });
+      const p = s('circle', { cx: X(e.t), cy: Y(e.c), r: 6.5, fill: colori[e.c], stroke: 'var(--w-bg)', 'stroke-width': 2, style: { cursor: 'pointer' }, on: { click: () => scegli(i) } });
       p.append(s('title', { text: `${e.q}: ${e.titolo}` }));
       svg.append(p);
       punti.push(p);
     });
+    // sullo schermo stretto il disegno si restringe: testo (w-txt) e pallini crescono con lo zoom
+    let z = 1;
+    const raggio = (k) => 6.5 * Math.min(z, 1.5) + (k === sel ? 3 * z : 0);
+    const disponi = () => {
+      punti.forEach((p, k) => {
+        p.setAttribute('r', raggio(k).toFixed(1));
+        p.setAttribute('cy', (Y(EV[k].c) + sopra[k] * (6.5 * Math.min(z, 1.5) + 0.5)).toFixed(1));
+        p.setAttribute('stroke', k === sel ? 'var(--w-fg)' : 'var(--w-bg)');
+      });
+      nomiCorsie.forEach((t, c) => t.setAttribute('y', (Y(c) - 8 - 7 * z).toFixed(1)));
+    };
+    M.zoom(svg, W, (v) => { z = v; disponi(); });
 
     function scegli(i) {
       sel = i;
       const e = EV[i];
       det.replaceChildren(h('p', { class: 'bv-q', text: `${e.q} · ${CORSIE[e.c]}` }), h('h4', { text: e.titolo }), h('p', { text: e.d }), h('p', { class: 'bv-d', text: `Documento: ${e.doc}` }));
-      punti.forEach((p, k) => { p.setAttribute('r', k === i ? 9.5 : 6.5); });
+      disponi();
+      svg.append(punti[i]); // il pallino scelto passa davanti agli altri
       bott.forEach((b, k) => b.setAttribute('aria-pressed', k === i ? 'true' : 'false'));
+      // l'elenco scorre fino alla voce scelta, senza muovere la pagina
+      const b = bott[i], l = b.closest('.bv-lista');
+      if (l && l.clientHeight) {
+        if (b.offsetTop < l.scrollTop) l.scrollTop = b.offsetTop;
+        else if (b.offsetTop + b.offsetHeight > l.scrollTop + l.clientHeight) l.scrollTop = b.offsetTop + b.offsetHeight - l.clientHeight;
+      }
     }
     const lista = h('ul', { class: 'bv-lista' }, ...EV.map((e, i) => {
       const b = h('button', { type: 'button', 'aria-pressed': 'false', text: `${e.q}: ${e.titolo}`, on: { click: () => scegli(i) } });
