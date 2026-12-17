@@ -279,7 +279,7 @@ table.tab{border-collapse:collapse;font-size:15.5px;line-height:1.35;width:100%}
 .w-nota{font-size:14.5px;line-height:1.45;color:var(--w-fg2);margin:0}
 .w-nota b{color:var(--w-fg)}
 .w-seq{font:500 15px/1.6 var(--mono);letter-spacing:.06em;word-break:break-all}
-.w-asse text,.w-txt{font:500 11.5px var(--mono);fill:var(--w-fg2)}
+.w-asse text,.w-txt{font:500 calc(11.5px*var(--zoom,1)) var(--mono);fill:var(--w-fg2)}
 .w-asse line,.w-asse path{stroke:var(--w-riga);fill:none}
 .w-dida{color:var(--w-fg2)}
 
@@ -549,3 +549,11 @@ table.tab{border-collapse:collapse;font-size:15.5px;line-height:1.35;width:100%}
 
 /* formula in riga con la punteggiatura che la segue: non si spezzano */
 .nb{white-space:nowrap}
+
+/* figure su schermi stretti: il disegno non scende sotto l'80% della sua misura, piuttosto scorre di lato */
+@media (max-width:640px){
+  .fig-art{overflow-x:auto;overflow-y:hidden;scrollbar-width:thin;-webkit-overflow-scrolling:touch}
+  .fig-art>svg{min-width:calc(var(--vw,0)*.8px)}
+  .fig-art.scorre{box-shadow:inset -14px 0 12px -12px color-mix(in srgb,var(--ink) 28%,transparent)}
+  .fig-art.scorre:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+}

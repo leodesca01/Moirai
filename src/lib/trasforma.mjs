@@ -118,7 +118,10 @@ export function trasforma(src, ctx) {
 
   h = h.replace(/<fig\b([^>]*)>([\s\S]*?)<\/fig>/g, (_, a, cap) => {
     const o = attr(a);
-    const svg = figura(o.src).replace(/<svg/, `<svg role="img" aria-label="${esc(o.alt || '')}"`);
+    const grezzo = figura(o.src);
+    // larghezza del disegno in unità proprie: su schermi stretti la figura non scende sotto una scala leggibile
+    const vw = (grezzo.match(/viewBox="[\d.\-]+ [\d.\-]+ ([\d.]+) /) || [])[1];
+    const svg = grezzo.replace(/<svg/, `<svg role="img" aria-label="${esc(o.alt || '')}"${vw ? ` style="--vw:${Math.round(vw)}"` : ''}`);
     if (!o.alt) avviso(`${dove}: figura ${o.src} senza testo alternativo`);
     return `<figure class="fig${o.larga ? ' fig-larga' : ''}${o.stretta ? ' fig-stretta' : ''}"><div class="fig-art">${svg}</div>${
       cap.trim() ? `<figcaption>${cap.trim()}</figcaption>` : ''

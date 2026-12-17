@@ -166,6 +166,13 @@
     if (y.etichetta) assi.append(s('text', { x: 4, y: 11, text: y.etichetta }));
     const g = s('g');
     svg.append(assi, g);
+    // quando il grafico si restringe il testo cresce in proporzione, entro un limite, e resta leggibile
+    if ('ResizeObserver' in window) {
+      new ResizeObserver(([e]) => {
+        const largo = e.contentRect.width;
+        if (largo > 0) svg.style.setProperty('--zoom', Math.max(1, Math.min(1.6, w / largo)).toFixed(2));
+      }).observe(svg);
+    }
     const linea = (punti, attrs = {}) => {
       const d = punti.map((p, i) => `${i ? 'L' : 'M'}${X(p[0]).toFixed(1)} ${Y(p[1]).toFixed(1)}`).join('');
       const el = s('path', { d, fill: 'none', stroke: 'currentColor', 'stroke-width': 2, 'stroke-linejoin': 'round', ...attrs });
@@ -326,9 +333,22 @@
     if (c && st && st.scrollWidth > st.clientWidth) st.scrollLeft = c.parentElement.offsetLeft - st.clientWidth / 2 + c.offsetWidth / 2;
   }
 
+  /* ---------- figure: se scorrono in orizzontale devono essere raggiungibili da tastiera ---------- */
+  function figure() {
+    const aggiorna = () => {
+      for (const f of document.querySelectorAll('.fig-art')) {
+        if (f.scrollWidth > f.clientWidth + 1) { f.tabIndex = 0; f.classList.add('scorre'); }
+        else { f.removeAttribute('tabindex'); f.classList.remove('scorre'); }
+      }
+    };
+    aggiorna();
+    let attesa = 0;
+    window.addEventListener('resize', () => { clearTimeout(attesa); attesa = setTimeout(aggiorna, 150); });
+  }
+
   window.Moire = { widget, stile, h, s, $, $$, num, sci, rng, normale, poisson, binomiale, cursore, scelta, bottone, campo, menu, letture, due, palco, pannello, nota, css, tela, grafico, tacche, anima, ridotto, memoria };
 
-  const via = () => { leve(); schede(); striscia(); monta(); };
+  const via = () => { leve(); schede(); striscia(); figure(); monta(); };
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', via);
   else via();
 })();

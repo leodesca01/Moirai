@@ -2,7 +2,7 @@
 /* Sala III. Il test di fluttuazione (Luria e Delbrück, 1943).
    Simulazione: ogni coltura parte da una cellula e raddoppia G volte; a ogni generazione i nuovi mutanti
    sono di Poisson e ciascuno lascia un clone che raddoppia fino alla fine. Sotto l'ipotesi dell'adattamento
-   i resistenti sono estratti da una Poisson con la stessa media attesa (m·G/2).
+   i resistenti sono estratti da una Poisson con la media osservata nelle colture simulate con mutazione.
    Dati storici: Luria S.E., Delbrück M. (1943) Genetics 28, 491–511, tabelle 1, 2 e 3. I conteggi sono
    trascritti dalle tabelle; medie e varianze sono quelle riportate nell'articolo (per le tabelle 2 e 3
    la varianza è «corretta per il campionamento»). */
@@ -29,7 +29,6 @@
   const corto = (x) => (x < 1000 ? String(x) : x < 9950 ? `${num(x / 1000, 1)}k` : `${num(x / 1000, 0)}k`);
 
   function coltura(r, ipotesi, m) {
-    if (ipotesi === 'adatta') return M.poisson(r, (m * G) / 2);
     const mu = m / (2 ** (G + 1) - 2); // probabilità di mutazione per cellula figlia
     let x = 0;
     for (let i = 0; i < G; i++) x += M.poisson(r, mu * 2 ** (i + 1)) * 2 ** (G - i - 1);
@@ -119,7 +118,8 @@
 
     function aggiorna() {
       const storici = stato.modo === 'storici';
-      nC.el.hidden = storici; nM.el.hidden = storici; nuovo.hidden = storici; scegli.el.hidden = !storici;
+      for (const e of [nC.el, nM.el, nuovo]) e.style.display = storici ? 'none' : '';
+      scegli.el.style.display = storici ? '' : 'none';
       if (storici) {
         const d = STORICI.find((e) => e.id === stato.storico);
         titG.textContent = d.stessa ? 'Campioni di una stessa coltura, 1943' : 'Colture separate, 1943';
@@ -129,15 +129,19 @@
           : `Colture separate: la varianza è <b>${num(d.vr / d.media, 0)} volte</b> la media${d.x ? ` (${dispersione(d.x)})` : ''}. Una legge di Poisson con questa media non darebbe mai una coltura con ${d.x ? num(max) : 'più di 500'} resistenti. Le mutazioni sono nate prima, a caso.`;
         return;
       }
-      const r = M.rng(stato.seme * 7919 + (stato.modo === 'muta' ? 1 : 2));
-      const x = Array.from({ length: stato.C }, () => coltura(r, stato.modo, stato.m));
+      // le colture con mutazione casuale; l'adattamento ne riprende la media osservata, così il confronto è alla pari
+      const r = M.rng(stato.seme * 7919 + 1);
+      const mutanti = Array.from({ length: stato.C }, () => coltura(r, 'muta', stato.m));
+      const pari = Math.max(0.2, M.stat.media(mutanti));
+      const r2 = M.rng(stato.seme * 7919 + 2);
+      const x = stato.modo === 'muta' ? mutanti : Array.from({ length: stato.C }, () => M.poisson(r2, pari));
       const media = M.stat.media(x), vr = M.stat.varianza(x);
       titG.textContent = stato.modo === 'muta' ? 'Simulazione: mutazione casuale' : 'Simulazione: adattamento';
       disegna({ x, media, vr });
-      const atteso = num((stato.m * G) / 2, 0);
+      if (media === 0) { esito.textContent = 'In questa estrazione nessuna coltura contiene resistenti. Aumenta le colture o le mutazioni attese, oppure estrai di nuovo.'; return; }
       esito.innerHTML = stato.modo === 'adatta'
-        ? `Ogni batterio ha la stessa probabilità di adattarsi: in media ${atteso} resistenti per coltura, e nessuna coltura si allontana molto. <b>Varianza e media quasi coincidono</b> (${dispersione(x)}).`
-        : `In media sono attesi ancora ${atteso} resistenti per coltura, ma arrivano a blocchi: una mutazione nata a metà della crescita lascia 512 discendenti, una nata all’ultima divisione ne lascia uno. <b>La varianza è ${num(vr / media, 0)} volte la media</b> (${media > 0 ? dispersione(x) : 'nessun resistente'}).`;
+        ? `Ogni batterio ha la stessa probabilità di adattarsi. La media è quella delle colture con mutazione, ma nessuna coltura se ne allontana molto: <b>varianza e media quasi coincidono</b> (${dispersione(x)}).`
+        : `I resistenti arrivano a blocchi: una mutazione nata a metà della crescita lascia 512 discendenti, una nata all’ultima divisione ne lascia uno. <b>La varianza è ${num(vr / media, 0)} volte la media</b> (${media > 0 ? dispersione(x) : 'nessun resistente'}).`;
     }
 
     const modo = M.scelta({
@@ -159,7 +163,7 @@
         ),
         M.pannello(modo.el, scegli.el, nC.el, nM.el, nuovo, let_.el, esito)
       ),
-      M.nota('Simulazione: ogni coltura parte da una cellula e raddoppia 20 volte, fino a circa un milione. A ogni generazione i nuovi mutanti sono estratti da una Poisson, e ciascuno lascia un clone che raddoppia fino alla fine; con l’adattamento i resistenti vengono da una Poisson con la stessa media attesa. Dati del 1943: conteggi, medie e varianze delle tabelle 1, 2 e 3 di Luria e Delbrück. Nella tabella 3 i conteggi sono pubblicati solo per classi.')
+      M.nota('Simulazione: ogni coltura parte da una cellula e raddoppia 20 volte, fino a circa un milione. A ogni generazione i nuovi mutanti sono estratti da una Poisson, e ciascuno lascia un clone che raddoppia fino alla fine; con l’adattamento i resistenti vengono da una Poisson che ha la media osservata nelle colture con mutazione. Dati del 1943: conteggi, medie e varianze delle tabelle 1, 2 e 3 di Luria e Delbrück. Nella tabella 3 i conteggi sono pubblicati solo per classi.')
     );
     aggiorna();
   });
