@@ -38,8 +38,8 @@
   ['X', 156040895, 154893034, 154259566, [], [58.61,62.41], 17],
   ['Y', 57227415, 26415048, 62460029, [[26.67,56.67,'e']], [10.32,10.54], 56],
   ];
-  const TIPI = { b: 'braccio corto', e: 'eterocromatina', g: 'buco tra contig', t: 'telomero' };
-  const COL = { b: 'var(--mol-l)', e: 'var(--calc-l)', g: 'var(--w-acc)', t: 'var(--w-acc)' };
+  const TIPI = { b: 'braccio corto', e: 'eterocromatina', g: 'giunture tra contig', t: 'telomero' };
+  const COL = { b: 'var(--mol-l)', e: 'var(--mis-l)', g: 'var(--nG)', t: 'var(--nG)' };
 
   M.stile('17-mancava', `
 .mc-riga{cursor:pointer;outline:none}
@@ -59,7 +59,7 @@
     const asse = s('g', { class: 'w-asse' });
     for (const v of [0, 50, 100, 150, 200, 250]) {
       asse.append(s('line', { x1: X(v), x2: X(v), y1: T - 4, y2: H - 26, 'stroke-dasharray': '2 4' }));
-      asse.append(s('text', { x: X(v), y: H - 10, 'text-anchor': 'middle', text: v ? `${v} Mb` : '0' }));
+      asse.append(s('text', { x: X(v), y: H - 10, 'text-anchor': v === 250 ? 'end' : 'middle', text: v ? `${v} Mb` : '0' }));
     }
     svg.append(asse);
     const righe = [];
@@ -121,7 +121,7 @@
       if (i < 0) esito.innerHTML = `In GRCh38 restano ${num(nb)} buchi per ${num(buchi / 1e6)} milioni di basi segnate con N, e ${num(cen / 1e6)} milioni di basi di centromeri ricostruiti da un modello. T2T-CHM13 non ha buchi.`;
       else {
         const tipi = [...new Set(C[i][4].map((b) => TIPI[b[2]]))];
-        const qui = tipi.length ? `i buchi maggiori sono di ${tipi.join(' e ')}` : 'nessun buco supera i 200.000 basi';
+        const qui = tipi.length ? `i buchi maggiori: ${tipi.join(', ')}` : 'nessun buco supera i 200.000 basi';
         const extra = C[i][0] === 'Y' ? ' Il cromosoma Y di T2T viene da un’altra persona, HG002, perché le cellule CHM13 non hanno Y.' : (C[i][0] === 'X' ? ' Qui T2T è un po’ più corto della lunghezza totale di GRCh38: le due referenze vengono da persone diverse, e la lunghezza dei tratti ripetuti cambia da persona a persona.' : '');
         esito.innerHTML = `Cromosoma <b>${C[i][0]}</b>: in GRCh38 ${num(C[i][6])} buchi; ${qui}.${extra}`;
       }
