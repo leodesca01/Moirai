@@ -124,6 +124,52 @@
   "vol": "14",
   "pagine": "43-59"
  },
+ "10.1002/pro.4353": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "alphafold2 fails to predict protein fold switching 2022 chakravarty d porter l l",
+  "registro": "Crossref",
+  "titolo": "<scp>AlphaFold2</scp>\n                    fails to predict protein fold switching",
+  "anni": [
+   2022,
+   2022,
+   2022,
+   2022
+  ],
+  "rivista": "Protein Science",
+  "vol": "31"
+ },
+ "10.1002/prot.340180402": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "correlated mutations and residue contacts in proteins 1994 gobel u sander c schneider r valencia a",
+  "registro": "Crossref",
+  "titolo": "Correlated mutations and residue contacts in proteins",
+  "anni": [
+   1994,
+   2004,
+   1994,
+   1994
+  ],
+  "rivista": "Proteins: Structure, Function, and Bioinformatics",
+  "vol": "18",
+  "pagine": "309-317"
+ },
+ "10.1002/prot.340230303": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "a large scale experiment to assess protein structure prediction methods 1995 moult j pedersen j t judson r fidelis k",
+  "registro": "Crossref",
+  "titolo": "A large‐scale experiment to assess protein structure prediction methods",
+  "anni": [
+   1995,
+   2004,
+   1995,
+   1995
+  ],
+  "rivista": "Proteins: Structure, Function, and Bioinformatics",
+  "vol": "23"
+ },
  "10.1002/rcm.1290020802": {
   "ok": true,
   "data": "2026-12-17",
@@ -139,6 +185,21 @@
   "rivista": "Rapid Communications in Mass Spectrometry",
   "vol": "2",
   "pagine": "151-153"
+ },
+ "10.1006/jmbi.1993.1413": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "prediction of protein secondary structure at better than 70 accuracy 1993 rost b sander c",
+  "registro": "Crossref",
+  "titolo": "Prediction of Protein Secondary Structure at Better than 70% Accuracy",
+  "anni": [
+   1993,
+   1993,
+   1993
+  ],
+  "rivista": "Journal of Molecular Biology",
+  "vol": "232",
+  "pagine": "584-599"
  },
  "10.1006/jmbi.1994.1104": {
   "ok": true,
@@ -169,6 +230,21 @@
   "rivista": "Journal of Molecular Biology",
   "vol": "268",
   "pagine": "78-94"
+ },
+ "10.1006/jmbi.1997.0959": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "assembly of protein tertiary structures from fragments with similar local sequences using simulated annealing and bayesian scoring functions 1997 simons k t kooperberg c huang e baker d",
+  "registro": "Crossref",
+  "titolo": "Assembly of protein tertiary structures from fragments with similar local sequences using simulated annealing and bayesian scoring functions",
+  "anni": [
+   1997,
+   1997,
+   1997
+  ],
+  "rivista": "Journal of Molecular Biology",
+  "vol": "268",
+  "pagine": "209-225"
  },
  "10.1007/978-1-4899-4541-9": {
   "ok": true,
@@ -610,6 +686,21 @@
   "rivista": "Journal of Molecular Biology",
   "vol": "162",
   "pagine": "729-773"
+ },
+ "10.1016/0022-2836(87)90679-6": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "structure of ubiquitin refined at 1 8 a resolution 1987 vijay kumar s bugg c e cook w j",
+  "registro": "Crossref",
+  "titolo": "Structure of ubiquitin refined at 1.8 Å resolution",
+  "anni": [
+   1987,
+   1987,
+   1987
+  ],
+  "rivista": "Journal of Molecular Biology",
+  "vol": "194",
+  "pagine": "531-544"
  },
  "10.1016/0022-5193(65)90083-4": {
   "ok": true,
@@ -1181,6 +1272,21 @@
   "vol": "3",
   "pagine": "318-356"
  },
+ "10.1016/s0022-2836(63)80023-6": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "stereochemistry of polypeptide chain configurations 1963 ramachandran g n ramakrishnan c sasisekharan v",
+  "registro": "Crossref",
+  "titolo": "Stereochemistry of polypeptide chain configurations",
+  "anni": [
+   1963,
+   1963,
+   1963
+  ],
+  "rivista": "Journal of Molecular Biology",
+  "vol": "7",
+  "pagine": "95-99"
+ },
  "10.1016/s0022-2836(65)80098-5": {
   "ok": true,
   "data": "2026-12-17",
@@ -1440,6 +1546,22 @@
   "vol": "60",
   "pagine": "2299-2301"
  },
+ "10.1021/bi00699a002": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "prediction of protein conformation 1974 chou p y fasman g d",
+  "registro": "Crossref",
+  "titolo": "Prediction of protein conformation",
+  "anni": [
+   1974,
+   2002,
+   1974,
+   1974
+  ],
+  "rivista": "Biochemistry",
+  "vol": "13",
+  "pagine": "222-245"
+ },
  "10.1021/bi00740a018": {
   "ok": true,
   "data": "2026-12-17",
@@ -1471,6 +1593,22 @@
   "rivista": "Journal of Chemical Education",
   "vol": "76",
   "pagine": "378"
+ },
+ "10.1021/ma00200a030": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "a lattice statistical mechanics model of the conformational and sequence spaces of proteins 1989 lau k f dill k a",
+  "registro": "Crossref",
+  "titolo": "A lattice statistical mechanics model of the conformational and sequence spaces of proteins",
+  "anni": [
+   1989,
+   2002,
+   1989,
+   1989
+  ],
+  "rivista": "Macromolecules",
+  "vol": "22",
+  "pagine": "3986-3997"
  },
  "10.1023/a:1004394418084": {
   "ok": true,
@@ -1670,6 +1808,22 @@
   "vol": "180",
   "pagine": "326-328"
  },
+ "10.1038/181662a0": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "a three dimensional model of the myoglobin molecule obtained by x ray analysis 1958 kendrew j c bodo g dintzis h m parrish r g wyckoff h phillips d c",
+  "registro": "Crossref",
+  "titolo": "A Three-Dimensional Model of the Myoglobin Molecule Obtained by X-Ray Analysis",
+  "anni": [
+   1958,
+   1958,
+   1958,
+   1958
+  ],
+  "rivista": "Nature",
+  "vol": "181",
+  "pagine": "662-666"
+ },
  "10.1038/182596a0": {
   "ok": true,
   "data": "2026-12-17",
@@ -1684,6 +1838,21 @@
   "rivista": "Nature",
   "vol": "182",
   "pagine": "596-596"
+ },
+ "10.1038/185422a0": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "structure of myoglobin a three dimensional fourier synthesis at 2 a resolution 1960 kendrew j c dickerson r e strandberg b e hart r g davies d r phillips d c shore v c",
+  "registro": "Crossref",
+  "titolo": "Structure of Myoglobin: A Three-Dimensional Fourier Synthesis at 2 Å. Resolution",
+  "anni": [
+   1960,
+   1960,
+   1960
+  ],
+  "rivista": "Nature",
+  "vol": "185",
+  "pagine": "422-427"
  },
  "10.1038/190576a0": {
   "ok": true,
@@ -1836,6 +2005,22 @@
   "vol": "248",
   "pagine": "787-788"
  },
+ "10.1038/253694a0": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "computer simulation of protein folding 1975 levitt m warshel a",
+  "registro": "Crossref",
+  "titolo": "Computer simulation of protein folding",
+  "anni": [
+   1975,
+   1975,
+   1975,
+   1975
+  ],
+  "rivista": "Nature",
+  "vol": "253",
+  "pagine": "694-698"
+ },
  "10.1038/256495a0": {
   "ok": true,
   "data": "2026-12-17",
@@ -1881,6 +2066,21 @@
   "rivista": "Nature",
   "vol": "265",
   "pagine": "687-695"
+ },
+ "10.1038/267585a0": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "dynamics of folded proteins 1977 mccammon j a gelin b r karplus m",
+  "registro": "Crossref",
+  "titolo": "Dynamics of folded proteins",
+  "anni": [
+   1977,
+   1977,
+   1977
+  ],
+  "rivista": "Nature",
+  "vol": "267",
+  "pagine": "585-590"
  },
  "10.1038/271501a0": {
   "ok": true,
@@ -2464,6 +2664,38 @@
   "vol": "616",
   "pagine": "657-660"
  },
+ "10.1038/d41586-024-01463-0": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "alphafold3 why did nature publish it without its code 2024 nature editoriale",
+  "registro": "Crossref",
+  "titolo": "AlphaFold3 — why did Nature publish it without its code?",
+  "anni": [
+   2024,
+   2024,
+   2024,
+   2024
+  ],
+  "rivista": "Nature",
+  "vol": "629",
+  "pagine": "728-728"
+ },
+ "10.1038/d41586-024-03708-4": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "ai protein prediction tool alphafold3 is now more open 2024 callaway e",
+  "registro": "Crossref",
+  "titolo": "AI protein-prediction tool AlphaFold3 is now more open",
+  "anni": [
+   2024,
+   2024,
+   2024,
+   2024
+  ],
+  "rivista": "Nature",
+  "vol": "635",
+  "pagine": "531-532"
+ },
  "10.1038/gim.2015.30": {
   "ok": true,
   "data": "2026-12-17",
@@ -2741,7 +2973,7 @@
   "pagine": "311-317"
  },
  "10.1038/nature08821": {
-  "ok": false,
+  "ok": true,
   "data": "2026-12-17",
   "firma": "a human gut microbial gene catalogue established by metagenomic sequencing 2010 qin j li r raes j et al",
   "registro": "Crossref",
@@ -2754,6 +2986,21 @@
   "rivista": "Nature",
   "vol": "464",
   "pagine": "59-65"
+ },
+ "10.1038/nature09304": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "predicting protein structures with a multiplayer online game 2010 cooper s khatib f treuille a barbero j lee j beenen m leaver fay a baker d popovic z giocatori di foldit",
+  "registro": "Crossref",
+  "titolo": "Predicting protein structures with a multiplayer online game",
+  "anni": [
+   2010,
+   2010,
+   2010
+  ],
+  "rivista": "Nature",
+  "vol": "466",
+  "pagine": "756-760"
  },
  "10.1038/nature09710": {
   "ok": true,
@@ -2818,6 +3065,22 @@
   "rivista": "Nature",
   "vol": "501",
   "pagine": "373-379"
+ },
+ "10.1038/nature12822": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "structure of the trpv1 ion channel determined by electron cryo microscopy 2013 liao m cao e julius d cheng y",
+  "registro": "Crossref",
+  "titolo": "Structure of the TRPV1 ion channel determined by electron cryo-microscopy",
+  "anni": [
+   2013,
+   2013,
+   2013,
+   2013
+  ],
+  "rivista": "Nature",
+  "vol": "504",
+  "pagine": "107-112"
  },
  "10.1038/nature12886": {
   "ok": true,
@@ -3135,6 +3398,21 @@
   ],
   "rivista": "Nature Communications",
   "vol": "8"
+ },
+ "10.1038/newbio233223b0": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "crystallography protein data bank 1971 nature new biology",
+  "registro": "Crossref",
+  "titolo": "Crystallography: Protein Data Bank",
+  "anni": [
+   1971,
+   1971,
+   1971
+  ],
+  "rivista": "Nature New Biology",
+  "vol": "233",
+  "pagine": "223-223"
  },
  "10.1038/ng.295": {
   "ok": true,
@@ -3531,6 +3809,20 @@
   "rivista": "Nature Communications",
   "vol": "14"
  },
+ "10.1038/s41467-025-63947-5": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "investigating whether deep learning models for co folding learn the physics of protein ligand interactions 2025 masters m r mahmoud a h lill m a",
+  "registro": "Crossref",
+  "titolo": "Investigating whether deep learning models for co-folding learn the physics of protein-ligand interactions",
+  "anni": [
+   2025,
+   2025,
+   2025
+  ],
+  "rivista": "Nature Communications",
+  "vol": "16"
+ },
  "10.1038/s41576-023-00586-w": {
   "ok": true,
   "data": "2026-12-17",
@@ -3643,6 +3935,22 @@
   "vol": "570",
   "pagine": "523-527"
  },
+ "10.1038/s41586-019-1923-7": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "improved protein structure prediction using potentials from deep learning 2020 senior a w evans r jumper j et al",
+  "registro": "Crossref",
+  "titolo": "Improved protein structure prediction using potentials from deep learning",
+  "anni": [
+   2020,
+   2020,
+   2020,
+   2020
+  ],
+  "rivista": "Nature",
+  "vol": "577",
+  "pagine": "706-710"
+ },
  "10.1038/s41586-020-2308-7": {
   "ok": true,
   "data": "2026-12-17",
@@ -3659,6 +3967,54 @@
   "vol": "581",
   "pagine": "434-443"
  },
+ "10.1038/s41586-020-2829-0": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "single particle cryo em at atomic resolution 2020 nakane t kotecha a sente a et al",
+  "registro": "Crossref",
+  "titolo": "Single-particle cryo-EM at atomic resolution",
+  "anni": [
+   2020,
+   2020,
+   2020,
+   2020
+  ],
+  "rivista": "Nature",
+  "vol": "587",
+  "pagine": "152-156"
+ },
+ "10.1038/s41586-021-03819-2": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "highly accurate protein structure prediction with alphafold 2021 jumper j evans r pritzel a et al",
+  "registro": "Crossref",
+  "titolo": "Highly accurate protein structure prediction with AlphaFold",
+  "anni": [
+   2021,
+   2021,
+   2021,
+   2021
+  ],
+  "rivista": "Nature",
+  "vol": "596",
+  "pagine": "583-589"
+ },
+ "10.1038/s41586-021-03828-1": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "highly accurate protein structure prediction for the human proteome 2021 tunyasuvunakool k adler j wu z et al",
+  "registro": "Crossref",
+  "titolo": "Highly accurate protein structure prediction for the human proteome",
+  "anni": [
+   2021,
+   2021,
+   2021,
+   2021
+  ],
+  "rivista": "Nature",
+  "vol": "596",
+  "pagine": "590-596"
+ },
  "10.1038/s41586-021-04103-z": {
   "ok": true,
   "data": "2026-12-17",
@@ -3674,6 +4030,22 @@
   "rivista": "Nature",
   "vol": "599",
   "pagine": "628-634"
+ },
+ "10.1038/s41586-022-04654-9": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "design of protein binding proteins from the structure of the target alone 2022 cao l coventry b goreshnik i et al",
+  "registro": "Crossref",
+  "titolo": "Design of protein-binding proteins from the target structure alone",
+  "anni": [
+   2022,
+   2022,
+   2022,
+   2022
+  ],
+  "rivista": "Nature",
+  "vol": "605",
+  "pagine": "551-560"
  },
  "10.1038/s41586-022-05275-y": {
   "ok": true,
@@ -3723,6 +4095,22 @@
   "vol": "618",
   "pagine": "992-999"
  },
+ "10.1038/s41586-023-06415-8": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "de novo design of protein structure and function with rfdiffusion 2023 watson j l juergens d bennett n r et al",
+  "registro": "Crossref",
+  "titolo": "De novo design of protein structure and function with RFdiffusion",
+  "anni": [
+   2023,
+   2023,
+   2023,
+   2023
+  ],
+  "rivista": "Nature",
+  "vol": "620",
+  "pagine": "1089-1100"
+ },
  "10.1038/s41586-023-06490-x": {
   "ok": true,
   "data": "2026-12-17",
@@ -3738,6 +4126,38 @@
   "rivista": "Nature",
   "vol": "622",
   "pagine": "41-47"
+ },
+ "10.1038/s41586-024-07487-w": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "accurate structure prediction of biomolecular interactions with alphafold 3 2024 abramson j adler j dunger j et al",
+  "registro": "Crossref",
+  "titolo": "Accurate structure prediction of biomolecular interactions with AlphaFold 3",
+  "anni": [
+   2024,
+   2024,
+   2024,
+   2024
+  ],
+  "rivista": "Nature",
+  "vol": "630",
+  "pagine": "493-500"
+ },
+ "10.1038/s41586-025-09721-5": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "atomically accurate de novo design of antibodies with rfdiffusion 2025 bennett n r watson j l ragotte r j borst a j et al",
+  "registro": "Crossref",
+  "titolo": "Atomically accurate de novo design of antibodies with RFdiffusion",
+  "anni": [
+   2026,
+   2025,
+   2025,
+   2025
+  ],
+  "rivista": "Nature",
+  "vol": "649",
+  "pagine": "183-193"
  },
  "10.1038/s41587-019-0379-5": {
   "ok": true,
@@ -3852,7 +4272,7 @@
   "pagine": "1509-1511"
  },
  "10.1038/s41592-018-0046-7": {
-  "ok": false,
+  "ok": true,
   "data": "2026-12-17",
   "firma": "bioconda sustainable and comprehensive software distribution for the life sciences 2018 gruning b dale r sjodin a et al",
   "registro": "Crossref",
@@ -3963,6 +4383,22 @@
   "vol": "19",
   "pagine": "41-50"
  },
+ "10.1038/s41592-023-02087-4": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "alphafold predictions are valuable hypotheses and accelerate but do not replace experimental structure determination 2024 terwilliger t c liebschner d croll t i et al",
+  "registro": "Crossref",
+  "titolo": "AlphaFold predictions are valuable hypotheses and accelerate but do not replace experimental structure determination",
+  "anni": [
+   2024,
+   2023,
+   2023,
+   2023
+  ],
+  "rivista": "Nature Methods",
+  "vol": "21",
+  "pagine": "110-116"
+ },
  "10.1038/s41598-019-41695-z": {
   "ok": true,
   "data": "2026-12-17",
@@ -3991,6 +4427,22 @@
   "rivista": "Biochemical Journal",
   "vol": "49",
   "pagine": "463-481"
+ },
+ "10.1051/jcp/1968650044": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "are there pathways for protein folding 1968 levinthal c",
+  "registro": "Crossref",
+  "titolo": "Are there pathways for protein folding?",
+  "anni": [
+   1968,
+   2017,
+   1968,
+   1968
+  ],
+  "rivista": "Journal de Chimie Physique",
+  "vol": "65",
+  "pagine": "44-45"
  },
  "10.1056/nejm196606162742405": {
   "ok": true,
@@ -4207,6 +4659,22 @@
   "vol": "98",
   "pagine": "4569-4574"
  },
+ "10.1073/pnas.0805923106": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "identification of direct residue contacts in protein protein interaction by message passing 2009 weigt m white r a szurmant h hoch j a hwa t",
+  "registro": "Crossref",
+  "titolo": "Identification of direct residue contacts in protein–protein interaction by message passing",
+  "anni": [
+   2009,
+   2009,
+   2009,
+   2009
+  ],
+  "rivista": "Proceedings of the National Academy of Sciences",
+  "vol": "106",
+  "pagine": "67-72"
+ },
  "10.1073/pnas.0808319105": {
   "ok": true,
   "data": "2026-12-17",
@@ -4286,6 +4754,21 @@
   "rivista": "Proceedings of the National Academy of Sciences",
   "vol": "99",
   "pagine": "6562-6566"
+ },
+ "10.1073/pnas.1111471108": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "direct coupling analysis of residue coevolution captures native contacts across many protein families 2011 morcos f pagnani a lunt b bertolino a marks d s sander c zecchina r onuchic j n hwa t weigt m",
+  "registro": "Crossref",
+  "titolo": "Direct-coupling analysis of residue coevolution captures native contacts across many protein families",
+  "anni": [
+   2011,
+   2011,
+   2011,
+   2011
+  ],
+  "rivista": "Proceedings of the National Academy of Sciences",
+  "vol": "108"
  },
  "10.1073/pnas.1221376110": {
   "ok": true,
@@ -4494,6 +4977,22 @@
   "rivista": "Proceedings of the National Academy of Sciences",
   "vol": "47",
   "pagine": "1588-1602"
+ },
+ "10.1073/pnas.47.9.1309": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "the kinetics of formation of native ribonuclease during oxidation of the reduced polypeptide chain 1961 anfinsen c b haber e sela m white f h jr",
+  "registro": "Crossref",
+  "titolo": "THE KINETICS OF FORMATION OF NATIVE RIBONUCLEASE DURING OXIDATION OF THE REDUCED POLYPEPTIDE CHAIN",
+  "anni": [
+   1961,
+   1961,
+   1961,
+   1961
+  ],
+  "rivista": "Proceedings of the National Academy of Sciences",
+  "vol": "47",
+  "pagine": "1309-1314"
  },
  "10.1073/pnas.48.6.1086": {
   "ok": true,
@@ -4767,6 +5266,22 @@
   "vol": "83",
   "pagine": "4650-4654"
  },
+ "10.1073/pnas.84.21.7524": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "spin glasses and the statistical mechanics of protein folding 1987 bryngelson j d wolynes p g",
+  "registro": "Crossref",
+  "titolo": "Spin glasses and the statistical mechanics of protein folding.",
+  "anni": [
+   1987,
+   1987,
+   1987,
+   1987
+  ],
+  "rivista": "Proceedings of the National Academy of Sciences",
+  "vol": "84",
+  "pagine": "7524-7528"
+ },
  "10.1073/pnas.85.8.2444": {
   "ok": true,
   "data": "2026-12-17",
@@ -4814,6 +5329,22 @@
   "rivista": "Proceedings of the National Academy of Sciences",
   "vol": "87",
   "pagine": "2264-2268"
+ },
+ "10.1073/pnas.89.1.20": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "levinthal s paradox 1992 zwanzig r szabo a bagchi b",
+  "registro": "Crossref",
+  "titolo": "Levinthal's paradox.",
+  "anni": [
+   1992,
+   1992,
+   1992,
+   1992
+  ],
+  "rivista": "Proceedings of the National Academy of Sciences",
+  "vol": "89",
+  "pagine": "20-22"
  },
  "10.1073/pnas.89.18.8794": {
   "ok": true,
@@ -5288,6 +5819,22 @@
   "vol": "14",
   "pagine": "755-763"
  },
+ "10.1093/bioinformatics/btm604": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "mutual information without the influence of phylogeny or entropy dramatically improves residue contact prediction 2008 dunn s d wahl l m gloor g b",
+  "registro": "Crossref",
+  "titolo": "Mutual information without the influence of phylogeny or entropy dramatically improves residue contact prediction",
+  "anni": [
+   2008,
+   2007,
+   2007,
+   2007
+  ],
+  "rivista": "Bioinformatics",
+  "vol": "24",
+  "pagine": "333-340"
+ },
  "10.1093/bioinformatics/btp120": {
   "ok": true,
   "data": "2026-12-17",
@@ -5383,6 +5930,22 @@
   "rivista": "Bioinformatics",
   "vol": "28",
   "pagine": "2520-2522"
+ },
+ "10.1093/bioinformatics/btt473": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "lddt a local superposition free score for comparing protein structures and models using distance difference tests 2013 mariani v biasini m barbato a schwede t",
+  "registro": "Crossref",
+  "titolo": "lDDT: a local superposition-free score for comparing protein structures and models using distance difference tests",
+  "anni": [
+   2013,
+   2013,
+   2013,
+   2013
+  ],
+  "rivista": "Bioinformatics",
+  "vol": "29",
+  "pagine": "2722-2728"
  },
  "10.1093/biomet/1.2.228": {
   "ok": true,
@@ -5747,6 +6310,21 @@
   "rivista": "Nucleic Acids Research",
   "vol": "31",
   "pagine": "68-71"
+ },
+ "10.1093/nar/gkg571": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "lga a method for finding 3d similarities in protein structures 2003 zemla a",
+  "registro": "Crossref",
+  "titolo": "LGA: a method for finding 3D similarities in protein structures",
+  "anni": [
+   2003,
+   2003,
+   2003
+  ],
+  "rivista": "Nucleic Acids Research",
+  "vol": "31",
+  "pagine": "3370-3374"
  },
  "10.1093/nar/gkm688": {
   "ok": true,
@@ -6136,6 +6714,22 @@
   "vol": "8",
   "pagine": "186-194"
  },
+ "10.1107/s0108767307035623": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "the protein data bank a historical perspective 2008 berman h m",
+  "registro": "Crossref",
+  "titolo": "The Protein Data Bank: a historical perspective",
+  "anni": [
+   2008,
+   2007,
+   2007,
+   2007
+  ],
+  "rivista": "Acta Crystallographica Section A Foundations of Crystallography",
+  "vol": "64",
+  "pagine": "88-95"
+ },
  "10.1107/s0365110x52000228": {
   "ok": true,
   "data": "2026-12-16",
@@ -6460,6 +7054,21 @@
   "vol": "296",
   "pagine": "1459-1462"
  },
+ "10.1126/science.1089427": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "design of a novel globular protein fold with atomic level accuracy 2003 kuhlman b dantas g ireton g c varani g stoddard b l baker d",
+  "registro": "Crossref",
+  "titolo": "Design of a Novel Globular Protein Fold with Atomic-Level Accuracy",
+  "anni": [
+   2003,
+   2003,
+   2003
+  ],
+  "rivista": "Science",
+  "vol": "302",
+  "pagine": "1364-1368"
+ },
  "10.1126/science.1093857": {
   "ok": true,
   "data": "2026-12-17",
@@ -6580,6 +7189,21 @@
   "vol": "326",
   "pagine": "289-293"
  },
+ "10.1126/science.1187409": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "atomic level characterization of the structural dynamics of proteins 2010 shaw d e maragakis p lindorff larsen k piana s dror r o eastwood m p bank j a jumper j m salmon j k shan y wriggers w",
+  "registro": "Crossref",
+  "titolo": "Atomic-Level Characterization of the Structural Dynamics of Proteins",
+  "anni": [
+   2010,
+   2010,
+   2010
+  ],
+  "rivista": "Science",
+  "vol": "330",
+  "pagine": "341-346"
+ },
  "10.1126/science.1188021": {
   "ok": true,
   "data": "2026-12-17",
@@ -6595,6 +7219,21 @@
   "vol": "328",
   "pagine": "710-722"
  },
+ "10.1126/science.1219021": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "the protein folding problem 50 years on 2012 dill k a maccallum j l",
+  "registro": "Crossref",
+  "titolo": "The Protein-Folding Problem, 50 Years On",
+  "anni": [
+   2012,
+   2012,
+   2012
+  ],
+  "rivista": "Science",
+  "vol": "338",
+  "pagine": "1042-1046"
+ },
  "10.1126/science.1229566": {
   "ok": true,
   "data": "2026-12-17",
@@ -6609,6 +7248,21 @@
   "rivista": "Science",
   "vol": "339",
   "pagine": "321-324"
+ },
+ "10.1126/science.1251652": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "the resolution revolution 2014 kuhlbrandt w",
+  "registro": "Crossref",
+  "titolo": "The Resolution Revolution",
+  "anni": [
+   2014,
+   2014,
+   2014
+  ],
+  "rivista": "Science",
+  "vol": "343",
+  "pagine": "1443-1444"
  },
  "10.1126/science.145.3639.1399": {
   "ok": true,
@@ -6669,6 +7323,21 @@
   "rivista": "Science",
   "vol": "164",
   "pagine": "788-798"
+ },
+ "10.1126/science.181.4096.223": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "principles that govern the folding of protein chains 1973 anfinsen c b",
+  "registro": "Crossref",
+  "titolo": "Principles that Govern the Folding of Protein Chains",
+  "anni": [
+   1973,
+   1973,
+   1973
+  ],
+  "rivista": "Science",
+  "vol": "181",
+  "pagine": "223-230"
  },
  "10.1126/science.185.4148.303": {
   "ok": true,
@@ -7334,6 +8003,21 @@
   "vol": "376",
   "pagine": "44-53"
  },
+ "10.1126/science.abj8754": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "accurate prediction of protein structures and interactions using a three track neural network 2021 baek m dimaio f anishchenko i et al",
+  "registro": "Crossref",
+  "titolo": "Accurate prediction of protein structures and interactions using a three-track neural network",
+  "anni": [
+   2021,
+   2021,
+   2021
+  ],
+  "rivista": "Science",
+  "vol": "373",
+  "pagine": "871-876"
+ },
  "10.1126/science.abl4896": {
   "ok": true,
   "data": "2026-12-17",
@@ -7348,6 +8032,21 @@
   "rivista": "Science",
   "vol": "376"
  },
+ "10.1126/science.add2187": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "robust deep learning based protein sequence design using proteinmpnn 2022 dauparas j anishchenko i bennett n et al",
+  "registro": "Crossref",
+  "titolo": "Robust deep learning–based protein sequence design using ProteinMPNN",
+  "anni": [
+   2022,
+   2022,
+   2022
+  ],
+  "rivista": "Science",
+  "vol": "378",
+  "pagine": "49-56"
+ },
  "10.1126/science.add7046": {
   "ok": true,
   "data": "2026-12-17",
@@ -7361,6 +8060,35 @@
   ],
   "rivista": "Science",
   "vol": "382"
+ },
+ "10.1126/science.ade2574": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "evolutionary scale prediction of atomic level protein structure with a language model 2023 lin z akin h rao r et al",
+  "registro": "Crossref",
+  "titolo": "Evolutionary-scale prediction of atomic-level protein structure with a language model",
+  "anni": [
+   2023,
+   2023,
+   2023
+  ],
+  "rivista": "Science",
+  "vol": "379",
+  "pagine": "1123-1130"
+ },
+ "10.1126/science.adu2454": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "computational design of serine hydrolases 2025 lauko a pellock s j sumida k h et al",
+  "registro": "Crossref",
+  "titolo": "Computational design of serine hydrolases",
+  "anni": [
+   2025,
+   2025,
+   2025
+  ],
+  "rivista": "Science",
+  "vol": "388"
  },
  "10.1128/jb.63.3.399-406.1952": {
   "ok": true,
@@ -7884,6 +8612,21 @@
   "vol": "7",
   "pagine": "e1002021"
  },
+ "10.1371/journal.pcbi.1005324": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "accurate de novo prediction of protein contact map by ultra deep learning model 2017 wang s sun s li z zhang r xu j",
+  "registro": "Crossref",
+  "titolo": "Accurate De Novo Prediction of Protein Contact Map by Ultra-Deep Learning Model",
+  "anni": [
+   2017,
+   2017,
+   2017
+  ],
+  "rivista": "PLOS Computational Biology",
+  "vol": "13",
+  "pagine": "e1005324"
+ },
  "10.1371/journal.pcbi.1011288": {
   "ok": true,
   "data": "2026-12-17",
@@ -7958,6 +8701,36 @@
   "rivista": "PLOS Medicine",
   "vol": "12",
   "pagine": "e1001779"
+ },
+ "10.1371/journal.pone.0028766": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "protein 3d structure computed from evolutionary sequence variation 2011 marks d s colwell l j sheridan r hopf t a pagnani a zecchina r sander c",
+  "registro": "Crossref",
+  "titolo": "Protein 3D Structure Computed from Evolutionary Sequence Variation",
+  "anni": [
+   2011,
+   2011,
+   2011
+  ],
+  "rivista": "PLoS ONE",
+  "vol": "6",
+  "pagine": "e28766"
+ },
+ "10.1371/journal.pone.0282689": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "using alphafold to predict the impact of single mutations on protein stability and function 2023 pak m a markhieva k a novikova m s et al",
+  "registro": "Crossref",
+  "titolo": "Using AlphaFold to predict the impact of single mutations on protein stability and function",
+  "anni": [
+   2023,
+   2023,
+   2023
+  ],
+  "rivista": "PLOS ONE",
+  "vol": "18",
+  "pagine": "e0282689"
  },
  "10.1515/bchm2.1924.135.5-6.203": {
   "ok": true,
