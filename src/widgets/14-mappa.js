@@ -96,10 +96,12 @@
       const vett = [];
       for (let c = 0; c < 2; c++) {
         let v = new Float64Array(DIM).map((_, d) => 1 + 0.01 * d), lam = 0;
-        for (let k = 0; k < 300; k++) {
+        for (let k = 0; k < 200; k++) {
           const w = new Float64Array(DIM);
           for (let a = 0; a < DIM; a++) { let s2 = 0; for (let b = 0; b < DIM; b++) s2 += C[a * DIM + b] * v[b]; w[a] = s2; }
-          lam = Math.hypot(...w); v = w.map((x) => x / lam);
+          const nuovo = Math.hypot(...w), fermo = Math.abs(nuovo - lam) < 1e-9 * nuovo;
+          lam = nuovo; v = w.map((x) => x / lam);
+          if (fermo) break;
         }
         // segno fisso: la componente più grande è positiva
         let im = 0; for (let d = 1; d < DIM; d++) if (Math.abs(v[d]) > Math.abs(v[im])) im = d;
@@ -208,7 +210,7 @@
     function aggiornaLegenda() {
       legenda.replaceChildren();
       if (stato.dati === 'rumore') { legenda.append(h('span', {}, h('i', { style: { background: 'var(--w-fg2)' } }), `${N} punti di rumore gaussiano, senza nessun gruppo`)); return; }
-      const voci = [['var(--mol-l)', 'gruppo A'], ['var(--calc-l)', 'gruppo B'], ['var(--mis-l)', 'gruppo C'], ['var(--w-acc)', 'traiettoria da B (più chiara all’inizio)']];
+      const voci = [['var(--mol-l)', 'gruppo A'], ['var(--calc-l)', 'gruppo B'], ['var(--mis-l)', 'gruppo C'], ['var(--w-acc)', 'traiettoria da B (più tenue all’inizio)']];
       for (const [c, t] of voci) legenda.append(h('span', {}, h('i', { style: { background: c } }), t));
     }
 
@@ -250,6 +252,9 @@
       }
     });
 
+    // i cursori chiedono un nuovo calcolo al massimo una volta per fotogramma
+    let attesa = 0;
+    const programma = (nuoviDati) => { attesa = Math.max(attesa, nuoviDati ? 2 : 1); requestAnimationFrame(() => { if (!attesa) return; const n = attesa === 2; attesa = 0; riparti(n); }); };
     function riparti(nuoviDati) {
       if (nuoviDati) { genera(); disegna(tA, pca); aggiornaLegenda(); }
       Pc = new Float64Array(N * N); riga = 0; fase = 'P'; it = 0; Y = null;
@@ -260,9 +265,9 @@
     }
 
     const cDati = M.scelta({ etichetta: 'Dati', valore: 'gruppi', opzioni: [{ v: 'gruppi', t: 'tre gruppi e una traiettoria' }, { v: 'rumore', t: 'rumore puro' }], su: (v) => { stato.dati = v; cAmp.el.hidden = cDist.el.hidden = v === 'rumore'; riparti(true); } });
-    const cAmp = M.cursore({ etichetta: 'Larghezza del gruppo A, rispetto a B', min: 0.4, max: 4, passo: 0.1, valore: stato.amp, formato: (v) => `${num(v, 1)} volte`, su: (v) => { stato.amp = v; riparti(true); } });
-    const cDist = M.cursore({ etichetta: 'Distanza A–C, rispetto ad A–B', min: 0.6, max: 4, passo: 0.1, valore: stato.dist, formato: (v) => `${num(v, 1)} volte`, su: (v) => { stato.dist = v; riparti(true); } });
-    const cPerp = M.cursore({ etichetta: 'Perplessità', min: 2, max: 80, passo: 1, valore: stato.perp, su: (v) => { stato.perp = v; riparti(false); } });
+    const cAmp = M.cursore({ etichetta: 'Larghezza del gruppo A, rispetto a B', min: 0.4, max: 4, passo: 0.1, valore: stato.amp, formato: (v) => `${num(v, 1)} volte`, su: (v) => { stato.amp = v; programma(true); } });
+    const cDist = M.cursore({ etichetta: 'Distanza A–C, rispetto ad A–B', min: 0.6, max: 4, passo: 0.1, valore: stato.dist, formato: (v) => `${num(v, 1)} volte`, su: (v) => { stato.dist = v; programma(true); } });
+    const cPerp = M.cursore({ etichetta: 'Perplessità', min: 2, max: 80, passo: 1, valore: stato.perp, su: (v) => { stato.perp = v; programma(false); } });
     const nuovo = M.bottone('Nuovo seme', () => { stato.seme++; riparti(true); }, { pieno: true });
 
     el.append(

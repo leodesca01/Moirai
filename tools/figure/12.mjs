@@ -105,7 +105,7 @@ function mlp(z) {
 
 // ---------- blocchi di linkage disequilibrium e SNP etichetta ----------
 {
-  const W = 920, H = 372;
+  const W = 920, H = 396;
   const r = rng(2005);
   // tre blocchi di 8 SNP; in ogni blocco tre aplotipi fondatori con frequenze 0,55 0,3 0,15. Ogni SNP distingue uno
   // dei fondatori dagli altri due (il primo nel 60% dei casi, il secondo nel 25%, il terzo nel 15%): gli SNP dello
@@ -173,7 +173,7 @@ function mlp(z) {
     s += c ? `<path class="${c}" d="${d}"/>` : `<path class="fa" d="${d}"/>`;
   }
   // legenda
-  const yl = H - 26;
+  const yl = H - 12;
   const voci = [['r1', 'r² ≥ 0,8'], ['r2', '0,5–0,8'], ['r3', '0,2–0,5'], ['', 'sotto 0,2']];
   let xl = x0;
   for (const [c, t] of voci) {

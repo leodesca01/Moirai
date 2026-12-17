@@ -64,7 +64,7 @@
       // densità
       let ymax = 0;
       for (let i = 0; i < N; i++) ymax = Math.max(ymax, R.fCasi[i], R.fSani[i]);
-      const g1 = M.grafico({ w: 640, h: 250, x: { dom: [-4, 4], etichetta: 'punteggio poligenico (deviazioni standard)' }, y: { dom: [0, Math.ceil(ymax * 10) / 10], etichetta: 'densità' }, titolo: 'Distribuzione del punteggio nei malati e nei sani' });
+      const g1 = M.grafico({ w: 640, h: 262, m: { t: 16, r: 18, b: 56, l: 54 }, x: { dom: [-4, 4], etichetta: 'punteggio poligenico (deviazioni standard)' }, y: { dom: [0, Math.ceil(ymax * 10) / 10], etichetta: 'densità' }, titolo: 'Distribuzione del punteggio nei malati e nei sani' });
       const passo = (arr) => { const pt = []; for (let i = 0; i < N; i += 8) if (griglia[i] >= -4 && griglia[i] <= 4) pt.push([griglia[i], arr[i]]); return pt; };
       g1.g.append(s('rect', { x: g1.X(R.z90), y: g1.m.t, width: g1.X(4) - g1.X(R.z90), height: g1.Y(0) - g1.m.t, fill: 'var(--w-acc)', opacity: 0.16 }));
       g1.g.append(s('line', { x1: g1.X(R.z90), x2: g1.X(R.z90), y1: g1.m.t, y2: g1.Y(0), stroke: 'var(--w-acc)', 'stroke-width': 1.4, 'stroke-dasharray': '4 3' }));
@@ -82,7 +82,7 @@
         pts.push([u, 100 * rk]);
       }
       const top = Math.max(2 * 100 * stato.K, Math.ceil((100 * rmax) / 5) * 5);
-      const g2 = M.grafico({ w: 640, h: 230, x: { dom: [0, 100], etichetta: 'percentile del punteggio' }, y: { dom: [0, top], etichetta: 'rischio assoluto (%)' }, titolo: 'Rischio assoluto di malattia per percentile del punteggio' });
+      const g2 = M.grafico({ w: 640, h: 242, m: { t: 16, r: 18, b: 56, l: 54 }, x: { dom: [0, 100], etichetta: 'percentile del punteggio' }, y: { dom: [0, top], etichetta: 'rischio assoluto (%)' }, titolo: 'Rischio assoluto di malattia per percentile del punteggio' });
       g2.g.append(s('line', { x1: g2.X(0), x2: g2.X(100), y1: g2.Y(100 * R.K), y2: g2.Y(100 * R.K), stroke: 'var(--w-fg2)', 'stroke-dasharray': '5 4', 'stroke-width': 1.3 }));
       g2.g.append(s('text', { x: g2.X(2), y: g2.Y(100 * R.K) - 6, class: 'w-txt', text: `media della popolazione, ${pc(R.K)}` }));
       g2.linea(pts, { stroke: 'var(--w-acc)', 'stroke-width': 2.4 });

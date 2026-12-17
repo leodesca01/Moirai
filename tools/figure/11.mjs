@@ -24,17 +24,18 @@ const rng = (seme) => () => { seme |= 0; seme = (seme + 0x6d2b79f5) | 0; let t =
 
 // ---------- 1. il ciclo con i terminatori reversibili ----------
 {
-  const W = 640, H = 344;
+  const W = 640, H = 356;
   let s = apri(W, H);
   const titoli = ['1. Aggiunta', '2. Foto', '3. Taglio', '4. Di nuovo'];
-  const dida = ['una base colorata e bloccata', 'un colore per grappolo', 'via colore e blocco', 'la base successiva'];
+  const dida = [['una base colorata', 'e bloccata'], ['un colore', 'per grappolo'], ['via colore', 'e blocco'], ['la base', 'successiva']];
   const pw = 148, gap = 9, x0 = 6, base = 168, passo = 13;
   // tre filamenti dello stesso grappolo: tutte le copie aggiungono la stessa base
   for (let k = 0; k < 4; k++) {
     const px = x0 + k * (pw + gap);
-    s += rett(px, 8, pw, 196, 'zu', ' rx="6"');
+    s += rett(px, 8, pw, 206, 'zu', ' rx="6"');
     s += testo(px + pw / 2, 28, titoli[k], 'tt');
-    s += testo(px + pw / 2, 196, dida[k], 'ta');
+    s += testo(px + pw / 2, 190, dida[k][0], 'ta');
+    s += testo(px + pw / 2, 206, dida[k][1], 'ta');
     s += linea(px + 12, base + 2, px + pw - 12, base + 2, 'fg');
     for (let j = 0; j < 3; j++) {
       const sx = px + 38 + j * 34;
@@ -66,7 +67,7 @@ const rng = (seme) => () => { seme |= 0; seme = (seme + 0x6d2b79f5) | 0; let t =
   // la striscia dei cicli: sei grappoli fotografati quattro volte
   const seq = ['GATC', 'CTTA', 'AGCA', 'TTGC', 'GCAT', 'ACGG'];
   const pos = [[22, 30], [58, 22], [92, 40], [30, 66], [70, 70], [104, 74]];
-  const yS = 222, bw = 124;
+  const yS = 234, bw = 124;
   s += testo(6, yS + 8, 'Gli stessi sei grappoli in quattro cicli', 'ts', 'start');
   for (let c = 0; c < 4; c++) {
     const bx = 6 + c * (bw + 12);
@@ -87,7 +88,7 @@ const rng = (seme) => () => { seme |= 0; seme = (seme + 0x6d2b79f5) | 0; let t =
 
 // ---------- 2. una lettura in FASTQ e in SAM ----------
 {
-  const W = 920, H = 452, cw = 6.32; // larghezza di un carattere a 10,5 px monospazio
+  const W = 920, H = 466, cw = 6.32; // larghezza di un carattere a 10,5 px monospazio
   const RIF = 'TTGACCTAGGCATCAGTTCAACGTGGATCCTGAAACGTTAGCATGGTCAACCGT'; // riferimento d'esempio
   // la lettura: 30 basi uguali al riferimento, 2 inserite, 18 uguali
   const lettura = RIF.slice(2, 32) + 'GG' + RIF.slice(32, 50);
@@ -109,7 +110,7 @@ const rng = (seme) => () => { seme |= 0; seme = (seme + 0x6d2b79f5) | 0; let t =
   s += freccia(xI, yQ + 6, xI + 20, yQ + 30, 'fg2');
   s += testo(xI + 24, yQ + 38, 'I = codice 73 − 33 = phred 40: un errore su 10.000', 'ah', 'start');
   s += freccia(xH, yQ + 6, xH + 120, yQ + 52, 'fg2');
-  s += testo(xH + 124, yQ + 58, '# = codice 35 − 33 = phred 2: quasi certamente sbagliata', 'ah', 'start');
+  s += testo(xH + 124, yQ + 58, '# = codice 35 − 33 = phred 2: sbagliata quasi due volte su tre', 'ah', 'start');
   // SAM
   const y0 = 222;
   s += testo(10, y0, 'SAM: la stessa lettura allineata al riferimento, una riga di undici campi', 'tt', 'start');
@@ -132,27 +133,30 @@ const rng = (seme) => () => { seme |= 0; seme = (seme + 0x6d2b79f5) | 0; let t =
   // che cosa dice la stringa CIGAR
   const y2 = y1 + 74;
   s += testo(10, y2, 'La stringa CIGAR 30M2I18M, letta sul riferimento:', 'ts', 'start');
-  const xa = 110, rif = RIF.slice(2, 32) + '--' + RIF.slice(32, 50);
+  const xa = 110, pc = 7.6, rif = RIF.slice(2, 32) + '--' + RIF.slice(32, 50);
   s += testo(xa - 10, y2 + 28, 'riferimento', 'ta', 'end');
   s += testo(xa - 10, y2 + 48, 'lettura', 'ta', 'end');
-  s += rett(xa + 30 * cw - 1, y2 + 14, 2 * cw + 2, 40, 'ra', ' opacity="0.25" rx="2"');
-  s += testo(xa, y2 + 28, rif, 'ah', 'start');
-  s += testo(xa, y2 + 48, lettura, 'ah', 'start');
-  const tratti = [[0, 30, '30M: allineate'], [30, 32, '2I: inserite'], [32, 50, '18M: allineate']];
-  for (const [a, b, t] of tratti) {
-    const xa1 = xa + a * cw, xb = xa + b * cw;
+  s += rett(xa + 30 * pc - 1, y2 + 14, 2 * pc + 2, 40, 'ra', ' opacity="0.25" rx="2"');
+  for (let i = 0; i < 50; i++) {
+    s += testo(xa + i * pc + pc / 2, y2 + 28, rif[i], 'ah');
+    s += testo(xa + i * pc + pc / 2, y2 + 48, lettura[i], 'ah');
+  }
+  const tratti = [[0, 30, '30M: allineate', 0], [30, 32, '2I: inserite', 16], [32, 50, '18M: allineate', 0]];
+  for (const [a, b, t, giu] of tratti) {
+    const xa1 = xa + a * pc, xb = xa + b * pc;
     s += `<path class="fa" d="M${f(xa1 + 1)} ${y2 + 58}v5H${f(xb - 1)}v-5"/>`;
-    s += testo((xa1 + xb) / 2, y2 + 78, t, 'ah');
+    if (giu) s += linea((xa1 + xb) / 2, y2 + 64, (xa1 + xb) / 2, y2 + 82, 'fa');
+    s += testo((xa1 + xb) / 2, y2 + 78 + giu, t, 'ah');
   }
   salva('11-fastq-sam', s);
 }
 
 // ---------- 3. letture corte e lunghe su una ripetizione ----------
 {
-  const W = 920, H = 306;
+  const W = 920, H = 298;
   let s = apri(W, H);
-  const pezzi = [['A', 100, false], ['R', 120, true], ['B', 100, false], ['R', 120, true], ['C', 100, false], ['R', 120, true], ['D', 100, false]];
-  const x0 = 50, yG = 132;
+  const pezzi = [['A', 90, false], ['R', 120, true], ['B', 90, false], ['R', 120, true], ['C', 90, false], ['R', 120, true], ['D', 90, false]];
+  const x0 = 130, yG = 132;
   let x = x0;
   const tratti = [];
   for (const [n, w, rip] of pezzi) {
@@ -179,16 +183,16 @@ const rng = (seme) => () => { seme |= 0; seme = (seme + 0x6d2b79f5) | 0; let t =
   s += rett(la, yG + 52, lb - la, 9, 'ra', ' rx="2"');
   s += testo(la - 8, yG + 60, 'lettura lunga', 'ta', 'end');
   // i due montaggi
-  const y3 = 238;
+  const y3 = 232;
   s += testo(x0, y3 - 14, 'Le letture corte grigie potrebbero venire da qualunque copia di R: due montaggi le spiegano ugualmente.', 'ts', 'start');
   const montaggi = [['A', 'R', 'B', 'R', 'C', 'R', 'D'], ['A', 'R', 'C', 'R', 'B', 'R', 'D']];
   montaggi.forEach((m, i) => {
-    const bx = x0 + i * 420;
+    const bx = x0, by = y3 + i * 34;
     m.forEach((n, j) => {
-      s += rett(bx + j * 40, y3, 36, 22, n === 'R' ? 'rs' : 'zu', ' rx="3"');
-      s += testo(bx + j * 40 + 18, y3 + 16, n, 'at');
+      s += rett(bx + j * 40, by, 36, 22, n === 'R' ? 'rs' : 'zu', ' rx="3"');
+      s += testo(bx + j * 40 + 18, by + 16, n, 'at');
     });
-    s += testo(bx + 7 * 40 + 8, y3 + 16, i === 0 ? '← quello giusto: la lettura lunga lega B a C' : '← escluso dalla lettura lunga', 'ta', 'start');
+    s += testo(bx + 7 * 40 + 10, by + 16, i === 0 ? '← quello giusto: la lettura lunga lega B a C' : '← escluso dalla lettura lunga', 'ta', 'start');
   });
   salva('11-ripetizione', s);
 }

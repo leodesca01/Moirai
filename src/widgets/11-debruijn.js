@@ -94,11 +94,11 @@
   M.widget('11-debruijn', (el) => {
     const id = `db${++istanza}`;
     const stato = { k: 5, L: 12 };
-    const W = 640, H = 380;
+    const W = 560, H = 400;
     const svg = s('svg', { viewBox: `0 0 ${W} ${H}`, role: 'img', class: 'db-svg' });
     const defs = s('defs', {},
-      s('marker', { id: `${id}-p`, viewBox: '0 0 10 10', refX: 9, refY: 5, markerWidth: 7, markerHeight: 7, orient: 'auto-start-reverse' }, s('path', { class: 'pt', d: 'M0 0L10 5L0 10z' })),
-      s('marker', { id: `${id}-r`, viewBox: '0 0 10 10', refX: 9, refY: 5, markerWidth: 7, markerHeight: 7, orient: 'auto-start-reverse' }, s('path', { class: 'ptr', d: 'M0 0L10 5L0 10z' })));
+      s('marker', { id: `${id}-p`, viewBox: '0 0 10 10', refX: 9, refY: 5, markerWidth: 9, markerHeight: 9, markerUnits: 'userSpaceOnUse', orient: 'auto-start-reverse' }, s('path', { class: 'pt', d: 'M0 0L10 5L0 10z' })),
+      s('marker', { id: `${id}-r`, viewBox: '0 0 10 10', refX: 9, refY: 5, markerWidth: 9, markerHeight: 9, markerUnits: 'userSpaceOnUse', orient: 'auto-start-reverse' }, s('path', { class: 'ptr', d: 'M0 0L10 5L0 10z' })));
     const strato = s('g');
     svg.append(defs, strato);
     M.zoom && M.zoom(svg, W);
@@ -109,8 +109,8 @@
       if (i < 3) gen.append(h('span', { class: 'r', text: R }));
     }
     const let_ = M.letture([
-      { id: 'n', etichetta: 'nodi: parole di k − 1 lettere' },
-      { id: 'a', etichetta: 'archi: parole di k lettere' },
+      { id: 'n', etichetta: 'nodi (parole di k − 1 lettere)' },
+      { id: 'a', etichetta: 'archi (parole di k lettere)' },
       { id: 'b', etichetta: 'nodi con più ingressi o uscite' },
       { id: 'g', etichetta: 'genomi compatibili con le parole' },
       { id: 'c', etichetta: 'copertura in parole, con 30 letture per base' },
@@ -125,8 +125,8 @@
       if (n === 1) p.set(cn[0], [cx, cy]);
       else if (n === 2) { p.set(cn[0], [110, cy]); p.set(cn[1], [W - 110, cy]); }
       else {
-        const r = Math.min(150, 40 + n * 12);
-        cn.forEach((v, i) => { const t = Math.PI + (2 * Math.PI * i) / n; p.set(v, [cx + 1.45 * r * Math.cos(t), cy + r * Math.sin(t)]); });
+        const r = Math.min(150, 118 + n * 2);
+        cn.forEach((v, i) => { const t = Math.PI + (2 * Math.PI * i) / n; p.set(v, [cx + 1.4 * r * Math.cos(t), cy + r * Math.sin(t)]); });
       }
       return p;
     }
@@ -176,10 +176,13 @@
         const [x, y] = P.get(v);
         const est = v.primo === 0 || v.w === GENOMA.slice(-(stato.k - 1));
         const br = v.in.length > 1 || v.out.length > 1;
-        strato.append(s('circle', { class: 'nodo' + (br ? ' br' : est ? ' est' : ''), cx: x, cy: y, r: 7 }, s('title', { text: v.w })));
+        strato.append(s('circle', { class: 'nodo' + (br ? ' br' : est ? ' est' : ''), cx: x, cy: y, r: 8 }, s('title', { text: v.w })));
         if (r.cnodi.length <= 10) {
-          const sotto = y >= cy;
-          strato.append(s('text', { class: 'w-txt', x, y: y + (sotto ? 24 : -14), 'text-anchor': 'middle', 'font-family': 'var(--mono,monospace)', text: v.w }));
+          // l'etichetta va sotto il nodo, o sopra se gli anelli escono verso il basso
+          const anelli = r.tratti.some((t) => t.da === v && t.a === v);
+          const giu = anelli && y > cy + 5;
+          const ux = 0, uy = giu ? -1 : 1;
+          strato.append(s('text', { class: 'w-txt', x: x + ux * 24, y: y + uy * 24 + 4, 'text-anchor': 'middle', 'font-family': 'var(--mono,monospace)', text: v.w }));
         }
       }
       let_.imposta('n', num(r.nodi));
@@ -196,7 +199,7 @@
 
     el.append(
       M.due(
-        h('div', {}, gen, M.palco(svg), h('p', { class: 'w-dida', text: 'Pallini colorati: parole di k − 1 lettere con più ingressi o uscite. Pallini scuri: inizio e fine. Ogni freccia è un tratto senza incroci; il numero dice quante parole contiene, «×3» che il tratto compare tre volte nel genoma.' })),
+        h('div', {}, gen, M.palco(svg), h('p', { class: 'w-dida', text: 'Pallini colorati: parole di k − 1 lettere con più ingressi o uscite; pallini chiari: inizio e fine. Ogni freccia è un tratto senza incroci: il numero dice quante parole contiene, «×3» che il tratto compare tre volte nel genoma.' })),
         M.pannello(cK.el, cL.el, let_.el, esito)
       ),
       M.nota('Calcolo esatto su letture senza errori, una per ogni posizione del genoma. Il numero di genomi compatibili conta i cammini euleriani distinti con il teorema BEST. La copertura in parole è 30 × (L − k + 1) / L.')

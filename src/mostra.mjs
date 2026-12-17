@@ -52,7 +52,7 @@ export const SALE = [
   { n: 11, slug: 'diluvio', titolo: 'Il diluvio', breve: 'Diluvio', da: 2005, a: 2015, fili: ['calc', 'mol'],
     tinta: 'DAPI', tintaNota: 'Il blu della fluorescenza che accende il DNA al microscopio.',
     wall: '#1F3FE0', on: '#F4F5FF', on2: '#C6CEFF', acc: '#1F3FE0', luce: '#8FA2FF' },
-  { n: 12, slug: 'popolazioni', titolo: 'Varianti e popolazioni', breve: 'Popolazioni', da: 2002, a: 2026, fili: ['mis', 'calc'],
+  { n: 12, slug: 'popolazioni', titolo: 'Varianti e popolazioni', breve: 'Popolazioni', da: 2002, a: 2026, fili: ['mis', 'calc', 'mol'],
     tinta: 'Giemsa', tintaNota: 'Il lilla delle bande dei cromosomi nei cariotipi.',
     wall: '#E4D3EC', on: '#24123A', on2: '#5B3D7A', acc: '#7A2FA0', luce: '#DDB0F2' },
   { n: 13, slug: 'riscrivere', titolo: 'Riscrivere', breve: 'Riscrivere', da: 1987, a: 2026, fili: ['mol'],

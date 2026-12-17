@@ -30,11 +30,11 @@
 `);
 
   const soldi = (c) => (c >= 1e6 ? `${num(c / 1e6, c >= 1e7 ? 0 : 1)} milioni di dollari` : `${num(Math.round(c))} dollari`);
-  const tacca = (v) => ({ 100: '100', 1000: '1.000', 10000: '10.000', 100000: '100.000', 1000000: '1 milione', 10000000: '10 milioni', 100000000: '100 milioni' })[v] || '';
+  const tacca = (v) => ({ 100: '100', 1000: '1.000', 10000: '10.000', 100000: '100.000', 1000000: '1 mln', 10000000: '10 mln', 100000000: '100 mln' })[v] || '';
 
   M.widget('11-moore', (el) => {
     const g = M.grafico({
-      w: 640, h: 390, m: { t: 18, r: 16, b: 44, l: 78 },
+      w: 640, h: 390, m: { t: 18, r: 16, b: 44, l: 94 },
       x: { dom: [2001, 2023], tacche: [2002, 2006, 2010, 2014, 2018, 2022], etichetta: 'anno' },
       y: { dom: [100, 3e8], log: true, fmt: tacca, etichetta: 'dollari per genoma' },
       titolo: 'Costo stimato di un genoma umano, 2001–2022, su scala logaritmica, con la retta della legge di Moore',

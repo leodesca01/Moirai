@@ -40,12 +40,10 @@
     const pti = (f) => Array.from({ length: 201 }, (_, i) => { const l = i / 200; return [l, 100 * f(l)]; });
     g.linea(pti((l) => pois(1, l)), { stroke: 'var(--calc-l)', 'stroke-width': 2.5 });
     g.linea(pti(multi), { stroke: 'var(--w-acc)', 'stroke-width': 2.5 });
-    const etiA = s('text', { class: 'w-txt', x: g.X(0.4), y: g.Y(100 * pois(1, 0.4)) - 12, 'text-anchor': 'middle', fill: 'var(--calc-l)', text: 'gocce con una cellula' });
-    const etiB = s('text', { class: 'w-txt', x: g.X(0.72), y: g.Y(100 * multi(0.72)) + 26, 'text-anchor': 'middle', fill: 'var(--w-acc)', text: 'multipletti tra le gocce piene' });
     const guida = s('line', { y1: g.Y(0), y2: g.Y(50), stroke: 'var(--w-fg)', 'stroke-width': 1, 'stroke-dasharray': '4 4' });
     const pA = s('circle', { r: 5, fill: 'var(--calc-l)' });
     const pB = s('circle', { r: 5, fill: 'var(--w-acc)' });
-    g.g.append(etiA, etiB, guida, pA, pB);
+    g.g.append(guida, pA, pB);
 
     const esito = h('p', { class: 'cr-esito', 'aria-live': 'polite' });
     const let_ = M.letture([
@@ -113,9 +111,12 @@
       h('span', {}, h('i', { style: { border: '1px solid var(--w-riga)' } }), 'vuota'),
       h('span', {}, h('i', { style: { background: 'var(--calc-l)' } }), 'una cellula'),
       h('span', {}, h('i', { style: { background: 'var(--w-acc)' } }), 'due o più'));
+    const legenda2 = h('p', { class: 'cr-leg' },
+      h('span', {}, h('i', { style: { background: 'var(--calc-l)', borderRadius: '2px', height: '4px' } }), 'gocce con una cellula, sul totale'),
+      h('span', {}, h('i', { style: { background: 'var(--w-acc)', borderRadius: '2px', height: '4px' } }), 'multipletti tra le gocce piene'));
     el.append(
       M.due(
-        h('div', { class: 'cr-palchi' }, M.palco(griglia), legenda, M.palco(g.svg)),
+        h('div', { class: 'cr-palchi' }, M.palco(griglia), legenda, M.palco(g.svg), legenda2),
         M.pannello(cl.el, cD.el, let_.el, esito)
       ),
       M.nota('Calcolo esatto con la distribuzione di Poisson: la griglia mostra come si ripartiscono in media 400 gocce. Le «gocce utili» sono un parametro del modello; con circa 62.500 il calcolo dà lo 0,8% di multipletti ogni mille cellule che una nota tecnica di 10x Genomics (2021) riporta per il suo saggio standard, misurato su miscele di cellule umane e di topo.')

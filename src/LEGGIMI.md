@@ -211,3 +211,4 @@ Rapporto finale, breve: parole, stazioni, vetrine, figure, fonti e DOI confermat
 - In `M.grafico` l'etichetta dell'asse y non viene più tagliata: quando lo zoom cresce il disegno si allunga verso l'alto (cambia il `viewBox`). Non serve più alzare `m.t` a mano.
 - Gli apici (10⁻⁸, 10¹⁰) prendono tutti lo stesso carattere (STIX Two Math, famiglia «Apici» in testa a tutte le pile): `M.sci` si può usare anche nelle letture.
 - `tools/controlli.mjs` dà al massimo due minuti a ogni pagina per larghezza: una vetrina bloccata (ciclo infinito) viene segnalata invece di fermare tutto.
+- Se il registro Crossref mette in testa un altro primo autore (per esempio un consorzio che nell'articolo è più in basso), si aggiunge alla fonte `autoreRegistro: 'Nome come nel registro'`: gli autori mostrati restano quelli giusti e il verificatore confronta con quel nome.

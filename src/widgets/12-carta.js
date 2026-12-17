@@ -13,6 +13,8 @@
   const { h, s, num } = M;
   const PER = 40, MMAX = 5000;
   const W = 420, HH = 420;
+  // numero di SNP arrotondato a due cifre significative
+  const quanti = (lg) => { const v = 10 ** lg, p = 10 ** (Math.floor(Math.log10(v)) - 1); return Math.min(MMAX, Math.round(v / p) * p); };
 
   M.stile('12-carta', `
 .ca-svg{width:100%;height:auto;display:block;max-width:520px;margin:0 auto}
@@ -167,7 +169,7 @@
         preparaPunti(gen.n, gen.pop);
         legenda(stato.mescola ? 4 : 3);
       }
-      const m = Math.min(MMAX, Math.round(10 ** stato.logm));
+      const m = quanti(stato.logm);
       if (m > mCur) accumula(mCur, m, 1); else if (m < mCur) accumula(m, mCur, -1);
       mCur = m;
       let mv = 0; for (let j = 0; j < m; j++) mv += gen.valida[j];
@@ -197,7 +199,7 @@
     let attesa = 0;
     const programma = (rig) => { if (rig) { aggiorna(true); return; } if (attesa) return; attesa = requestAnimationFrame(() => { attesa = 0; aggiorna(false); }); };
     const sF = M.scelta({ etichetta: 'Distanza genetica Fₛₜ', valore: stato.fst, opzioni: [0.001, 0.005, 0.01, 0.05].map((v) => ({ v, t: num(v, 3) })), su: (v) => { stato.fst = v; programma(true); } });
-    const nM = M.cursore({ etichetta: 'SNP usati', min: 1.7, max: 3.7, passo: 0.01, valore: stato.logm, formato: (v) => num(Math.min(MMAX, Math.round(10 ** v))), su: (v) => { stato.logm = v; programma(false); } });
+    const nM = M.cursore({ etichetta: 'SNP usati', min: 1.7, max: 3.7, passo: 0.01, valore: stato.logm, formato: (v) => num(quanti(v)), su: (v) => { stato.logm = v; programma(false); } });
     const sMix = M.scelta({ etichetta: 'Quarta popolazione', valore: 'no', opzioni: [{ v: 'no', t: 'Nessuna' }, { v: 'si', t: 'Mescolata, da A e B' }], su: (v) => { stato.mescola = v === 'si'; programma(true); } });
     const nuovo = M.bottone('Nuova estrazione', () => { stato.seme++; programma(true); }, { pieno: true });
 

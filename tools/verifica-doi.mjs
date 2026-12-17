@@ -108,7 +108,8 @@ async function uno(r) {
   }
   const sT = somiglianza(r.titolo, reg.titolo);
   const okAnno = !reg.anni.length || reg.anni.some((a) => Math.abs(a - Number(r.anno)) <= 1);
-  const primo = piano((r.autori || r.ente || '').split(/[ ,]/)[0]);
+  // autoreRegistro: quando il registro mette in testa un altro nome (per esempio un consorzio), lo si dichiara nella fonte
+  const primo = piano((r.autoreRegistro || r.autori || r.ente || '').split(/[ ,]/)[0]);
   // il registro a volte sbaglia una lettera nel cognome (Crossref scrive «Feulgren»): con cognomi di almeno
   // sei lettere si tollera una sola differenza, fermo restando che titolo e anno devono coincidere
   const cognomeReg = piano(reg.autore || '').split(' ')[0];

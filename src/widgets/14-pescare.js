@@ -28,7 +28,7 @@
     const stato = { p: 0.1, umi: true, tipi: 'uguali', seme: 1 };
 
     // grafico A: la cellula numero 1, conteggio per gene in scala logaritmica, con una riga per lo zero
-    const gA = M.grafico({ w: 640, h: 290, m: { t: 16, r: 18, b: 44, l: 54 }, x: { dom: [0.5, NGENI + 0.5], tacche: [1, 10, 20, 30], etichetta: 'geni, dal più raro al più abbondante' }, y: { dom: [0.25, 1000], log: true, tacche: [1, 10, 100, 1000], etichetta: 'molecole contate' }, titolo: 'Una cellula: conteggio osservato e atteso per 30 geni' });
+    const gA = M.grafico({ w: 640, h: 290, m: { t: 16, r: 18, b: 44, l: 54 }, x: { dom: [0.5, NGENI + 0.5], tacche: [1, 10, 20, 30], etichetta: 'geni, dal più raro al più abbondante' }, y: { dom: [0.25, 1000], log: true, tacche: [1, 10, 100], etichetta: 'molecole contate' }, titolo: 'Una cellula: conteggio osservato e atteso per 30 geni' });
     // grafico B: frazione di zeri su 200 cellule, osservata e attesa da Poisson
     const gB = M.grafico({ w: 640, h: 250, x: { dom: [0.5, NGENI + 0.5], tacche: [1, 10, 20, 30], etichetta: 'geni' }, y: { dom: [0, 1], tacche: [0, 0.25, 0.5, 0.75, 1], fmt: (v) => `${num(100 * v)}%`, etichetta: 'cellule con zero molecole' }, titolo: 'Su 200 cellule: frazione di zeri osservata per gene e attesa da Poisson' });
     const yZero = gA.Y(0.25);
@@ -116,7 +116,10 @@
           : `Senza identificatori gli zeri sono gli stessi, ma i conteggi si allargano: la variabilità del gene 20 è <b>${num(sd / m / cvAtt, 1)} volte</b> quella del solo campionamento, per colpa della PCR.`;
     }
 
-    const cp = M.cursore({ etichetta: 'Efficienza di cattura', min: 0.05, max: 0.4, passo: 0.01, valore: stato.p, formato: (v) => `${num(100 * v)}%`, su: (v) => { stato.p = v; aggiorna(); } });
+    // il cursore chiede una nuova simulazione al massimo una volta per fotogramma
+    let attesa = false;
+    const programma = () => { if (attesa) return; attesa = true; requestAnimationFrame(() => { attesa = false; aggiorna(); }); };
+    const cp = M.cursore({ etichetta: 'Efficienza di cattura', min: 0.05, max: 0.4, passo: 0.01, valore: stato.p, formato: (v) => `${num(100 * v)}%`, su: (v) => { stato.p = v; programma(); } });
     const cu = M.scelta({ etichetta: 'Conteggio', valore: 'umi', opzioni: [{ v: 'umi', t: 'con identificatori (UMI)' }, { v: 'pcr', t: 'senza: letture dopo la PCR' }], su: (v) => { stato.umi = v === 'umi'; aggiorna(); } });
     const ct = M.scelta({ etichetta: 'Cellule', valore: 'uguali', opzioni: [{ v: 'uguali', t: 'tutte dello stesso tipo' }, { v: 'misti', t: 'due tipi mescolati' }], su: (v) => { stato.tipi = v; aggiorna(); } });
     const nuovo = M.bottone('Nuova estrazione', () => { stato.seme++; aggiorna(); }, { pieno: true });

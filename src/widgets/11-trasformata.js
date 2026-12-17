@@ -10,8 +10,8 @@
   const ALFA = '$ACGT';
 
   M.stile('11-trasformata', `
-.bw-tab{border-collapse:collapse;font:500 14px/1.25 var(--mono,monospace);color:var(--w-fg)}
-.bw-tab caption{font:inherit;font-family:var(--testo,inherit);font-size:13px;color:var(--w-fg2);text-align:left;padding-bottom:6px}
+.bw-tab{border-collapse:collapse;font:500 15.5px/1.3 var(--mono,monospace);color:var(--w-fg)}
+.bw-tab caption{caption-side:bottom;font:400 13px/1.35 var(--testo,inherit);color:var(--w-fg2);text-align:left;padding-top:6px;max-width:30ch}
 .bw-tab th{font:600 11.5px var(--testo,inherit);color:var(--w-fg2);text-align:left;padding:2px 8px;border-bottom:1px solid var(--w-riga)}
 .bw-tab td{padding:1px 8px;white-space:pre}
 .bw-tab td.n{color:var(--w-fg2);text-align:right}
@@ -19,8 +19,10 @@
 .bw-tab .f,.bw-tab .l{font-weight:700}
 .bw-tab .l{outline:1px solid var(--w-riga);outline-offset:-1px}
 .bw-tab .l.prossima{background:var(--w-acc);color:var(--w-bg)}
-.bw-righe{font:500 14px/1.5 var(--mono,monospace);margin:8px 0 0;color:var(--w-fg);word-break:break-all}
-.bw-righe span{color:var(--w-fg2);font-family:var(--testo,inherit);font-size:13px}
+.bw-lato{display:flex;flex-direction:column;gap:12px;min-width:0;flex:1 1 180px}
+.bw-palco{display:flex;flex-wrap:wrap;gap:18px 28px;align-items:flex-start;padding:4px}
+.bw-righe{font:500 16px/1.4 var(--mono,monospace);margin:0;color:var(--w-fg);word-break:break-all;letter-spacing:.04em}
+.bw-righe span{display:block;color:var(--w-fg2);font:400 13px/1.35 var(--testo,inherit);letter-spacing:0;word-break:normal}
 .bw-passo{font-size:15px;line-height:1.45;margin:0}
 .bw-passo b{color:var(--w-acc)}
 .bw-bott{display:flex;flex-wrap:wrap;gap:8px}
@@ -64,12 +66,12 @@
     const bDaCapo = M.bottone('Ricomincia', () => { stato.k = 0; disegna(); });
     const let_ = M.letture([
       { id: 'iv', etichetta: 'intervallo [lo, hi)' },
-      { id: 'occ', etichetta: 'occorrenze, hi − lo' },
+      { id: 'occ', etichetta: 'occorrenze (hi − lo)' },
       { id: 'letto', etichetta: 'parte del motivo già letta' },
     ]);
     const spiega = h('p', { class: 'bw-passo', 'aria-live': 'polite' });
     const tabella = h('div', { class: 'bw-scorri' });
-    const righe = h('div');
+    const righe = h('div', { class: 'bw-lato' });
 
     function disegna() {
       cerca();
@@ -90,8 +92,10 @@
         })));
       tabella.replaceChildren(tab);
       righe.replaceChildren(
-        h('p', { class: 'bw-righe' }, h('span', { text: 'Trasformata: ' }), L.join('')),
-        h('p', { class: 'bw-righe' }, h('span', { text: 'Tabella C: ' }), ALFA.slice(1).split('').map((c) => `${c}→${C[c]}`).join('  ')));
+        h('p', { class: 'bw-righe' }, h('span', { text: 'Prima colonna: le lettere in ordine' }), F.join('')),
+        h('p', { class: 'bw-righe' }, h('span', { text: 'Ultima colonna: la trasformata' }), L.join('')),
+        h('p', { class: 'bw-righe' }, h('span', { text: 'Tabella C: quante lettere vengono prima' }), ALFA.slice(1).split('').map((c) => `${c}→${C[c]}`).join('  ')),
+        h('p', { class: 'bw-righe' }, h('span', { text: 'Righe evidenziate: l’intervallo [lo, hi). Nell’ultima colonna, in pieno, le lettere che il prossimo passo conta.' })));
       const letto = P.slice(m - k);
       let_.imposta('iv', cur.lo < cur.hi ? `[${cur.lo}, ${cur.hi})` : 'vuoto');
       let_.imposta('occ', String(Math.max(0, cur.hi - cur.lo)));
@@ -111,7 +115,7 @@
 
     el.append(
       M.due(
-        M.palco(tabella, righe),
+        M.palco(h('div', { class: 'bw-palco' }, tabella, righe)),
         M.pannello(campoT.el, campoP.el, h('div', { class: 'bw-bott' }, bPasso, bTutto, bDaCapo), let_.el, spiega)
       ),
       M.nota('Calcolo esatto. Il browser costruisce le rotazioni solo per mostrarle: la ricerca usa soltanto l’ultima colonna, la tabella C e i conteggi Occ, come un indice FM.')

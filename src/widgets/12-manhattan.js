@@ -20,7 +20,7 @@
   const NSNP = 30000, NCAUS = 400, RAGGIO = 6, QMEDIA = 5e-4, TAU2 = 0.002 * 0.1 * 0.1 / 2;
   const SOGLIA = -Math.log10(5e-8);
   const W = 640, HM = 270;
-  const ML = 46, MR = 10, MT = 26, MB = 34;
+  const ML = 46, MR = 10, MB = 34;
 
   // numero di persone arrotondato a due cifre significative
   const tondo = (lg) => { const v = 10 ** lg, p = 10 ** (Math.floor(Math.log10(v)) - 1); return Math.min(500000, Math.round(v / p) * p); };
@@ -124,6 +124,7 @@
       for (const v of R.y) if (v > ymax) ymax = v;
       ymax = Math.min(40, Math.ceil(ymax / 5) * 5);
       const X = (t) => ML + t * (W - ML - MR);
+      const MT = 10 + 13 * zoom; // spazio per l'etichetta dell'asse, che cresce con lo zoom
       const Y = (v) => HM - MB - (Math.min(v, ymax) / ymax) * (HM - MB - MT);
       // asse y
       ctx.font = `${11.5 * zoom}px system-ui, sans-serif`;
@@ -174,7 +175,7 @@
       const o = Float64Array.from(R.y).sort().reverse();
       const att = (i) => -Math.log10((i + 0.5) / NSNP);
       const ymax = Math.min(40, Math.max(8, Math.ceil(o[0])));
-      const g = M.grafico({ w: W, h: 240, x: { dom: [0, 5], etichetta: '−log₁₀ p atteso' }, y: { dom: [0, ymax], etichetta: '−log₁₀ p osservato' }, titolo: 'Grafico quantile-quantile dei valori p' });
+      const g = M.grafico({ w: W, h: 250, m: { t: 16, r: 18, b: 56, l: 54 }, x: { dom: [0, 5], etichetta: '−log₁₀ p atteso' }, y: { dom: [0, ymax], etichetta: '−log₁₀ p osservato' }, titolo: 'Grafico quantile-quantile dei valori p' });
       g.linea([[0, 0], [5, 5]], { stroke: 'var(--w-fg2)', 'stroke-dasharray': '5 4', 'stroke-width': 1.4 });
       // la curva: tutti i punti in coda, uno ogni tanto nella parte bassa
       const pt = [];
