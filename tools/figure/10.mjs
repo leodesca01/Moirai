@@ -59,7 +59,7 @@ ${cerchi(gruppi.T, 'T')}
   // provette con RNA
   let s = `<text class="tt" x="20" y="30">1. Due campioni di RNA</text>`;
   s += provetta(40, 70, 'campione', 'fg2') + provetta(120, 70, 'riferimento', 'fg2');
-  s += freccia(182, 262, 140, 'copia e marcatura');
+  s += freccia(178, 258, 140, 'copia in DNA');
   // cDNA marcati
   s += `<text class="tt" x="262" y="30">2. DNA marcato</text>`;
   const filamento = (x, y, cls) => `<path class="fg2" d="M${x} ${y}h44"/><circle class="${cls}" cx="${x + 48}" cy="${y}" r="5"/>`;
@@ -81,7 +81,7 @@ ${cerchi(gruppi.T, 'T')}
     if (k !== 2) s += `<path class="fg2" d="M${x + 4} 252v-26"/><circle class="${c}" cx="${x + 4}" cy="222" r="3.6"/>`;
   }
   s += `<text class="ta" x="594" y="236">sonde fisse,</text><text class="ta" x="594" y="254">copie marcate</text><text class="ta" x="594" y="272">che si legano</text>`;
-  s += freccia(640, 712, 120, 'lettura laser');
+  s += freccia(640, 712, 140, 'laser');
   // lettura
   s += `<text class="tt" x="716" y="30">4. Due luci per punto</text>`;
   for (let i = 0; i < 4; i++) for (let j = 0; j < 6; j++) {
@@ -89,7 +89,7 @@ ${cerchi(gruppi.T, 'T')}
     s += `<circle class="${c}" cx="${736 + j * 26}" cy="${84 + i * 26}" r="9"/>`;
   }
   const leggenda = [['T', 'più attivo nel campione'], ['A', 'più attivo nel riferimento'], ['G', 'uguale nei due'], ['r3', 'spento in entrambi']];
-  leggenda.forEach(([c, t], i) => { s += `<circle class="${c}" cx="${730}" cy="${208 + i * 24}" r="7"/><text class="ts" x="${746}" y="${212 + i * 24}">${t}</text>`; });
+  leggenda.forEach(([c, t], i) => { s += `<circle class="${c}" cx="${712}" cy="${208 + i * 24}" r="7"/><text class="ts" x="${726}" y="${212 + i * 24}">${t}</text>`; });
   const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" class="figura">
 ${s}
 </svg>
@@ -113,17 +113,17 @@ ${s}
   s += `<text class="ts" x="${x0 - 50}" y="${y1 - 18}">valore p</text>`;
   // retta di Benjamini e Hochberg e soglia di Bonferroni
   s += `<path class="fg sa" style="stroke-width:2" d="M${x0} ${y0}L${f(X(15))} ${f(Y(q))}"/>`;
-  s += `<text class="ta" x="${f(X(11.2))}" y="${f(Y(0.0405))}" text-anchor="end">retta i · 0,05 / 15</text>`;
+  s += `<text class="ta" x="${f(X(9.6))}" y="${f(Y(0.022))}">retta i · 0,05 / 15</text>`;
   const yb = Y(q / m);
   s += `<path class="fg2" style="stroke-dasharray:6 4" d="M${x0} ${f(yb)}H${x1}"/>`;
-  s += `<text class="ta" x="${x1}" y="${f(yb + 18)}" text-anchor="end">Bonferroni: 0,05 / 15 = 0,0033</text>`;
+  s += `<text class="ta" x="${x1}" y="${f(yb - 7)}" text-anchor="end">Bonferroni: 0,05 / 15 = 0,0033</text>`;
   // punti
   P.forEach((p, i) => {
     const x = X(i + 1);
     if (p > YMAX) { s += `<path class="fg2" d="M${f(x)} ${y1 + 14}V${y1}M${f(x - 4)} ${y1 + 6}L${f(x)} ${y1}L${f(x + 4)} ${y1 + 6}"/>`; return; }
     s += i < k ? `<circle class="r1" cx="${f(x)}" cy="${f(Y(p))}" r="5.5"/>` : `<circle class="rc fg" cx="${f(x)}" cy="${f(Y(p))}" r="5.5"/>`;
   });
-  s += `<text class="ta" x="${f(X(12.5))}" y="${y1 + 30}" text-anchor="middle">dal 10° al 15°: da 0,32 a 1</text>`;
+  s += `<text class="ta" x="${f(X(9.4))}" y="${y1 + 4}" text-anchor="end">fuori scala, dal 10° al 15°: da 0,32 a 1</text>`;
   s += `<path class="fa" d="M${f(X(4) + 8)} ${f(Y(0.0095) - 4)}L${f(X(5.6))} ${f(Y(0.0125))}"/><text class="ta" x="${f(X(5.7))}" y="${f(Y(0.0125) - 2)}">mortalità, p = 0,0095</text>`;
   s += `<text class="ts" x="${f(X(2.5))}" y="${f(Y(0.0215))}" text-anchor="middle">${k} respinte</text>`;
   const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" class="figura">
@@ -199,7 +199,7 @@ ${s}
     if (!k) {
       let d = '';
       for (let A = 6.1; A <= 14.9; A += 0.2) d += `${d ? 'L' : 'M'}${f(X(0, A))} ${f(Y(curva(A)))}`;
-      s += `<path class="fg" style="stroke-width:2.6" d="${d}"/><text class="ta" x="${f(X(0, 7.2))}" y="${f(Y(curva(7.2)) - 34)}">curva lowess</text>`;
+      s += `<path class="fg" style="stroke-width:2.6" d="${d}"/><text class="ta" x="${f(X(0, 12.4))}" y="${f(Y(curva(12.4)) + 36)}">curva lowess</text>`;
     } else s += `<path class="fg" style="stroke-width:1.6" d="M${a} ${f(Y(0))}H${b}"/>`;
   }
   const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" class="figura">

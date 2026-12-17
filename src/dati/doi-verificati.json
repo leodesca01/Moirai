@@ -76,6 +76,22 @@
   "vol": "41",
   "pagine": "1905-1909"
  },
+ "10.1002/gepi.20303": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "estimation of the multiple testing burden for genomewide association studies of nearly all common variants 2008 pe er i yelensky r altshuler d daly m j",
+  "registro": "Crossref",
+  "titolo": "Estimation of the multiple testing burden for genomewide association studies of nearly all common variants",
+  "anni": [
+   2008,
+   2008,
+   2008,
+   2008
+  ],
+  "rivista": "Genetic Epidemiology",
+  "vol": "32",
+  "pagine": "381-385"
+ },
  "10.1002/j.1460-2075.1986.tb04350.x": {
   "ok": true,
   "data": "2026-12-17",
@@ -729,6 +745,246 @@
   "rivista": "Mammalian Protein Metabolism",
   "pagine": "21-132"
  },
+ "10.1016/j.ajhg.2010.11.011": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "gcta a tool for genome wide complex trait analysis 2011 yang j lee s h goddard m e visscher p m",
+  "registro": "Crossref",
+  "titolo": "GCTA: A Tool for Genome-wide Complex Trait Analysis",
+  "anni": [
+   2011,
+   2011,
+   2011
+  ],
+  "rivista": "The American Journal of Human Genetics",
+  "vol": "88",
+  "pagine": "76-82"
+ },
+ "10.1016/j.ajhg.2011.05.029": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "rare variant association testing for sequencing data with the sequence kernel association test 2011 wu m c lee s cai t li y boehnke m lin x",
+  "registro": "Crossref",
+  "titolo": "Rare-Variant Association Testing for Sequencing Data with the Sequence Kernel Association Test",
+  "anni": [
+   2011,
+   2011,
+   2011
+  ],
+  "rivista": "The American Journal of Human Genetics",
+  "vol": "89",
+  "pagine": "82-93"
+ },
+ "10.1016/j.ajhg.2017.06.005": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "10 years of gwas discovery biology function and translation 2017 visscher p m wray n r zhang q sklar p mccarthy m i brown m a yang j",
+  "registro": "Crossref",
+  "titolo": "10 Years of GWAS Discovery: Biology, Function, and Translation",
+  "anni": [
+   2017,
+   2017,
+   2017
+  ],
+  "rivista": "The American Journal of Human Genetics",
+  "vol": "101",
+  "pagine": "5-22"
+ },
+ "10.1016/j.cell.2015.04.044": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "droplet barcoding for single cell transcriptomics applied to embryonic stem cells 2015 klein a m mazutis l akartuna i et al",
+  "registro": "Crossref",
+  "titolo": "Droplet Barcoding for Single-Cell Transcriptomics Applied to Embryonic Stem Cells",
+  "anni": [
+   2015,
+   2015,
+   2015
+  ],
+  "rivista": "Cell",
+  "vol": "161",
+  "pagine": "1187-1201"
+ },
+ "10.1016/j.cell.2015.05.002": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "highly parallel genome wide expression profiling of individual cells using nanoliter droplets 2015 macosko e z basu a satija r et al",
+  "registro": "Crossref",
+  "titolo": "Highly Parallel Genome-wide Expression Profiling of Individual Cells Using Nanoliter Droplets",
+  "anni": [
+   2015,
+   2015,
+   2015
+  ],
+  "rivista": "Cell",
+  "vol": "161",
+  "pagine": "1202-1214"
+ },
+ "10.1016/j.cell.2015.05.047": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "data driven phenotypic dissection of aml reveals progenitor like cells that correlate with prognosis 2015 levine j h simonds e f bendall s c et al",
+  "registro": "Crossref",
+  "titolo": "Data-Driven Phenotypic Dissection of AML Reveals Progenitor-like Cells that Correlate with Prognosis",
+  "anni": [
+   2015,
+   2015,
+   2015
+  ],
+  "rivista": "Cell",
+  "vol": "162",
+  "pagine": "184-197"
+ },
+ "10.1016/j.cell.2016.11.038": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "perturb seq dissecting molecular circuits with scalable single cell rna profiling of pooled genetic screens 2016 dixit a parnas o li b et al",
+  "registro": "Crossref",
+  "titolo": "Perturb-Seq: Dissecting Molecular Circuits with Scalable Single-Cell RNA Profiling of Pooled Genetic Screens",
+  "anni": [
+   2016,
+   2016,
+   2016
+  ],
+  "rivista": "Cell",
+  "vol": "167",
+  "pagine": "1853-1866.e17"
+ },
+ "10.1016/j.cell.2016.11.048": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "a multiplexed single cell crispr screening platform enables systematic dissection of the unfolded protein response 2016 adamson b norman t m jost m et al",
+  "registro": "Crossref",
+  "titolo": "A Multiplexed Single-Cell CRISPR Screening Platform Enables Systematic Dissection of the Unfolded Protein Response",
+  "anni": [
+   2016,
+   2016,
+   2016
+  ],
+  "rivista": "Cell",
+  "vol": "167",
+  "pagine": "1867-1882.e21"
+ },
+ "10.1016/j.cell.2019.02.048": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "the missing diversity in human genetic studies 2019 sirugo g williams s m tishkoff s a",
+  "registro": "Crossref",
+  "titolo": "The Missing Diversity in Human Genetic Studies",
+  "anni": [
+   2019,
+   2019,
+   2019
+  ],
+  "rivista": "Cell",
+  "vol": "177",
+  "pagine": "26-31"
+ },
+ "10.1016/j.cell.2019.05.031": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "comprehensive integration of single cell data 2019 stuart t butler a hoffman p et al",
+  "registro": "Crossref",
+  "titolo": "Comprehensive Integration of Single-Cell Data",
+  "anni": [
+   2019,
+   2019,
+   2019
+  ],
+  "rivista": "Cell",
+  "vol": "177",
+  "pagine": "1888-1902.e21"
+ },
+ "10.1016/j.cell.2020.04.035": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "sars cov 2 receptor ace2 is an interferon stimulated gene in human airway epithelial cells and is detected in specific cell subsets across tissues 2020 ziegler c g k allon s j nyquist s k et al",
+  "registro": "Crossref",
+  "titolo": "SARS-CoV-2 Receptor ACE2 Is an Interferon-Stimulated Gene in Human Airway Epithelial Cells and Is Detected in Specific Cell Subsets across Tissues",
+  "anni": [
+   2020,
+   2020,
+   2020
+  ],
+  "rivista": "Cell",
+  "vol": "181",
+  "pagine": "1016-1035.e19"
+ },
+ "10.1016/j.cell.2022.05.013": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "mapping information rich genotype phenotype landscapes with genome scale perturb seq 2022 replogle j m saunders r a pogson a n et al",
+  "registro": "Crossref",
+  "titolo": "Mapping information-rich genotype-phenotype landscapes with genome-scale Perturb-seq",
+  "anni": [
+   2022,
+   2022,
+   2022
+  ],
+  "rivista": "Cell",
+  "vol": "185",
+  "pagine": "2559-2575.e28"
+ },
+ "10.1016/j.cell.2022.06.031": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "what is a cell type and how to define it 2022 zeng h",
+  "registro": "Crossref",
+  "titolo": "What is a cell type and how to define it?",
+  "anni": [
+   2022,
+   2022,
+   2022
+  ],
+  "rivista": "Cell",
+  "vol": "185",
+  "pagine": "2739-2755"
+ },
+ "10.1016/j.cell.2023.02.016": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "a reference cell tree will serve science better than a reference cell atlas 2023 domcke s shendure j",
+  "registro": "Crossref",
+  "titolo": "A reference cell tree will serve science better than a reference cell atlas",
+  "anni": [
+   2023,
+   2023,
+   2023
+  ],
+  "rivista": "Cell",
+  "vol": "186",
+  "pagine": "1103-1114"
+ },
+ "10.1016/j.celrep.2012.08.003": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "cel seq single cell rna seq by multiplexed linear amplification 2012 hashimshony t wagner f sher n et al",
+  "registro": "Crossref",
+  "titolo": "CEL-Seq: Single-Cell RNA-Seq by Multiplexed Linear Amplification",
+  "anni": [
+   2012,
+   2012,
+   2012
+  ],
+  "rivista": "Cell Reports",
+  "vol": "2",
+  "pagine": "666-673"
+ },
+ "10.1016/j.cels.2018.11.005": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "scrublet computational identification of cell doublets in single cell transcriptomic data 2019 wolock s l lopez r klein a m",
+  "registro": "Crossref",
+  "titolo": "Scrublet: Computational Identification of Cell Doublets in Single-Cell Transcriptomic Data",
+  "anni": [
+   2019,
+   2019,
+   2019
+  ],
+  "rivista": "Cell Systems",
+  "vol": "8",
+  "pagine": "281-291.e9"
+ },
  "10.1016/j.cub.2013.11.060": {
   "ok": true,
   "data": "2026-12-17",
@@ -758,6 +1014,21 @@
   "rivista": "Current Biology",
   "vol": "25",
   "pagine": "R526-R532"
+ },
+ "10.1016/j.je.2016.12.005": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "overview of the biobank japan project study design and profile 2017 nagai a et al",
+  "registro": "Crossref",
+  "titolo": "Overview of the BioBank Japan Project: Study design and profile",
+  "anni": [
+   2017,
+   2017,
+   2017
+  ],
+  "rivista": "Journal of Epidemiology",
+  "vol": "27",
+  "pagine": "S2-S8"
  },
  "10.1016/s0006-3495(71)86192-1": {
   "ok": true,
@@ -983,6 +1254,21 @@
   "vol": "160",
   "pagine": "1616-1620"
  },
+ "10.1016/s0140-6736(12)60312-2": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "plasma hdl cholesterol and risk of myocardial infarction a mendelian randomisation study 2012 voight b f et al",
+  "registro": "Crossref",
+  "titolo": "Plasma HDL cholesterol and risk of myocardial infarction: a mendelian randomisation study",
+  "anni": [
+   2012,
+   2012,
+   2012
+  ],
+  "rivista": "The Lancet",
+  "vol": "380",
+  "pagine": "572-580"
+ },
  "10.1016/s0140-6736(13)61752-3": {
   "ok": true,
   "data": "2026-12-17",
@@ -1027,6 +1313,21 @@
   "rivista": "The Lancet",
   "vol": "279",
   "pagine": "45-46"
+ },
+ "10.1016/s0140-6736(86)92972-7": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "apolipoprotein e isoforms serum cholesterol and cancer 1986 katan m b",
+  "registro": "Crossref",
+  "titolo": "APOUPOPROTEIN E ISOFORMS, SERUM CHOLESTEROL, AND CANCER",
+  "anni": [
+   1986,
+   1986,
+   1986
+  ],
+  "rivista": "The Lancet",
+  "vol": "327",
+  "pagine": "507-508"
  },
  "10.1017/s0021859600003592": {
   "ok": true,
@@ -1840,6 +2141,21 @@
   "vol": "409",
   "pagine": "860-921"
  },
+ "10.1038/35057149": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "a map of human genome sequence variation containing 1 42 million single nucleotide polymorphisms 2001 international snp map working group sachidanandam r et al",
+  "registro": "Crossref",
+  "titolo": "A map of human genome sequence variation containing 1.42 million single nucleotide polymorphisms",
+  "anni": [
+   2001,
+   2001,
+   2001
+  ],
+  "rivista": "Nature",
+  "vol": "409",
+  "pagine": "928-933"
+ },
  "10.1038/35075138": {
   "ok": true,
   "data": "2026-12-17",
@@ -1962,6 +2278,38 @@
   "vol": "514",
   "pagine": "550-553"
  },
+ "10.1038/538161a": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "genomics is failing on diversity 2016 popejoy a b fullerton s m",
+  "registro": "Crossref",
+  "titolo": "Genomics is failing on diversity",
+  "anni": [
+   2016,
+   2016,
+   2016,
+   2016
+  ],
+  "rivista": "Nature",
+  "vol": "538",
+  "pagine": "161-164"
+ },
+ "10.1038/550174a": {
+  "ok": false,
+  "data": "2026-12-17",
+  "firma": "the rise and fall and rise again of 23andme 2013 check hayden e",
+  "registro": "Crossref",
+  "titolo": "The rise and fall and rise again of 23andMe",
+  "anni": [
+   2017,
+   2017,
+   2017,
+   2017
+  ],
+  "rivista": "Nature",
+  "vol": "550",
+  "pagine": "174-177"
+ },
  "10.1038/75556": {
   "ok": true,
   "data": "2026-12-17",
@@ -2053,6 +2401,21 @@
   "vol": "616",
   "pagine": "657-660"
  },
+ "10.1038/gim.2015.30": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "standards and guidelines for the interpretation of sequence variants a joint consensus recommendation of the american college of medical genetics and genomics and the association for molecular patholo",
+  "registro": "Crossref",
+  "titolo": "Standards and guidelines for the interpretation of sequence variants: a joint consensus recommendation of the American College of Medical Genetics and Genomics and the Association for Molecular Pathology",
+  "anni": [
+   2015,
+   2015,
+   2015
+  ],
+  "rivista": "Genetics in Medicine",
+  "vol": "17",
+  "pagine": "405-424"
+ },
  "10.1038/nature01262": {
   "ok": true,
   "data": "2026-12-17",
@@ -2083,6 +2446,21 @@
   "vol": "431",
   "pagine": "931-945"
  },
+ "10.1038/nature04226": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "a haplotype map of the human genome 2005 the international hapmap consortium",
+  "registro": "Crossref",
+  "titolo": "A haplotype map of the human genome",
+  "anni": [
+   2005,
+   2005,
+   2005
+  ],
+  "rivista": "Nature",
+  "vol": "437",
+  "pagine": "1299-1320"
+ },
  "10.1038/nature05874": {
   "ok": true,
   "data": "2026-12-17",
@@ -2097,6 +2475,163 @@
   "rivista": "Nature",
   "vol": "447",
   "pagine": "799-816"
+ },
+ "10.1038/nature05911": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "genome wide association study of 14 000 cases of seven common diseases and 3 000 shared controls 2007 wellcome trust case control consortium",
+  "registro": "Crossref",
+  "titolo": "Genome-wide association study of 14,000 cases of seven common diseases and 3,000 shared controls",
+  "anni": [
+   2007,
+   2007,
+   2007
+  ],
+  "rivista": "Nature",
+  "vol": "447",
+  "pagine": "661-678"
+ },
+ "10.1038/nature06258": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "a second generation human haplotype map of over 3 1 million snps 2007 the international hapmap consortium",
+  "registro": "Crossref",
+  "titolo": "A second generation human haplotype map of over 3.1 million SNPs",
+  "anni": [
+   2007,
+   2007,
+   2007
+  ],
+  "rivista": "Nature",
+  "vol": "449",
+  "pagine": "851-861"
+ },
+ "10.1038/nature07331": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "genes mirror geography within europe 2008 novembre j et al",
+  "registro": "Crossref",
+  "titolo": "Genes mirror geography within Europe",
+  "anni": [
+   2008,
+   2008,
+   2008,
+   2008
+  ],
+  "rivista": "Nature",
+  "vol": "456",
+  "pagine": "98-101"
+ },
+ "10.1038/nature07935": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "single lgr5 stem cells build crypt villus structures in vitro without a mesenchymal niche 2009 sato t vries r g snippert h j et al",
+  "registro": "Crossref",
+  "titolo": "Single Lgr5 stem cells build crypt-villus structures in vitro without a mesenchymal niche",
+  "anni": [
+   2009,
+   2009,
+   2009,
+   2009
+  ],
+  "rivista": "Nature",
+  "vol": "459",
+  "pagine": "262-265"
+ },
+ "10.1038/nature08185": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "common polygenic variation contributes to risk of schizophrenia and bipolar disorder 2009 international schizophrenia consortium purcell s m et al",
+  "registro": "Crossref",
+  "titolo": "Common polygenic variation contributes to risk of schizophrenia and bipolar disorder",
+  "anni": [
+   2009,
+   2009,
+   2009,
+   2009
+  ],
+  "rivista": "Nature",
+  "vol": "460",
+  "pagine": "748-752"
+ },
+ "10.1038/nature08494": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "finding the missing heritability of complex diseases 2009 manolio t a et al",
+  "registro": "Crossref",
+  "titolo": "Finding the missing heritability of complex diseases",
+  "anni": [
+   2009,
+   2009,
+   2009
+  ],
+  "rivista": "Nature",
+  "vol": "461",
+  "pagine": "747-753"
+ },
+ "10.1038/nature09710": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "genetic history of an archaic hominin group from denisova cave in siberia 2010 reich d et al",
+  "registro": "Crossref",
+  "titolo": "Genetic history of an archaic hominin group from Denisova Cave in Siberia",
+  "anni": [
+   2010,
+   2010,
+   2010,
+   2010
+  ],
+  "rivista": "Nature",
+  "vol": "468",
+  "pagine": "1053-1060"
+ },
+ "10.1038/nature12517": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "cerebral organoids model human brain development and microcephaly 2013 lancaster m a renner m martin c a et al",
+  "registro": "Crossref",
+  "titolo": "Cerebral organoids model human brain development and microcephaly",
+  "anni": [
+   2013,
+   2013,
+   2013,
+   2013
+  ],
+  "rivista": "Nature",
+  "vol": "501",
+  "pagine": "373-379"
+ },
+ "10.1038/nature12886": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "the complete genome sequence of a neanderthal from the altai mountains 2014 prufer k et al",
+  "registro": "Crossref",
+  "titolo": "The complete genome sequence of a Neanderthal from the Altai Mountains",
+  "anni": [
+   2014,
+   2013,
+   2013,
+   2013
+  ],
+  "rivista": "Nature",
+  "vol": "505",
+  "pagine": "43-49"
+ },
+ "10.1038/nature14317": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "massive migration from the steppe was a source for indo european languages in europe 2015 haak w lazaridis i et al",
+  "registro": "Crossref",
+  "titolo": "Massive migration from the steppe was a source for Indo-European languages in Europe",
+  "anni": [
+   2015,
+   2015,
+   2015,
+   2015
+  ],
+  "rivista": "Nature",
+  "vol": "522",
+  "pagine": "207-211"
  },
  "10.1038/nature14447": {
   "ok": true,
@@ -2114,6 +2649,54 @@
   "vol": "521",
   "pagine": "173-179"
  },
+ "10.1038/nature14590": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "single cell chromatin accessibility reveals principles of regulatory variation 2015 buenrostro j d wu b litzenburger u m et al",
+  "registro": "Crossref",
+  "titolo": "Single-cell chromatin accessibility reveals principles of regulatory variation",
+  "anni": [
+   2015,
+   2015,
+   2015,
+   2015
+  ],
+  "rivista": "Nature",
+  "vol": "523",
+  "pagine": "486-490"
+ },
+ "10.1038/nature15393": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "a global reference for human genetic variation 2015 1000 genomes project consortium",
+  "registro": "Crossref",
+  "titolo": "A global reference for human genetic variation",
+  "anni": [
+   2015,
+   2015,
+   2015,
+   2015
+  ],
+  "rivista": "Nature",
+  "vol": "526",
+  "pagine": "68-74"
+ },
+ "10.1038/nature19057": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "analysis of protein coding genetic variation in 60 706 humans 2016 exome aggregation consortium lek m et al",
+  "registro": "Crossref",
+  "titolo": "Analysis of protein-coding genetic variation in 60,706 humans",
+  "anni": [
+   2016,
+   2016,
+   2016,
+   2016
+  ],
+  "rivista": "Nature",
+  "vol": "536",
+  "pagine": "285-291"
+ },
  "10.1038/nature750": {
   "ok": true,
   "data": "2026-12-17",
@@ -2130,6 +2713,102 @@
   "vol": "417",
   "pagine": "399-403"
  },
+ "10.1038/nbt.2282": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "full length mrna seq from single cell levels of rna and individual circulating tumor cells 2012 ramskold d luo s wang y c et al",
+  "registro": "Crossref",
+  "titolo": "Full-length mRNA-Seq from single-cell levels of RNA and individual circulating tumor cells",
+  "anni": [
+   2012,
+   2012,
+   2012,
+   2012
+  ],
+  "rivista": "Nature Biotechnology",
+  "vol": "30",
+  "pagine": "777-782"
+ },
+ "10.1038/nbt.2594": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "visne enables visualization of high dimensional single cell data and reveals phenotypic heterogeneity of leukemia 2013 amir e d davis k l tadmor m d et al",
+  "registro": "Crossref",
+  "titolo": "viSNE enables visualization of high dimensional single-cell data and reveals phenotypic heterogeneity of leukemia",
+  "anni": [
+   2013,
+   2013,
+   2013,
+   2013
+  ],
+  "rivista": "Nature Biotechnology",
+  "vol": "31",
+  "pagine": "545-552"
+ },
+ "10.1038/nbt.2859": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "the dynamics and regulators of cell fate decisions are revealed by pseudotemporal ordering of single cells 2014 trapnell c cacchiarelli d grimsby j et al",
+  "registro": "Crossref",
+  "titolo": "The dynamics and regulators of cell fate decisions are revealed by pseudotemporal ordering of single cells",
+  "anni": [
+   2014,
+   2014,
+   2014,
+   2014
+  ],
+  "rivista": "Nature Biotechnology",
+  "vol": "32",
+  "pagine": "381-386"
+ },
+ "10.1038/nbt.3192": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "spatial reconstruction of single cell gene expression data 2015 satija r farrell j a gennert d et al",
+  "registro": "Crossref",
+  "titolo": "Spatial reconstruction of single-cell gene expression data",
+  "anni": [
+   2015,
+   2015,
+   2015,
+   2015
+  ],
+  "rivista": "Nature Biotechnology",
+  "vol": "33",
+  "pagine": "495-502"
+ },
+ "10.1038/nbt.4091": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "batch effects in single cell rna sequencing data are corrected by matching mutual nearest neighbors 2018 haghverdi l lun a t l morgan m d marioni j c",
+  "registro": "Crossref",
+  "titolo": "Batch effects in single-cell RNA-sequencing data are corrected by matching mutual nearest neighbors",
+  "anni": [
+   2018,
+   2018,
+   2018,
+   2018
+  ],
+  "rivista": "Nature Biotechnology",
+  "vol": "36",
+  "pagine": "421-427"
+ },
+ "10.1038/nbt.4314": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "dimensionality reduction for visualizing single cell data using umap 2019 becht e mcinnes l healy j et al",
+  "registro": "Crossref",
+  "titolo": "Dimensionality reduction for visualizing single-cell data using UMAP",
+  "anni": [
+   2019,
+   2018,
+   2018,
+   2018
+  ],
+  "rivista": "Nature Biotechnology",
+  "vol": "37",
+  "pagine": "38-44"
+ },
  "10.1038/nbt1296-1675": {
   "ok": true,
   "data": "2026-12-17",
@@ -2144,6 +2823,20 @@
   "rivista": "Nature Biotechnology",
   "vol": "14",
   "pagine": "1675-1680"
+ },
+ "10.1038/ncomms14049": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "massively parallel digital transcriptional profiling of single cells 2017 zheng g x y terry j m belgrader p et al",
+  "registro": "Crossref",
+  "titolo": "Massively parallel digital transcriptional profiling of single cells",
+  "anni": [
+   2017,
+   2017,
+   2017
+  ],
+  "rivista": "Nature Communications",
+  "vol": "8"
  },
  "10.1038/ng.295": {
   "ok": true,
@@ -2160,6 +2853,70 @@
   "rivista": "Nature Genetics",
   "vol": "41",
   "pagine": "149-155"
+ },
+ "10.1038/ng.3211": {
+  "ok": false,
+  "data": "2026-12-17",
+  "firma": "ld score regression distinguishes confounding from polygenicity in genome wide association studies 2015 bulik sullivan b k et al",
+  "registro": "Crossref",
+  "titolo": "LD Score regression distinguishes confounding from polygenicity in genome-wide association studies",
+  "anni": [
+   2015,
+   2015,
+   2015,
+   2015
+  ],
+  "rivista": "Nature Genetics",
+  "vol": "47",
+  "pagine": "291-295"
+ },
+ "10.1038/ng.3643": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "a reference panel of 64 976 haplotypes for genotype imputation 2016 haplotype reference consortium mccarthy s et al",
+  "registro": "Crossref",
+  "titolo": "A reference panel of 64,976 haplotypes for genotype imputation",
+  "anni": [
+   2016,
+   2016,
+   2016,
+   2016
+  ],
+  "rivista": "Nature Genetics",
+  "vol": "48",
+  "pagine": "1279-1283"
+ },
+ "10.1038/ng.608": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "common snps explain a large proportion of the heritability for human height 2010 yang j et al",
+  "registro": "Crossref",
+  "titolo": "Common SNPs explain a large proportion of the heritability for human height",
+  "anni": [
+   2010,
+   2010,
+   2010,
+   2010
+  ],
+  "rivista": "Nature Genetics",
+  "vol": "42",
+  "pagine": "565-569"
+ },
+ "10.1038/ng1047": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "functional snps in the lymphotoxin gene that are associated with susceptibility to myocardial infarction 2002 ozaki k et al",
+  "registro": "Crossref",
+  "titolo": "Functional SNPs in the lymphotoxin-α gene that are associated with susceptibility to myocardial infarction",
+  "anni": [
+   2002,
+   2002,
+   2002,
+   2002
+  ],
+  "rivista": "Nature Genetics",
+  "vol": "32",
+  "pagine": "650-654"
  },
  "10.1038/ng1180": {
   "ok": true,
@@ -2192,6 +2949,118 @@
   "vol": "29",
   "pagine": "365-371"
  },
+ "10.1038/ng1847": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "principal components analysis corrects for stratification in genome wide association studies 2006 price a l patterson n j plenge r m weinblatt m e shadick n a reich d",
+  "registro": "Crossref",
+  "titolo": "Principal components analysis corrects for stratification in genome-wide association studies",
+  "anni": [
+   2006,
+   2006,
+   2006,
+   2006
+  ],
+  "rivista": "Nature Genetics",
+  "vol": "38",
+  "pagine": "904-909"
+ },
+ "10.1038/ng2088": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "a new multipoint method for genome wide association studies by imputation of genotypes 2007 marchini j howie b myers s mcvean g donnelly p",
+  "registro": "Crossref",
+  "titolo": "A new multipoint method for genome-wide association studies by imputation of genotypes",
+  "anni": [
+   2007,
+   2007,
+   2007,
+   2007
+  ],
+  "rivista": "Nature Genetics",
+  "vol": "39",
+  "pagine": "906-913"
+ },
+ "10.1038/nmeth.1315": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "mrna seq whole transcriptome analysis of a single cell 2009 tang f barbacioru c wang y et al",
+  "registro": "Crossref",
+  "titolo": "mRNA-Seq whole-transcriptome analysis of a single cell",
+  "anni": [
+   2009,
+   2009,
+   2009,
+   2009
+  ],
+  "rivista": "Nature Methods",
+  "vol": "6",
+  "pagine": "377-382"
+ },
+ "10.1038/nmeth.1778": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "counting absolute numbers of molecules using unique molecular identifiers 2012 kivioja t vaharautio a karlsson k et al",
+  "registro": "Crossref",
+  "titolo": "Counting absolute numbers of molecules using unique molecular identifiers",
+  "anni": [
+   2012,
+   2011,
+   2011,
+   2011
+  ],
+  "rivista": "Nature Methods",
+  "vol": "9",
+  "pagine": "72-74"
+ },
+ "10.1038/nmeth.2639": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "smart seq2 for sensitive full length transcriptome profiling in single cells 2013 picelli s bjorklund a k faridani o r et al",
+  "registro": "Crossref",
+  "titolo": "Smart-seq2 for sensitive full-length transcriptome profiling in single cells",
+  "anni": [
+   2013,
+   2013,
+   2013,
+   2013
+  ],
+  "rivista": "Nature Methods",
+  "vol": "10",
+  "pagine": "1096-1098"
+ },
+ "10.1038/nmeth.2772": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "quantitative single cell rna seq with unique molecular identifiers 2014 islam s zeisel a joost s et al",
+  "registro": "Crossref",
+  "titolo": "Quantitative single-cell RNA-seq with unique molecular identifiers",
+  "anni": [
+   2014,
+   2013,
+   2013,
+   2013
+  ],
+  "rivista": "Nature Methods",
+  "vol": "11",
+  "pagine": "163-166"
+ },
+ "10.1038/nmeth.4380": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "simultaneous epitope and transcriptome measurement in single cells 2017 stoeckius m hafemeister c stephenson w et al",
+  "registro": "Crossref",
+  "titolo": "Simultaneous epitope and transcriptome measurement in single cells",
+  "anni": [
+   2017,
+   2017,
+   2017,
+   2017
+  ],
+  "rivista": "Nature Methods",
+  "vol": "14",
+  "pagine": "865-868"
+ },
  "10.1038/nmeth1019": {
   "ok": true,
   "data": "2026-12-17",
@@ -2207,6 +3076,22 @@
   "rivista": "Nature Methods",
   "vol": "4",
   "pagine": "207-214"
+ },
+ "10.1038/nprot.2017.149": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "exponential scaling of single cell rna seq in the past decade 2018 svensson v vento tormo r teichmann s a",
+  "registro": "Crossref",
+  "titolo": "Exponential scaling of single-cell RNA-seq in the past decade",
+  "anni": [
+   2018,
+   2018,
+   2018,
+   2018
+  ],
+  "rivista": "Nature Protocols",
+  "vol": "13",
+  "pagine": "599-604"
  },
  "10.1038/nrg2825": {
   "ok": true,
@@ -2240,6 +3125,210 @@
   "vol": "126",
   "pagine": "565-576"
  },
+ "10.1038/s41467-019-13056-x": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "the art of using t sne for single cell transcriptomics 2019 kobak d berens p",
+  "registro": "Crossref",
+  "titolo": "The art of using t-SNE for single-cell transcriptomics",
+  "anni": [
+   2019,
+   2019,
+   2019
+  ],
+  "rivista": "Nature Communications",
+  "vol": "10"
+ },
+ "10.1038/s41467-023-43458-x": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "high resolution mapping of the tumor microenvironment using integrated single cell spatial and in situ analysis 2023 janesick a shelansky r gottscho a d et al",
+  "registro": "Crossref",
+  "titolo": "High resolution mapping of the tumor microenvironment using integrated single-cell, spatial and in situ analysis",
+  "anni": [
+   2023,
+   2023,
+   2023
+  ],
+  "rivista": "Nature Communications",
+  "vol": "14"
+ },
+ "10.1038/s41576-023-00586-w": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "best practices for single cell analysis across modalities 2023 heumos l schaar a c lance c et al",
+  "registro": "Crossref",
+  "titolo": "Best practices for single-cell analysis across modalities",
+  "anni": [
+   2023,
+   2023,
+   2023,
+   2023
+  ],
+  "rivista": "Nature Reviews Genetics",
+  "vol": "24",
+  "pagine": "550-572"
+ },
+ "10.1038/s41586-018-0393-7": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "a revised airway epithelial hierarchy includes cftr expressing ionocytes 2018 montoro d t haber a l biton m et al",
+  "registro": "Crossref",
+  "titolo": "A revised airway epithelial hierarchy includes CFTR-expressing ionocytes",
+  "anni": [
+   2018,
+   2018,
+   2018,
+   2018
+  ],
+  "rivista": "Nature",
+  "vol": "560",
+  "pagine": "319-324"
+ },
+ "10.1038/s41586-018-0394-6": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "a single cell atlas of the airway epithelium reveals the cftr rich pulmonary ionocyte 2018 plasschaert l w zilionis r choo wing r et al",
+  "registro": "Crossref",
+  "titolo": "A single-cell atlas of the airway epithelium reveals the CFTR-rich pulmonary ionocyte",
+  "anni": [
+   2018,
+   2018,
+   2018,
+   2018
+  ],
+  "rivista": "Nature",
+  "vol": "560",
+  "pagine": "377-381"
+ },
+ "10.1038/s41586-018-0414-6": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "rna velocity of single cells 2018 la manno g soldatov r zeisel a et al",
+  "registro": "Crossref",
+  "titolo": "RNA velocity of single cells",
+  "anni": [
+   2018,
+   2018,
+   2018,
+   2018
+  ],
+  "rivista": "Nature",
+  "vol": "560",
+  "pagine": "494-498"
+ },
+ "10.1038/s41586-018-0579-z": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "the uk biobank resource with deep phenotyping and genomic data 2018 bycroft c et al",
+  "registro": "Crossref",
+  "titolo": "The UK Biobank resource with deep phenotyping and genomic data",
+  "anni": [
+   2018,
+   2018,
+   2018,
+   2018
+  ],
+  "rivista": "Nature",
+  "vol": "562",
+  "pagine": "203-209"
+ },
+ "10.1038/s41586-018-0590-4": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "single cell transcriptomics of 20 mouse organs creates a tabula muris 2018 the tabula muris consortium",
+  "registro": "Crossref",
+  "titolo": "Single-cell transcriptomics of 20 mouse organs creates a Tabula Muris",
+  "anni": [
+   2018,
+   2018,
+   2018,
+   2018
+  ],
+  "rivista": "Nature",
+  "vol": "562",
+  "pagine": "367-372"
+ },
+ "10.1038/s41586-019-1289-x": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "individual brain organoids reproducibly form cell diversity of the human cerebral cortex 2019 velasco s kedaigle a j simmons s k et al",
+  "registro": "Crossref",
+  "titolo": "Individual brain organoids reproducibly form cell diversity of the human cerebral cortex",
+  "anni": [
+   2019,
+   2019,
+   2019,
+   2019
+  ],
+  "rivista": "Nature",
+  "vol": "570",
+  "pagine": "523-527"
+ },
+ "10.1038/s41586-020-2308-7": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "the mutational constraint spectrum quantified from variation in 141 456 humans 2020 karczewski k j et al",
+  "registro": "Crossref",
+  "titolo": "The mutational constraint spectrum quantified from variation in 141,456 humans",
+  "anni": [
+   2020,
+   2020,
+   2020,
+   2020
+  ],
+  "rivista": "Nature",
+  "vol": "581",
+  "pagine": "434-443"
+ },
+ "10.1038/s41586-021-04103-z": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "exome sequencing and analysis of 454 787 uk biobank participants 2021 backman j d et al",
+  "registro": "Crossref",
+  "titolo": "Exome sequencing and analysis of 454,787 UK Biobank participants",
+  "anni": [
+   2021,
+   2021,
+   2021,
+   2021
+  ],
+  "rivista": "Nature",
+  "vol": "599",
+  "pagine": "628-634"
+ },
+ "10.1038/s41586-022-05275-y": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "a saturated map of common genetic variants associated with human height 2022 yengo l et al",
+  "registro": "Crossref",
+  "titolo": "A saturated map of common genetic variants associated with human height",
+  "anni": [
+   2022,
+   2022,
+   2022,
+   2022
+  ],
+  "rivista": "Nature",
+  "vol": "610",
+  "pagine": "704-712"
+ },
+ "10.1038/s41586-022-05473-8": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "finngen provides genetic insights from a well phenotyped isolated population 2023 kurki m i et al",
+  "registro": "Crossref",
+  "titolo": "FinnGen provides genetic insights from a well-phenotyped isolated population",
+  "anni": [
+   2023,
+   2023,
+   2023,
+   2023
+  ],
+  "rivista": "Nature",
+  "vol": "613",
+  "pagine": "508-518"
+ },
  "10.1038/s41586-023-06186-2": {
   "ok": true,
   "data": "2026-12-17",
@@ -2271,6 +3360,228 @@
   "rivista": "Nature",
   "vol": "622",
   "pagine": "41-47"
+ },
+ "10.1038/s41587-019-0379-5": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "droplet scrna seq is not zero inflated 2020 svensson v",
+  "registro": "Crossref",
+  "titolo": "Droplet scRNA-seq is not zero-inflated",
+  "anni": [
+   2020,
+   2020,
+   2020,
+   2020
+  ],
+  "rivista": "Nature Biotechnology",
+  "vol": "38",
+  "pagine": "147-150"
+ },
+ "10.1038/s41587-020-00809-z": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "initialization is critical for preserving global data structure in both t sne and umap 2021 kobak d linderman g c",
+  "registro": "Crossref",
+  "titolo": "Initialization is critical for preserving global data structure in both t-SNE and UMAP",
+  "anni": [
+   2021,
+   2021,
+   2021,
+   2021
+  ],
+  "rivista": "Nature Biotechnology",
+  "vol": "39",
+  "pagine": "156-157"
+ },
+ "10.1038/s41588-018-0183-z": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "genome wide polygenic scores for common diseases identify individuals with risk equivalent to monogenic mutations 2018 khera a v et al",
+  "registro": "Crossref",
+  "titolo": "Genome-wide polygenic scores for common diseases identify individuals with risk equivalent to monogenic mutations",
+  "anni": [
+   2018,
+   2018,
+   2018,
+   2018
+  ],
+  "rivista": "Nature Genetics",
+  "vol": "50",
+  "pagine": "1219-1224"
+ },
+ "10.1038/s41588-019-0379-x": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "clinical use of current polygenic risk scores may exacerbate health disparities 2019 martin a r kanai m kamatani y okada y neale b m daly m j",
+  "registro": "Crossref",
+  "titolo": "Clinical use of current polygenic risk scores may exacerbate health disparities",
+  "anni": [
+   2019,
+   2019,
+   2019,
+   2019
+  ],
+  "rivista": "Nature Genetics",
+  "vol": "51",
+  "pagine": "584-591"
+ },
+ "10.1038/s41588-020-0580-y": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "the gwas diversity monitor tracks diversity by disease in real time 2020 mills m c rahal c",
+  "registro": "Crossref",
+  "titolo": "The GWAS Diversity Monitor tracks diversity by disease in real time",
+  "anni": [
+   2020,
+   2020,
+   2020,
+   2020
+  ],
+  "rivista": "Nature Genetics",
+  "vol": "52",
+  "pagine": "242-243"
+ },
+ "10.1038/s41591-020-1061-7": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "characteristics of anti cd19 car t cell infusion products associated with efficacy and toxicity in patients with large b cell lymphomas 2020 deng q han g puebla osorio n et al",
+  "registro": "Crossref",
+  "titolo": "Characteristics of anti-CD19 CAR T cell infusion products associated with efficacy and toxicity in patients with large B cell lymphomas",
+  "anni": [
+   2020,
+   2020,
+   2020,
+   2020
+  ],
+  "rivista": "Nature Medicine",
+  "vol": "26",
+  "pagine": "1878-1887"
+ },
+ "10.1038/s41591-020-1100-4": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "the human cell atlas and equity lessons learned 2020 majumder p p mhlanga m m shalek a k",
+  "registro": "Crossref",
+  "titolo": "The Human Cell Atlas and equity: lessons learned",
+  "anni": [
+   2020,
+   2020,
+   2020,
+   2020
+  ],
+  "rivista": "Nature Medicine",
+  "vol": "26",
+  "pagine": "1509-1511"
+ },
+ "10.1038/s41592-018-0229-2": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "deep generative modeling for single cell transcriptomics 2018 lopez r regier j cole m b et al",
+  "registro": "Crossref",
+  "titolo": "Deep generative modeling for single-cell transcriptomics",
+  "anni": [
+   2018,
+   2018,
+   2018,
+   2018
+  ],
+  "rivista": "Nature Methods",
+  "vol": "15",
+  "pagine": "1053-1058"
+ },
+ "10.1038/s41592-019-0619-0": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "fast sensitive and accurate integration of single cell data with harmony 2019 korsunsky i millard n fan j et al",
+  "registro": "Crossref",
+  "titolo": "Fast, sensitive and accurate integration of single-cell data with Harmony",
+  "anni": [
+   2019,
+   2019,
+   2019,
+   2019
+  ],
+  "rivista": "Nature Methods",
+  "vol": "16",
+  "pagine": "1289-1296"
+ },
+ "10.1038/s41592-019-0654-x": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "orchestrating single cell analysis with bioconductor 2020 amezquita r a lun a t l becht e et al",
+  "registro": "Crossref",
+  "titolo": "Orchestrating single-cell analysis with Bioconductor",
+  "anni": [
+   2020,
+   2019,
+   2019,
+   2019
+  ],
+  "rivista": "Nature Methods",
+  "vol": "17",
+  "pagine": "137-145"
+ },
+ "10.1038/s41592-019-0703-5": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "method of the year 2019 single cell multimodal omics 2020 nature methods",
+  "registro": "Crossref",
+  "titolo": "Method of the Year 2019: Single-cell multimodal omics",
+  "anni": [
+   2020,
+   2020,
+   2020,
+   2020
+  ],
+  "rivista": "Nature Methods",
+  "vol": "17",
+  "pagine": "1-1"
+ },
+ "10.1038/s41592-020-01033-y": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "method of the year spatially resolved transcriptomics 2021 marx v",
+  "registro": "Crossref",
+  "titolo": "Method of the Year: spatially resolved transcriptomics",
+  "anni": [
+   2021,
+   2021,
+   2021,
+   2021
+  ],
+  "rivista": "Nature Methods",
+  "vol": "18",
+  "pagine": "9-14"
+ },
+ "10.1038/s41592-021-01336-8": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "benchmarking atlas level data integration in single cell genomics 2022 luecken m d buttner m chaichoompu k et al",
+  "registro": "Crossref",
+  "titolo": "Benchmarking atlas-level data integration in single-cell genomics",
+  "anni": [
+   2022,
+   2021,
+   2021,
+   2021
+  ],
+  "rivista": "Nature Methods",
+  "vol": "19",
+  "pagine": "41-50"
+ },
+ "10.1038/s41598-019-41695-z": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "from louvain to leiden guaranteeing well connected communities 2019 traag v a waltman l van eck n j",
+  "registro": "Crossref",
+  "titolo": "From Louvain to Leiden: guaranteeing well-connected communities",
+  "anni": [
+   2019,
+   2019,
+   2019
+  ],
+  "rivista": "Scientific Reports",
+  "vol": "9"
  },
  "10.1042/bj0490463": {
   "ok": true,
@@ -2332,6 +3643,21 @@
   "vol": "351",
   "pagine": "2817-2826"
  },
+ "10.1056/nejmoa054013": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "sequence variations in pcsk9 low ldl and protection against coronary heart disease 2006 cohen j c boerwinkle e mosley t h hobbs h h",
+  "registro": "Crossref",
+  "titolo": "Sequence Variations in\n                    <i>PCSK9,</i>\n                    Low LDL, and Protection against Coronary Heart Disease",
+  "anni": [
+   2006,
+   2006,
+   2006
+  ],
+  "rivista": "New England Journal of Medicine",
+  "vol": "354",
+  "pagine": "1264-1272"
+ },
  "10.1056/nejmoa1602253": {
   "ok": true,
   "data": "2026-12-17",
@@ -2347,6 +3673,21 @@
   "vol": "375",
   "pagine": "717-729"
  },
+ "10.1056/nejmoa1615664": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "evolocumab and clinical outcomes in patients with cardiovascular disease 2017 sabatine m s et al",
+  "registro": "Crossref",
+  "titolo": "Evolocumab and Clinical Outcomes in Patients with Cardiovascular Disease",
+  "anni": [
+   2017,
+   2017,
+   2017
+  ],
+  "rivista": "New England Journal of Medicine",
+  "vol": "376",
+  "pagine": "1713-1722"
+ },
  "10.1056/nejmp048180": {
   "ok": true,
   "data": "2026-12-17",
@@ -2361,6 +3702,36 @@
   "rivista": "New England Journal of Medicine",
   "vol": "352",
   "pagine": "1411-1412"
+ },
+ "10.1056/nejmp1005203": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "the havasupai indian tribe case lessons for research involving stored biologic samples 2010 mello m m wolf l e",
+  "registro": "Crossref",
+  "titolo": "The Havasupai Indian Tribe Case — Lessons for Research Involving Stored Biologic Samples",
+  "anni": [
+   2010,
+   2010,
+   2010
+  ],
+  "rivista": "New England Journal of Medicine",
+  "vol": "363",
+  "pagine": "204-207"
+ },
+ "10.1056/nejmsa1507092": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "genetic misdiagnoses and the potential for health disparities 2016 manrai a k et al",
+  "registro": "Crossref",
+  "titolo": "Genetic Misdiagnoses and the Potential for Health Disparities",
+  "anni": [
+   2016,
+   2016,
+   2016
+  ],
+  "rivista": "New England Journal of Medicine",
+  "vol": "375",
+  "pagine": "655-665"
  },
  "10.1073/pnas.0307971100": {
   "ok": true,
@@ -3018,6 +4389,22 @@
   "vol": "89",
   "pagine": "10915-10919"
  },
+ "10.1073/pnas.89.7.3010": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "analysis of gene expression in single live neurons 1992 eberwine j yeh h miyashiro k et al",
+  "registro": "Crossref",
+  "titolo": "Analysis of gene expression in single live neurons.",
+  "anni": [
+   1992,
+   1992,
+   1992,
+   1992
+  ],
+  "rivista": "Proceedings of the National Academy of Sciences",
+  "vol": "89",
+  "pagine": "3010-3014"
+ },
  "10.1073/pnas.95.25.14863": {
   "ok": true,
   "data": "2026-12-17",
@@ -3095,6 +4482,22 @@
   "rivista": "Journal of the American Statistical Association",
   "vol": "88",
   "pagine": "1242-1249"
+ },
+ "10.1080/01621459.2022.2116331": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "selective inference for hierarchical clustering 2024 gao l l bien j witten d",
+  "registro": "Crossref",
+  "titolo": "Selective Inference for Hierarchical Clustering",
+  "anni": [
+   2024,
+   2022,
+   2022,
+   2022
+  ],
+  "rivista": "Journal of the American Statistical Association",
+  "vol": "119",
+  "pagine": "332-342"
  },
  "10.1080/10618600.1996.10474713": {
   "ok": true,
@@ -3316,6 +4719,22 @@
   "vol": "102",
   "pagine": "60-96"
  },
+ "10.1088/1742-5468/2008/10/p10008": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "fast unfolding of communities in large networks 2008 blondel v d guillaume j l lambiotte r lefebvre e",
+  "registro": "Crossref",
+  "titolo": "Fast unfolding of communities in large networks",
+  "anni": [
+   2008,
+   2008,
+   2008,
+   2008
+  ],
+  "rivista": "Journal of Statistical Mechanics: Theory and Experiment",
+  "vol": "2008",
+  "pagine": "P10008"
+ },
  "10.1089/gst.1995.1.9": {
   "ok": true,
   "data": "2026-12-17",
@@ -3331,6 +4750,22 @@
   "rivista": "Genome Science and Technology",
   "vol": "1",
   "pagine": "9-19"
+ },
+ "10.1093/aje/kwx246": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "comparison of sociodemographic and health related characteristics of uk biobank participants with those of the general population 2017 fry a et al",
+  "registro": "Crossref",
+  "titolo": "Comparison of Sociodemographic and Health-Related Characteristics of UK Biobank Participants With Those of the General Population",
+  "anni": [
+   2017,
+   2017,
+   2017,
+   2017
+  ],
+  "rivista": "American Journal of Epidemiology",
+  "vol": "186",
+  "pagine": "1026-1034"
  },
  "10.1093/bioinformatics/14.9.755": {
   "ok": true,
@@ -3408,6 +4843,22 @@
   "vol": "4",
   "pagine": "249-264"
  },
+ "10.1093/biostatistics/kxac047": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "inference after latent variable estimation for single cell rna sequencing data 2024 neufeld a gao l l popp j et al",
+  "registro": "Crossref",
+  "titolo": "Inference after latent variable estimation for single-cell RNA sequencing data",
+  "anni": [
+   2023,
+   2022,
+   2022,
+   2022
+  ],
+  "rivista": "Biostatistics",
+  "vol": "25",
+  "pagine": "270-287"
+ },
  "10.1093/genetics/1.1.1": {
   "ok": true,
   "data": "2026-12-17",
@@ -3424,6 +4875,22 @@
   "vol": "1",
   "pagine": "1-52"
  },
+ "10.1093/genetics/155.2.945": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "inference of population structure using multilocus genotype data 2000 pritchard j k stephens m donnelly p",
+  "registro": "Crossref",
+  "titolo": "Inference of Population Structure Using Multilocus Genotype Data",
+  "anni": [
+   2000,
+   2000,
+   2000,
+   2000
+  ],
+  "rivista": "Genetics",
+  "vol": "155",
+  "pagine": "945-959"
+ },
  "10.1093/genetics/16.2.97": {
   "ok": true,
   "data": "2026-12-17",
@@ -3439,6 +4906,22 @@
   "rivista": "Genetics",
   "vol": "16",
   "pagine": "97-159"
+ },
+ "10.1093/genetics/165.4.2213": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "modeling linkage disequilibrium and identifying recombination hotspots using single nucleotide polymorphism data 2003 li n stephens m",
+  "registro": "Crossref",
+  "titolo": "Modeling Linkage Disequilibrium and Identifying Recombination Hotspots Using Single-Nucleotide Polymorphism Data",
+  "anni": [
+   2003,
+   2003,
+   2003,
+   2003
+  ],
+  "rivista": "Genetics",
+  "vol": "165",
+  "pagine": "2213-2233"
  },
  "10.1093/genetics/28.6.491": {
   "ok": true,
@@ -3471,6 +4954,22 @@
   "rivista": "International Journal of Epidemiology",
   "vol": "30",
   "pagine": "31-34"
+ },
+ "10.1093/ije/dyg070": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "mendelian randomization can genetic epidemiology contribute to understanding environmental determinants of disease 2003 davey smith g ebrahim s",
+  "registro": "Crossref",
+  "titolo": "‘Mendelian randomization’: can genetic epidemiology contribute to understanding environmental determinants of disease?*",
+  "anni": [
+   2003,
+   2003,
+   2003,
+   2003
+  ],
+  "rivista": "International Journal of Epidemiology",
+  "vol": "32",
+  "pagine": "1-22"
  },
  "10.1093/jnci/11.6.1269": {
   "ok": true,
@@ -3601,6 +5100,22 @@
   "vol": "6",
   "pagine": "2601-2610"
  },
+ "10.1093/nar/gkac1010": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "the nhgri ebi gwas catalog knowledgebase and deposition resource 2023 sollis e et al",
+  "registro": "Crossref",
+  "titolo": "The NHGRI-EBI GWAS Catalog: knowledgebase and deposition resource",
+  "anni": [
+   2023,
+   2022,
+   2022,
+   2022
+  ],
+  "rivista": "Nucleic Acids Research",
+  "vol": "51",
+  "pagine": "D977-D985"
+ },
  "10.1093/nar/gkg091": {
   "ok": true,
   "data": "2026-12-17",
@@ -3630,6 +5145,22 @@
   "rivista": "Nucleic Acids Research",
   "vol": "35",
   "pagine": "6227-6237"
+ },
+ "10.1093/nar/gkt1113": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "clinvar public archive of relationships among sequence variation and human phenotype 2014 landrum m j et al",
+  "registro": "Crossref",
+  "titolo": "ClinVar: public archive of relationships among sequence variation and human phenotype",
+  "anni": [
+   2014,
+   2013,
+   2013,
+   2013
+  ],
+  "rivista": "Nucleic Acids Research",
+  "vol": "42",
+  "pagine": "D980-D985"
  },
  "10.1093/nar/gkt990": {
   "ok": true,
@@ -3939,6 +5470,22 @@
   "vol": "6",
   "pagine": "673-677"
  },
+ "10.1111/j.0006-341x.1999.00997.x": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "genomic control for association studies 1999 devlin b roeder k",
+  "registro": "Crossref",
+  "titolo": "Genomic Control for Association Studies",
+  "anni": [
+   1999,
+   2004,
+   1999,
+   1999
+  ],
+  "rivista": "Biometrics",
+  "vol": "55",
+  "pagine": "997-1004"
+ },
  "10.1111/j.1432-1033.1970.tb01046.x": {
   "ok": true,
   "data": "2026-12-17",
@@ -4222,6 +5769,51 @@
   "vol": "110",
   "pagine": "543-548"
  },
+ "10.1126/science.1109557": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "complement factor h polymorphism in age related macular degeneration 2005 klein r j et al",
+  "registro": "Crossref",
+  "titolo": "Complement Factor H Polymorphism in Age-Related Macular Degeneration",
+  "anni": [
+   2005,
+   2005,
+   2005
+  ],
+  "rivista": "Science",
+  "vol": "308",
+  "pagine": "385-389"
+ },
+ "10.1126/science.1188021": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "a draft sequence of the neandertal genome 2010 green r e et al",
+  "registro": "Crossref",
+  "titolo": "A Draft Sequence of the Neandertal Genome",
+  "anni": [
+   2010,
+   2010,
+   2010
+  ],
+  "rivista": "Science",
+  "vol": "328",
+  "pagine": "710-722"
+ },
+ "10.1126/science.1229566": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "identifying personal genomes by surname inference 2013 gymrek m mcguire a l golan d halperin e erlich y",
+  "registro": "Crossref",
+  "titolo": "Identifying Personal Genomes by Surname Inference",
+  "anni": [
+   2013,
+   2013,
+   2013
+  ],
+  "rivista": "Science",
+  "vol": "339",
+  "pagine": "321-324"
+ },
  "10.1126/science.145.3639.1399": {
   "ok": true,
   "data": "2026-12-17",
@@ -4416,6 +6008,21 @@
   "rivista": "Science",
   "vol": "270",
   "pagine": "1945-1954"
+ },
+ "10.1126/science.273.5281.1516": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "the future of genetic studies of complex human diseases 1996 risch n merikangas k",
+  "registro": "Crossref",
+  "titolo": "The Future of Genetic Studies of Complex Human Diseases",
+  "anni": [
+   1996,
+   1996,
+   1996
+  ],
+  "rivista": "Science",
+  "vol": "273",
+  "pagine": "1516-1517"
  },
  "10.1126/science.274.5287.546": {
   "ok": true,
@@ -4663,6 +6270,21 @@
   "vol": "32",
   "pagine": "120-122"
  },
+ "10.1126/science.356262": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "synthetic maps of human gene frequencies in europeans 1978 menozzi p piazza a cavalli sforza l l",
+  "registro": "Crossref",
+  "titolo": "Synthetic Maps of Human Gene Frequencies in Europeans: These maps indicate that early farmers of the Near East spread to all of Europe in the Neolithic.",
+  "anni": [
+   1978,
+   1978,
+   1978
+  ],
+  "rivista": "Science",
+  "vol": "201",
+  "pagine": "786-792"
+ },
  "10.1126/science.3945817": {
   "ok": true,
   "data": "2026-12-17",
@@ -4813,6 +6435,79 @@
   "vol": "97",
   "pagine": "137-138"
  },
+ "10.1126/science.aaa6090": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "spatially resolved highly multiplexed rna profiling in single cells 2015 chen k h boettiger a n moffitt j r et al",
+  "registro": "Crossref",
+  "titolo": "Spatially resolved, highly multiplexed RNA profiling in single cells",
+  "anni": [
+   2015,
+   2015,
+   2015
+  ],
+  "rivista": "Science",
+  "vol": "348"
+ },
+ "10.1126/science.aaf2403": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "visualization and analysis of gene expression in tissue sections by spatial transcriptomics 2016 stahl p l salmen f vickovic s et al",
+  "registro": "Crossref",
+  "titolo": "Visualization and analysis of gene expression in tissue sections by spatial transcriptomics",
+  "anni": [
+   2016,
+   2016,
+   2016
+  ],
+  "rivista": "Science",
+  "vol": "353",
+  "pagine": "78-82"
+ },
+ "10.1126/science.aaf7907": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "whole organism lineage tracing by combinatorial and cumulative genome editing 2016 mckenna a findlay g m gagnon j a et al",
+  "registro": "Crossref",
+  "titolo": "Whole-organism lineage tracing by combinatorial and cumulative genome editing",
+  "anni": [
+   2016,
+   2016,
+   2016
+  ],
+  "rivista": "Science",
+  "vol": "353"
+ },
+ "10.1126/science.aau4832": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "identity inference of genomic data using long range familial searches 2018 erlich y shor t pe er i carmi s",
+  "registro": "Crossref",
+  "titolo": "Identity inference of genomic data using long-range familial searches",
+  "anni": [
+   2018,
+   2018,
+   2018
+  ],
+  "rivista": "Science",
+  "vol": "362",
+  "pagine": "690-694"
+ },
+ "10.1126/science.aaw1219": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "slide seq a scalable technology for measuring genome wide expression at high spatial resolution 2019 rodriques s g stickels r r goeva a et al",
+  "registro": "Crossref",
+  "titolo": "Slide-seq: A scalable technology for measuring genome-wide expression at high spatial resolution",
+  "anni": [
+   2019,
+   2019,
+   2019
+  ],
+  "rivista": "Science",
+  "vol": "363",
+  "pagine": "1463-1467"
+ },
  "10.1126/science.abj6987": {
   "ok": true,
   "data": "2026-12-17",
@@ -4827,6 +6522,34 @@
   "rivista": "Science",
   "vol": "376",
   "pagine": "44-53"
+ },
+ "10.1126/science.abl4896": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "the tabula sapiens a multiple organ single cell transcriptomic atlas of humans 2022 the tabula sapiens consortium",
+  "registro": "Crossref",
+  "titolo": "The Tabula Sapiens: A multiple-organ, single-cell transcriptomic atlas of humans",
+  "anni": [
+   2022,
+   2022,
+   2022
+  ],
+  "rivista": "Science",
+  "vol": "376"
+ },
+ "10.1126/science.add7046": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "transcriptomic diversity of cell types across the adult human brain 2023 siletti k hodge r mossi albiach a et al",
+  "registro": "Crossref",
+  "titolo": "Transcriptomic diversity of cell types across the adult human brain",
+  "anni": [
+   2023,
+   2023,
+   2023
+  ],
+  "rivista": "Science",
+  "vol": "382"
  },
  "10.1128/jb.63.3.399-406.1952": {
   "ok": true,
@@ -5054,6 +6777,51 @@
   "rivista": "Genome Biology",
   "vol": "5"
  },
+ "10.1186/s13059-017-1382-0": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "scanpy large scale single cell gene expression data analysis 2018 wolf f a angerer p theis f j",
+  "registro": "Crossref",
+  "titolo": "SCANPY: large-scale single-cell gene expression data analysis",
+  "anni": [
+   2018,
+   2018,
+   2018,
+   2018
+  ],
+  "rivista": "Genome Biology",
+  "vol": "19"
+ },
+ "10.1186/s13059-018-1603-1": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "cell hashing with barcoded antibodies enables multiplexing and doublet detection for single cell genomics 2018 stoeckius m zheng s houck loomis b et al",
+  "registro": "Crossref",
+  "titolo": "Cell Hashing with barcoded antibodies enables multiplexing and doublet detection for single cell genomics",
+  "anni": [
+   2018,
+   2018,
+   2018,
+   2018
+  ],
+  "rivista": "Genome Biology",
+  "vol": "19"
+ },
+ "10.1186/s13059-019-1861-6": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "feature selection and dimension reduction for single cell rna seq based on a multinomial model 2019 townes f w hicks s c aryee m j et al",
+  "registro": "Crossref",
+  "titolo": "Feature selection and dimension reduction for single-cell RNA-Seq based on a multinomial model",
+  "anni": [
+   2019,
+   2019,
+   2019,
+   2019
+  ],
+  "rivista": "Genome Biology",
+  "vol": "20"
+ },
  "10.1214/08-sts256": {
   "ok": true,
   "data": "2026-12-17",
@@ -5204,6 +6972,36 @@
   "vol": "7",
   "pagine": "e1002021"
  },
+ "10.1371/journal.pcbi.1011288": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "the specious art of single cell genomics 2023 chari t pachter l",
+  "registro": "Crossref",
+  "titolo": "The specious art of single-cell genomics",
+  "anni": [
+   2023,
+   2023,
+   2023
+  ],
+  "rivista": "PLOS Computational Biology",
+  "vol": "19",
+  "pagine": "e1011288"
+ },
+ "10.1371/journal.pgen.0020190": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "population structure and eigenanalysis 2006 patterson n price a l reich d",
+  "registro": "Crossref",
+  "titolo": "Population Structure and Eigenanalysis",
+  "anni": [
+   2006,
+   2006,
+   2006
+  ],
+  "rivista": "PLoS Genetics",
+  "vol": "2",
+  "pagine": "e190"
+ },
  "10.1371/journal.pgen.1000765": {
   "ok": true,
   "data": "2026-12-17",
@@ -5234,6 +7032,21 @@
   "vol": "9",
   "pagine": "e1003344"
  },
+ "10.1371/journal.pmed.1001779": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "uk biobank an open access resource for identifying the causes of a wide range of complex diseases of middle and old age 2015 sudlow c et al",
+  "registro": "Crossref",
+  "titolo": "UK Biobank: An Open Access Resource for Identifying the Causes of a Wide Range of Complex Diseases of Middle and Old Age",
+  "anni": [
+   2015,
+   2015,
+   2015
+  ],
+  "rivista": "PLOS Medicine",
+  "vol": "12",
+  "pagine": "e1001779"
+ },
  "10.1515/bchm2.1924.135.5-6.203": {
   "ok": true,
   "data": "2026-12-17",
@@ -5248,6 +7061,21 @@
   "rivista": "Hoppe-Seyler´s Zeitschrift für physiologische Chemie",
   "vol": "135",
   "pagine": "203-248"
+ },
+ "10.15252/msb.202110282": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "rna velocity current challenges and future perspectives 2021 bergen v soldatov r a kharchenko p v theis f j",
+  "registro": "Crossref",
+  "titolo": "RNA velocity—current challenges and future perspectives",
+  "anni": [
+   2021,
+   2021,
+   2021,
+   2021
+  ],
+  "rivista": "Molecular Systems Biology",
+  "vol": "17"
  },
  "10.1534/genetics.104.92940": {
   "ok": true,
@@ -5480,6 +7308,17 @@
   "vol": "10",
   "pagine": "202-209"
  },
+ "10.48550/arxiv.1802.03426": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "umap uniform manifold approximation and projection for dimension reduction 2018 mcinnes l healy j melville j",
+  "registro": "doi.org",
+  "titolo": "UMAP: Uniform Manifold Approximation and Projection for Dimension Reduction",
+  "anni": [
+   2018
+  ],
+  "rivista": "arXiv"
+ },
  "10.7326/0003-4819-55-1-33": {
   "ok": true,
   "data": "2026-12-17",
@@ -5494,5 +7333,19 @@
   "rivista": "Annals of Internal Medicine",
   "vol": "55",
   "pagine": "33-50"
+ },
+ "10.7554/elife.27041": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "the human cell atlas 2017 regev a teichmann s a lander e s et al",
+  "registro": "Crossref",
+  "titolo": "The Human Cell Atlas",
+  "anni": [
+   2017,
+   2017,
+   2017
+  ],
+  "rivista": "eLife",
+  "vol": "6"
  }
 }
