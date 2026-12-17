@@ -29,6 +29,21 @@
   "vol": "158",
   "pagine": "1266"
  },
+ "10.1002/(sici)1097-0134(199707)28:3<405::aid-prot10>3.0.co;2-l": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "pfam a comprehensive database of protein domain families based on seed alignments 1997 sonnhammer e l l eddy s r durbin r",
+  "registro": "Crossref",
+  "titolo": "Pfam: A comprehensive database of protein domain families based on seed alignments",
+  "anni": [
+   1997,
+   1997,
+   1997
+  ],
+  "rivista": "Proteins: Structure, Function, and Genetics",
+  "vol": "28",
+  "pagine": "405-420"
+ },
  "10.1002/bdrc.21096": {
   "ok": true,
   "data": "2026-12-17",
@@ -93,6 +108,36 @@
   "vol": "14",
   "pagine": "43-59"
  },
+ "10.1006/jmbi.1994.1104": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "hidden markov models in computational biology applications to protein modeling 1994 krogh a brown m mian i s sjolander k haussler d",
+  "registro": "Crossref",
+  "titolo": "Hidden Markov Models in Computational Biology",
+  "anni": [
+   1994,
+   1994,
+   1994
+  ],
+  "rivista": "Journal of Molecular Biology",
+  "vol": "235",
+  "pagine": "1501-1531"
+ },
+ "10.1006/jmbi.1997.0951": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "prediction of complete gene structures in human genomic dna 1997 burge c karlin s",
+  "registro": "Crossref",
+  "titolo": "Prediction of complete gene structures in human genomic DNA",
+  "anni": [
+   1997,
+   1997,
+   1997
+  ],
+  "rivista": "Journal of Molecular Biology",
+  "vol": "268",
+  "pagine": "78-94"
+ },
  "10.1007/978-1-4899-4541-9": {
   "ok": true,
   "data": "2026-12-17",
@@ -105,6 +150,21 @@
    1993
   ],
   "rivista": "Springer US"
+ },
+ "10.1007/bf01734359": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "evolutionary trees from dna sequences a maximum likelihood approach 1981 felsenstein j",
+  "registro": "Crossref",
+  "titolo": "Evolutionary trees from DNA sequences: A maximum likelihood approach",
+  "anni": [
+   1981,
+   1981,
+   1981
+  ],
+  "rivista": "Journal of Molecular Evolution",
+  "vol": "17",
+  "pagine": "368-376"
  },
  "10.1007/bf02103132": {
   "ok": true,
@@ -151,6 +211,21 @@
   "rivista": "Experientia",
   "vol": "6",
   "pagine": "201-209"
+ },
+ "10.1007/bf02603120": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "progressive sequence alignment as a prerequisite to correct phylogenetic trees 1987 feng d f doolittle r f",
+  "registro": "Crossref",
+  "titolo": "Progressive sequence alignment as a prerequisitetto correct phylogenetic trees",
+  "anni": [
+   1987,
+   1987,
+   1987
+  ],
+  "rivista": "Journal of Molecular Evolution",
+  "vol": "25",
+  "pagine": "351-360"
  },
  "10.1007/bf02986080": {
   "ok": true,
@@ -230,6 +305,38 @@
   "vol": "122",
   "pagine": "565-581"
  },
+ "10.1007/s10739-009-9221-0": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "collecting comparing and computing sequences the making of margaret o dayhoff s atlas of protein sequence and structure 1954 1965 2010 strasser b j",
+  "registro": "Crossref",
+  "titolo": "Collecting, Comparing, and Computing Sequences: The Making of Margaret O. Dayhoff’s Atlas of Protein Sequence and Structure, 1954–1965",
+  "anni": [
+   2010,
+   2009,
+   2009,
+   2009
+  ],
+  "rivista": "Journal of the History of Biology",
+  "vol": "43",
+  "pagine": "623-660"
+ },
+ "10.1007/s10739-018-9538-7": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "the bermuda triangle the pragmatics policies and principles for data sharing in the history of the human genome project 2018 maxson jones k ankeny r a cook deegan r",
+  "registro": "Crossref",
+  "titolo": "The Bermuda Triangle: The Pragmatics, Policies, and Principles for Data Sharing in the History of the Human Genome Project",
+  "anni": [
+   2018,
+   2018,
+   2018,
+   2018
+  ],
+  "rivista": "Journal of the History of Biology",
+  "vol": "51",
+  "pagine": "693-805"
+ },
  "10.1007/s11948-012-9415-2": {
   "ok": true,
   "data": "2026-12-17",
@@ -290,6 +397,110 @@
   "rivista": "Journal of Chronic Diseases",
   "vol": "20",
   "pagine": "511-524"
+ },
+ "10.1016/0022-2836(70)90057-4": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "a general method applicable to the search for similarities in the amino acid sequence of two proteins 1970 needleman s b wunsch c d",
+  "registro": "Crossref",
+  "titolo": "A general method applicable to the search for similarities in the amino acid sequence of two proteins",
+  "anni": [
+   1970,
+   1970,
+   1970
+  ],
+  "rivista": "Journal of Molecular Biology",
+  "vol": "48",
+  "pagine": "443-453"
+ },
+ "10.1016/0022-2836(81)90087-5": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "identification of common molecular subsequences 1981 smith t f waterman m s",
+  "registro": "Crossref",
+  "titolo": "Identification of common molecular subsequences",
+  "anni": [
+   1981,
+   1981,
+   1981
+  ],
+  "rivista": "Journal of Molecular Biology",
+  "vol": "147",
+  "pagine": "195-197"
+ },
+ "10.1016/0022-2836(82)90398-9": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "an improved algorithm for matching biological sequences 1982 gotoh o",
+  "registro": "Crossref",
+  "titolo": "An improved algorithm for matching biological sequences",
+  "anni": [
+   1982,
+   1982,
+   1982
+  ],
+  "rivista": "Journal of Molecular Biology",
+  "vol": "162",
+  "pagine": "705-708"
+ },
+ "10.1016/0022-5193(65)90083-4": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "molecules as documents of evolutionary history 1965 zuckerkandl e pauling l",
+  "registro": "Crossref",
+  "titolo": "Molecules as documents of evolutionary history",
+  "anni": [
+   1965,
+   1965,
+   1965
+  ],
+  "rivista": "Journal of Theoretical Biology",
+  "vol": "8",
+  "pagine": "357-366"
+ },
+ "10.1016/0378-1119(88)90330-7": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "clustal a package for performing multiple sequence alignment on a microcomputer 1988 higgins d g sharp p m",
+  "registro": "Crossref",
+  "titolo": "CLUSTAL: a package for performing multiple sequence alignment on a microcomputer",
+  "anni": [
+   1988,
+   1988,
+   1988
+  ],
+  "rivista": "Gene",
+  "vol": "73",
+  "pagine": "237-244"
+ },
+ "10.1016/0888-7543(88)90007-9": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "genomic mapping by fingerprinting random clones a mathematical analysis 1988 lander e s waterman m s",
+  "registro": "Crossref",
+  "titolo": "Genomic mapping by fingerprinting random clones: A mathematical analysis",
+  "anni": [
+   1988,
+   1988,
+   1988
+  ],
+  "rivista": "Genomics",
+  "vol": "2",
+  "pagine": "231-239"
+ },
+ "10.1016/b978-1-4832-3211-9.50009-7": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "evolution of protein molecules 1969 jukes t h cantor c r",
+  "registro": "Crossref",
+  "titolo": "Evolution of Protein Molecules",
+  "anni": [
+   1969,
+   1969,
+   1969
+  ],
+  "rivista": "Mammalian Protein Metabolism",
+  "pagine": "21-132"
  },
  "10.1016/j.cub.2013.11.060": {
   "ok": true,
@@ -395,6 +606,21 @@
   "rivista": "Journal of Biological Chemistry",
   "vol": "231",
   "pagine": "241-257"
+ },
+ "10.1016/s0022-2836(05)80360-2": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "basic local alignment search tool 1990 altschul s f gish w miller w myers e w lipman d j",
+  "registro": "Crossref",
+  "titolo": "Basic local alignment search tool",
+  "anni": [
+   1990,
+   1990,
+   1990
+  ],
+  "rivista": "Journal of Molecular Biology",
+  "vol": "215",
+  "pagine": "403-410"
  },
  "10.1016/s0022-2836(59)80045-0": {
   "ok": true,
@@ -823,6 +1049,21 @@
   "vol": "192",
   "pagine": "1227-1232"
  },
+ "10.1038/217624a0": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "evolutionary rate at the molecular level 1968 kimura m",
+  "registro": "Crossref",
+  "titolo": "Evolutionary Rate at the Molecular Level",
+  "anni": [
+   1968,
+   1968,
+   1968
+  ],
+  "rivista": "Nature",
+  "vol": "217",
+  "pagine": "624-626"
+ },
  "10.1038/219808a0": {
   "ok": true,
   "data": "2026-12-16",
@@ -914,6 +1155,22 @@
   "vol": "287",
   "pagine": "755-758"
  },
+ "10.1038/304035a0": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "platelet derived growth factor is structurally related to the putative transforming protein p28sis of simian sarcoma virus 1983 waterfield m d scrace g t whittle n stroobant p johnsson a wasteson a we",
+  "registro": "Crossref",
+  "titolo": "Platelet-derived growth factor is structurally related to the putative transforming protein p28sis of simian sarcoma virus",
+  "anni": [
+   1983,
+   1983,
+   1983,
+   1983
+  ],
+  "rivista": "Nature",
+  "vol": "304",
+  "pagine": "35-39"
+ },
  "10.1038/35048077": {
   "ok": true,
   "data": "2026-12-17",
@@ -928,6 +1185,21 @@
   "rivista": "Nature Reviews Molecular Cell Biology",
   "vol": "2",
   "pagine": "72-75"
+ },
+ "10.1038/35048692": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "analysis of the genome sequence of the flowering plant arabidopsis thaliana 2000 the arabidopsis genome initiative",
+  "registro": "Crossref",
+  "titolo": "Analysis of the genome sequence of the flowering plant Arabidopsis thaliana",
+  "anni": [
+   2000,
+   2000,
+   2000
+  ],
+  "rivista": "Nature",
+  "vol": "408",
+  "pagine": "796-815"
  },
  "10.1038/35049583": {
   "ok": true,
@@ -944,6 +1216,67 @@
   "vol": "1",
   "pagine": "65-70"
  },
+ "10.1038/35057062": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "initial sequencing and analysis of the human genome 2001 international human genome sequencing consortium",
+  "registro": "Crossref",
+  "titolo": "Initial sequencing and analysis of the human genome",
+  "anni": [
+   2001,
+   2001,
+   2001,
+   2001
+  ],
+  "rivista": "Nature",
+  "vol": "409",
+  "pagine": "860-921"
+ },
+ "10.1038/359794a0": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "a second generation linkage map of the human genome 1992 weissenbach j gyapay g dib c vignal a morissette j millasseau p vaysseix g lathrop m",
+  "registro": "Crossref",
+  "titolo": "A second-generation linkage map of the human genome",
+  "anni": [
+   1992,
+   1992,
+   1992
+  ],
+  "rivista": "Nature",
+  "vol": "359",
+  "pagine": "794-801"
+ },
+ "10.1038/366698a0": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "a first generation physical map of the human genome 1993 cohen d chumakov i weissenbach j",
+  "registro": "Crossref",
+  "titolo": "A first-generation physical map of the human genome",
+  "anni": [
+   1993,
+   1993,
+   1993
+  ],
+  "rivista": "Nature",
+  "vol": "366",
+  "pagine": "698-701"
+ },
+ "10.1038/380152a0": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "a comprehensive genetic map of the human genome based on 5 264 microsatellites 1996 dib c faure s fizames c et al",
+  "registro": "Crossref",
+  "titolo": "A comprehensive genetic map of the human genome based on 5,264 microsatellites",
+  "anni": [
+   1996,
+   1996,
+   1996
+  ],
+  "rivista": "Nature",
+  "vol": "380",
+  "pagine": "152-154"
+ },
  "10.1038/514550a": {
   "ok": true,
   "data": "2026-12-17",
@@ -959,6 +1292,66 @@
   "rivista": "Nature",
   "vol": "514",
   "pagine": "550-553"
+ },
+ "10.1038/75556": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "gene ontology tool for the unification of biology 2000 ashburner m ball c a blake j a et al",
+  "registro": "Crossref",
+  "titolo": "Gene Ontology: tool for the unification of biology",
+  "anni": [
+   2000,
+   2000,
+   2000
+  ],
+  "rivista": "Nature Genetics",
+  "vol": "25",
+  "pagine": "25-29"
+ },
+ "10.1038/76115": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "analysis of expressed sequence tags indicates 35 000 human genes 2000 ewing b green p",
+  "registro": "Crossref",
+  "titolo": "Analysis of expressed sequence tags indicates 35,000 human genes",
+  "anni": [
+   2000,
+   2000,
+   2000
+  ],
+  "rivista": "Nature Genetics",
+  "vol": "25",
+  "pagine": "232-234"
+ },
+ "10.1038/76118": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "estimate of human gene number provided by genome wide analysis using tetraodon nigroviridis dna sequence 2000 roest crollius h jaillon o bernot a et al",
+  "registro": "Crossref",
+  "titolo": "Estimate of human gene number provided by genome-wide analysis using  Tetraodon nigroviridis DNA sequence",
+  "anni": [
+   2000,
+   2000,
+   2000
+  ],
+  "rivista": "Nature Genetics",
+  "vol": "25",
+  "pagine": "235-238"
+ },
+ "10.1038/76126": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "gene index analysis of the human genome estimates approximately 120 000 genes 2000 liang f holt i pertea g et al",
+  "registro": "Crossref",
+  "titolo": "Gene Index analysis of the human genome estimates approximately 120,000 genes",
+  "anni": [
+   2000,
+   2000,
+   2000
+  ],
+  "rivista": "Nature Genetics",
+  "vol": "25",
+  "pagine": "239-240"
  },
  "10.1038/bjc.1977.1": {
   "ok": true,
@@ -991,6 +1384,36 @@
   "vol": "616",
   "pagine": "657-660"
  },
+ "10.1038/nature01262": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "initial sequencing and comparative analysis of the mouse genome 2002 mouse genome sequencing consortium",
+  "registro": "Crossref",
+  "titolo": "Initial sequencing and comparative analysis of the mouse genome",
+  "anni": [
+   2002,
+   2002,
+   2002
+  ],
+  "rivista": "Nature",
+  "vol": "420",
+  "pagine": "520-562"
+ },
+ "10.1038/nature03001": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "finishing the euchromatic sequence of the human genome 2004 international human genome sequencing consortium",
+  "registro": "Crossref",
+  "titolo": "Finishing the euchromatic sequence of the human genome",
+  "anni": [
+   2004,
+   2004,
+   2004
+  ],
+  "rivista": "Nature",
+  "vol": "431",
+  "pagine": "931-945"
+ },
  "10.1038/s41437-020-00394-6": {
   "ok": true,
   "data": "2026-12-17",
@@ -1006,6 +1429,22 @@
   "rivista": "Heredity",
   "vol": "126",
   "pagine": "565-576"
+ },
+ "10.1038/s41586-023-06490-x": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "the status of the human gene catalogue 2023 amaral p carbonell sala s de la vega f m et al",
+  "registro": "Crossref",
+  "titolo": "The status of the human gene catalogue",
+  "anni": [
+   2023,
+   2023,
+   2023,
+   2023
+  ],
+  "rivista": "Nature",
+  "vol": "622",
+  "pagine": "41-47"
  },
  "10.1042/bj0490463": {
   "ok": true,
@@ -1051,6 +1490,54 @@
   "rivista": "New England Journal of Medicine",
   "vol": "337",
   "pagine": "1436-1440"
+ },
+ "10.1073/pnas.0307971100": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "whole genome shotgun assembly and comparison of human genome assemblies 2004 istrail s sutton g g florea l et al",
+  "registro": "Crossref",
+  "titolo": "Whole-genome shotgun assembly and comparison of human genome assemblies",
+  "anni": [
+   2004,
+   2004,
+   2004,
+   2004
+  ],
+  "rivista": "Proceedings of the National Academy of Sciences",
+  "vol": "101",
+  "pagine": "1916-1921"
+ },
+ "10.1073/pnas.042692499": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "on the sequencing of the human genome 2002 waterston r h lander e s sulston j e",
+  "registro": "Crossref",
+  "titolo": "On the sequencing of the human genome",
+  "anni": [
+   2002,
+   2002,
+   2002,
+   2002
+  ],
+  "rivista": "Proceedings of the National Academy of Sciences",
+  "vol": "99",
+  "pagine": "3712-3716"
+ },
+ "10.1073/pnas.092136699": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "on the sequencing and assembly of the human genome 2002 myers e w sutton g g smith h o adams m d venter j c",
+  "registro": "Crossref",
+  "titolo": "On the sequencing and assembly of the human genome",
+  "anni": [
+   2002,
+   2002,
+   2002,
+   2002
+  ],
+  "rivista": "Proceedings of the National Academy of Sciences",
+  "vol": "99",
+  "pagine": "4145-4146"
  },
  "10.1073/pnas.27.11.499": {
   "ok": true,
@@ -1228,6 +1715,22 @@
   "vol": "48",
   "pagine": "1086-1092"
  },
+ "10.1073/pnas.50.4.672": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "primary structure and evolution of cytochrome c 1963 margoliash e",
+  "registro": "Crossref",
+  "titolo": "PRIMARY STRUCTURE AND EVOLUTION OF CYTOCHROME C",
+  "anni": [
+   1963,
+   1963,
+   1963,
+   1963
+  ],
+  "rivista": "Proceedings of the National Academy of Sciences",
+  "vol": "50",
+  "pagine": "672-679"
+ },
  "10.1073/pnas.56.6.1891": {
   "ok": true,
   "data": "2026-12-17",
@@ -1243,6 +1746,38 @@
   "rivista": "Proceedings of the National Academy of Sciences",
   "vol": "56",
   "pagine": "1891-1898"
+ },
+ "10.1073/pnas.69.1.4": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "matching sequences under deletion insertion constraints 1972 sankoff d",
+  "registro": "Crossref",
+  "titolo": "Matching Sequences under Deletion/Insertion Constraints",
+  "anni": [
+   1972,
+   1972,
+   1972,
+   1972
+  ],
+  "rivista": "Proceedings of the National Academy of Sciences",
+  "vol": "69",
+  "pagine": "4-6"
+ },
+ "10.1073/pnas.74.11.5088": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "phylogenetic structure of the prokaryotic domain the primary kingdoms 1977 woese c r fox g e",
+  "registro": "Crossref",
+  "titolo": "Phylogenetic structure of the prokaryotic domain: The primary kingdoms",
+  "anni": [
+   1977,
+   2011,
+   1977,
+   1977
+  ],
+  "rivista": "Proceedings of the National Academy of Sciences",
+  "vol": "74",
+  "pagine": "5088-5090"
  },
  "10.1073/pnas.76.1.200": {
   "ok": true,
@@ -1260,6 +1795,22 @@
   "vol": "76",
   "pagine": "200-203"
  },
+ "10.1073/pnas.80.3.726": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "rapid similarity searches of nucleic acid and protein data banks 1983 wilbur w j lipman d j",
+  "registro": "Crossref",
+  "titolo": "Rapid similarity searches of nucleic acid and protein data banks.",
+  "anni": [
+   1983,
+   1983,
+   1983,
+   1983
+  ],
+  "rivista": "Proceedings of the National Academy of Sciences",
+  "vol": "80",
+  "pagine": "726-730"
+ },
  "10.1073/pnas.83.13.4650": {
   "ok": true,
   "data": "2026-12-17",
@@ -1275,6 +1826,86 @@
   "rivista": "Proceedings of the National Academy of Sciences",
   "vol": "83",
   "pagine": "4650-4654"
+ },
+ "10.1073/pnas.85.8.2444": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "improved tools for biological sequence comparison 1988 pearson w r lipman d j",
+  "registro": "Crossref",
+  "titolo": "Improved tools for biological sequence comparison.",
+  "anni": [
+   1988,
+   1988,
+   1988,
+   1988
+  ],
+  "rivista": "Proceedings of the National Academy of Sciences",
+  "vol": "85",
+  "pagine": "2444-2448"
+ },
+ "10.1073/pnas.87.12.4576": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "towards a natural system of organisms proposal for the domains archaea bacteria and eucarya 1990 woese c r kandler o wheelis m l",
+  "registro": "Crossref",
+  "titolo": "Towards a natural system of organisms: proposal for the domains Archaea, Bacteria, and Eucarya.",
+  "anni": [
+   1990,
+   1990,
+   1990,
+   1990
+  ],
+  "rivista": "Proceedings of the National Academy of Sciences",
+  "vol": "87",
+  "pagine": "4576-4579"
+ },
+ "10.1073/pnas.87.6.2264": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "methods for assessing the statistical significance of molecular sequence features by using general scoring schemes 1990 karlin s altschul s f",
+  "registro": "Crossref",
+  "titolo": "Methods for assessing the statistical significance of molecular sequence features by using general scoring schemes.",
+  "anni": [
+   1990,
+   1990,
+   1990,
+   1990
+  ],
+  "rivista": "Proceedings of the National Academy of Sciences",
+  "vol": "87",
+  "pagine": "2264-2268"
+ },
+ "10.1073/pnas.89.18.8794": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "cloning and stable maintenance of 300 kilobase pair fragments of human dna in escherichia coli using an f factor based vector 1992 shizuya h birren b kim u j mancino v slepak t tachiiri y simon m",
+  "registro": "Crossref",
+  "titolo": "Cloning and stable maintenance of 300-kilobase-pair fragments of human DNA in Escherichia coli using an F-factor-based vector.",
+  "anni": [
+   1992,
+   1992,
+   1992,
+   1992
+  ],
+  "rivista": "Proceedings of the National Academy of Sciences",
+  "vol": "89",
+  "pagine": "8794-8797"
+ },
+ "10.1073/pnas.89.22.10915": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "amino acid substitution matrices from protein blocks 1992 henikoff s henikoff j g",
+  "registro": "Crossref",
+  "titolo": "Amino acid substitution matrices from protein blocks.",
+  "anni": [
+   1992,
+   1992,
+   1992,
+   1992
+  ],
+  "rivista": "Proceedings of the National Academy of Sciences",
+  "vol": "89",
+  "pagine": "10915-10919"
  },
  "10.1074/jbc.cl119.007397": {
   "ok": true,
@@ -1528,6 +2159,53 @@
   "vol": "2",
   "pagine": "225-264"
  },
+ "10.1086/658657": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "the experimenter s museum genbank natural history and the moral economies of biomedicine 2011 strasser b j",
+  "registro": "Crossref",
+  "titolo": "The Experimenter's Museum: GenBank, Natural History, and the Moral Economies of Biomedicine",
+  "anni": [
+   2011,
+   2011,
+   2011
+  ],
+  "rivista": "Isis",
+  "vol": "102",
+  "pagine": "60-96"
+ },
+ "10.1089/gst.1995.1.9": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "tigr assembler a new tool for assembling large shotgun sequencing projects 1995 sutton g g white o adams m d kerlavage a r",
+  "registro": "Crossref",
+  "titolo": "TIGR Assembler: A New Tool for Assembling Large Shotgun Sequencing Projects",
+  "anni": [
+   1995,
+   2009,
+   1995,
+   1995
+  ],
+  "rivista": "Genome Science and Technology",
+  "vol": "1",
+  "pagine": "9-19"
+ },
+ "10.1093/bioinformatics/14.9.755": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "profile hidden markov models 1998 eddy s r",
+  "registro": "Crossref",
+  "titolo": "Profile hidden Markov models.",
+  "anni": [
+   1998,
+   1998,
+   1998,
+   1998
+  ],
+  "rivista": "Bioinformatics",
+  "vol": "14",
+  "pagine": "755-763"
+ },
  "10.1093/biomet/1.2.228": {
   "ok": true,
   "data": "2026-12-17",
@@ -1645,6 +2323,51 @@
   ],
   "rivista": "JNCI: Journal of the National Cancer Institute"
  },
+ "10.1093/nar/30.1.38": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "the ensembl genome database project 2002 hubbard t barker d birney e et al",
+  "registro": "Crossref",
+  "titolo": "The Ensembl genome database project",
+  "anni": [
+   2002,
+   2002,
+   2002
+  ],
+  "rivista": "Nucleic Acids Research",
+  "vol": "30",
+  "pagine": "38-41"
+ },
+ "10.1093/nar/4.11.4037": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "sequence data handling by computer 1977 staden r",
+  "registro": "Crossref",
+  "titolo": "Sequence data handling by computer",
+  "anni": [
+   1977,
+   1977,
+   1977
+  ],
+  "rivista": "Nucleic Acids Research",
+  "vol": "4",
+  "pagine": "4037-4052"
+ },
+ "10.1093/nar/6.7.2601": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "a strategy of dna sequencing employing computer programs 1979 staden r",
+  "registro": "Crossref",
+  "titolo": "A strategy of DNA sequencing employing computer programs",
+  "anni": [
+   1979,
+   1979,
+   1979
+  ],
+  "rivista": "Nucleic Acids Research",
+  "vol": "6",
+  "pagine": "2601-2610"
+ },
  "10.1093/oxfordjournals.aje.a115904": {
   "ok": true,
   "data": "2026-12-17",
@@ -1660,6 +2383,19 @@
   "rivista": "American Journal of Epidemiology",
   "vol": "133",
   "pagine": "416-425"
+ },
+ "10.1093/oxfordjournals.molbev.a040454": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "the neighbor joining method a new method for reconstructing phylogenetic trees 1987 saitou n nei m",
+  "registro": "Crossref",
+  "titolo": "The neighbor-joining method: a new method for reconstructing phylogenetic trees.",
+  "anni": [
+   1987,
+   1987,
+   1987
+  ],
+  "rivista": "Molecular Biology and Evolution"
  },
  "10.1098/rsbm.1963.0006": {
   "ok": true,
@@ -1752,6 +2488,118 @@
   "vol": "236",
   "pagine": "333-380"
  },
+ "10.1101/gr.183201": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "assembly of the working draft of the human genome with gigassembler 2001 kent w j haussler d",
+  "registro": "Crossref",
+  "titolo": "Assembly of the Working Draft of the Human Genome with GigAssembler",
+  "anni": [
+   2001,
+   2001,
+   2001,
+   2001
+  ],
+  "rivista": "Genome Research",
+  "vol": "11",
+  "pagine": "1541-1548"
+ },
+ "10.1101/gr.229102": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "the human genome browser at ucsc 2002 kent w j sugnet c w furey t s et al",
+  "registro": "Crossref",
+  "titolo": "The Human Genome Browser at UCSC",
+  "anni": [
+   2002,
+   2002,
+   2002,
+   2002
+  ],
+  "rivista": "Genome Research",
+  "vol": "12",
+  "pagine": "996-1006"
+ },
+ "10.1101/gr.229202": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "blat the blast like alignment tool 2002 kent w j",
+  "registro": "Crossref",
+  "titolo": "<tt>BLAT</tt>\n                    —The\n                    <tt>BLAST</tt>\n                    -Like Alignment Tool",
+  "anni": [
+   2002,
+   2002,
+   2002,
+   2002
+  ],
+  "rivista": "Genome Research",
+  "vol": "12",
+  "pagine": "656-664"
+ },
+ "10.1101/gr.7.5.401": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "human whole genome shotgun sequencing 1997 weber j l myers e w",
+  "registro": "Crossref",
+  "titolo": "Human Whole-Genome Shotgun Sequencing",
+  "anni": [
+   1997,
+   1997,
+   1997,
+   1997
+  ],
+  "rivista": "Genome Research",
+  "vol": "7",
+  "pagine": "401-409"
+ },
+ "10.1101/gr.7.5.410": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "against a whole genome shotgun 1997 green p",
+  "registro": "Crossref",
+  "titolo": "Against a Whole-Genome Shotgun",
+  "anni": [
+   1997,
+   1997,
+   1997,
+   1997
+  ],
+  "rivista": "Genome Research",
+  "vol": "7",
+  "pagine": "410-417"
+ },
+ "10.1101/gr.8.3.175": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "base calling of automated sequencer traces using phred i accuracy assessment 1998 ewing b hillier l wendl m c green p",
+  "registro": "Crossref",
+  "titolo": "Base-Calling of Automated Sequencer Traces Using\n                    <i>Phred.</i>\n                     I. Accuracy Assessment",
+  "anni": [
+   1998,
+   1998,
+   1998,
+   1998
+  ],
+  "rivista": "Genome Research",
+  "vol": "8",
+  "pagine": "175-185"
+ },
+ "10.1101/gr.8.3.186": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "base calling of automated sequencer traces using phred ii error probabilities 1998 ewing b green p",
+  "registro": "Crossref",
+  "titolo": "Base-Calling of Automated Sequencer Traces Using\n                    <i>Phred.</i>\n                    II. Error Probabilities",
+  "anni": [
+   1998,
+   1998,
+   1998,
+   1998
+  ],
+  "rivista": "Genome Research",
+  "vol": "8",
+  "pagine": "186-194"
+ },
  "10.1107/s0365110x52000228": {
   "ok": true,
   "data": "2026-12-16",
@@ -1796,6 +2644,22 @@
   "rivista": "Acta Crystallographica",
   "vol": "6",
   "pagine": "673-677"
+ },
+ "10.1111/j.1432-1033.1970.tb01046.x": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "the diagram a method for comparing sequences 1970 gibbs a j mcintyre g a",
+  "registro": "Crossref",
+  "titolo": "The Diagram, a Method for Comparing Sequences: Its Use with Amino Acid and Nucleotide Sequences",
+  "anni": [
+   1970,
+   2005,
+   1970,
+   1970
+  ],
+  "rivista": "European Journal of Biochemistry",
+  "vol": "16",
+  "pagine": "1-11"
  },
  "10.1111/j.1438-8677.1900.tb04893.x": {
   "ok": true,
@@ -1861,6 +2725,38 @@
   "vol": "1",
   "pagine": "193-207"
  },
+ "10.1111/j.1558-5646.1967.tb03411.x": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "phylogenetic analysis models and estimation procedures 1967 cavalli sforza l l edwards a w f",
+  "registro": "Crossref",
+  "titolo": "PHYLOGENETIC ANALYSIS: MODELS AND ESTIMATION PROCEDURES",
+  "anni": [
+   1967,
+   2017,
+   1967,
+   1967
+  ],
+  "rivista": "Evolution",
+  "vol": "21",
+  "pagine": "550-570"
+ },
+ "10.1111/j.1558-5646.1985.tb00420.x": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "confidence limits on phylogenies an approach using the bootstrap 1985 felsenstein j",
+  "registro": "Crossref",
+  "titolo": "CONFIDENCE LIMITS ON PHYLOGENIES: AN APPROACH USING THE BOOTSTRAP",
+  "anni": [
+   1985,
+   2017,
+   1985,
+   1985
+  ],
+  "rivista": "Evolution",
+  "vol": "39",
+  "pagine": "783-791"
+ },
  "10.1111/j.2517-6161.1972.tb00899.x": {
   "ok": true,
   "data": "2026-12-17",
@@ -1892,6 +2788,21 @@
   "rivista": "The Journal of Physiology",
   "vol": "592",
   "pagine": "2431-2438"
+ },
+ "10.1126/science.1058040": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "the sequence of the human genome 2001 venter j c adams m d myers e w et al",
+  "registro": "Crossref",
+  "titolo": "The Sequence of the Human Genome",
+  "anni": [
+   2001,
+   2001,
+   2001
+  ],
+  "rivista": "Science",
+  "vol": "291",
+  "pagine": "1304-1351"
  },
  "10.1126/science.1069556": {
   "ok": true,
@@ -1983,6 +2894,111 @@
   "vol": "147",
   "pagine": "1462-1465"
  },
+ "10.1126/science.155.3760.279": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "construction of phylogenetic trees 1967 fitch w m margoliash e",
+  "registro": "Crossref",
+  "titolo": "Construction of Phylogenetic Trees: A method based on mutation distances as estimated from cytochrome\n            <i>c</i>\n            sequences is of general applicability.",
+  "anni": [
+   1967,
+   1967,
+   1967
+  ],
+  "rivista": "Science",
+  "vol": "155",
+  "pagine": "279-284"
+ },
+ "10.1126/science.164.3881.788": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "non darwinian evolution 1969 king j l jukes t h",
+  "registro": "Crossref",
+  "titolo": "Non-Darwinian Evolution: Most evolutionary change in proteins may be due to neutral mutations and genetic drift.",
+  "anni": [
+   1969,
+   1969,
+   1969
+  ],
+  "rivista": "Science",
+  "vol": "164",
+  "pagine": "788-798"
+ },
+ "10.1126/science.2047873": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "complementary dna sequencing expressed sequence tags and human genome project 1991 adams m d kelley j m gocayne j d et al",
+  "registro": "Crossref",
+  "titolo": "Complementary DNA Sequencing: Expressed Sequence Tags and Human Genome Project",
+  "anni": [
+   1991,
+   1991,
+   1991
+  ],
+  "rivista": "Science",
+  "vol": "252",
+  "pagine": "1651-1656"
+ },
+ "10.1126/science.270.5244.1945": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "an sts based map of the human genome 1995 hudson t j stein l d gerety s s et al",
+  "registro": "Crossref",
+  "titolo": "An STS-Based Map of the Human Genome",
+  "anni": [
+   1995,
+   1995,
+   1995
+  ],
+  "rivista": "Science",
+  "vol": "270",
+  "pagine": "1945-1954"
+ },
+ "10.1126/science.274.5287.546": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "life with 6000 genes 1996 goffeau a barrell b g bussey h et al",
+  "registro": "Crossref",
+  "titolo": "Life with 6000 Genes",
+  "anni": [
+   1996,
+   1996,
+   1996
+  ],
+  "rivista": "Science",
+  "vol": "274",
+  "pagine": "546-567"
+ },
+ "10.1126/science.277.5331.1453": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "the complete genome sequence of escherichia coli k 12 1997 blattner f r plunkett g bloch c a et al",
+  "registro": "Crossref",
+  "titolo": "The Complete Genome Sequence of\n                    <i>Escherichia coli</i>\n                    K-12",
+  "anni": [
+   1997,
+   1997,
+   1997
+  ],
+  "rivista": "Science",
+  "vol": "277",
+  "pagine": "1453-1462"
+ },
+ "10.1126/science.2781285": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "a common language for physical mapping of the human genome 1989 olson m hood l cantor c botstein d",
+  "registro": "Crossref",
+  "titolo": "A Common Language for Physical Mapping of the Human Genome",
+  "anni": [
+   1989,
+   1989,
+   1989
+  ],
+  "rivista": "Science",
+  "vol": "245",
+  "pagine": "1434-1435"
+ },
  "10.1126/science.28.706.49": {
   "ok": true,
   "data": "2026-12-17",
@@ -1998,6 +3014,102 @@
   "vol": "28",
   "pagine": "49-50"
  },
+ "10.1126/science.280.5369.1540": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "shotgun sequencing of the human genome 1998 venter j c adams m d sutton g g kerlavage a r smith h o hunkapiller m",
+  "registro": "Crossref",
+  "titolo": "Shotgun Sequencing of the Human Genome",
+  "anni": [
+   1998,
+   1998,
+   1998
+  ],
+  "rivista": "Science",
+  "vol": "280",
+  "pagine": "1540-1542"
+ },
+ "10.1126/science.282.5396.2012": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "genome sequence of the nematode c elegans a platform for investigating biology 1998 the c elegans sequencing consortium",
+  "registro": "Crossref",
+  "titolo": "Genome Sequence of the Nematode\n                    <i>C. elegans</i>\n                    : A Platform for Investigating Biology",
+  "anni": [
+   1998,
+   1998,
+   1998
+  ],
+  "rivista": "Science",
+  "vol": "282",
+  "pagine": "2012-2018"
+ },
+ "10.1126/science.287.5461.2185": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "the genome sequence of drosophila melanogaster 2000 adams m d celniker s e holt r a et al",
+  "registro": "Crossref",
+  "titolo": "The Genome Sequence of\n                    <i>Drosophila melanogaster</i>",
+  "anni": [
+   2000,
+   2000,
+   2000
+  ],
+  "rivista": "Science",
+  "vol": "287",
+  "pagine": "2185-2195"
+ },
+ "10.1126/science.287.5461.2196": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "a whole genome assembly of drosophila 2000 myers e w sutton g g delcher a l et al",
+  "registro": "Crossref",
+  "titolo": "A Whole-Genome Assembly of\n            <i>Drosophila</i>",
+  "anni": [
+   2000,
+   2000,
+   2000
+  ],
+  "rivista": "Science",
+  "vol": "287",
+  "pagine": "2196-2204"
+ },
+ "10.1126/science.2983426": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "rapid and sensitive protein similarity searches 1985 lipman d j pearson w r",
+  "registro": "Crossref",
+  "titolo": "Rapid and Sensitive Protein Similarity Searches",
+  "anni": [
+   1985,
+   1985,
+   1985
+  ],
+  "rivista": "Science",
+  "vol": "227",
+  "pagine": "1435-1441"
+ },
+ "10.1126/science.300.5625.1484": {
+  "ok": false,
+  "data": "2026-12-17",
+  "firma": "a low number wins the genesweep pool 2003 pennisi e",
+  "motivo": "DOI inesistente"
+ },
+ "10.1126/science.3033825": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "cloning of large segments of exogenous dna into yeast by means of artificial chromosome vectors 1987 burke d t carle g f olson m v",
+  "registro": "Crossref",
+  "titolo": "Cloning of Large Segments of Exogenous DNA into Yeast by Means of Artificial Chromosome Vectors",
+  "anni": [
+   1987,
+   1987,
+   1987
+  ],
+  "rivista": "Science",
+  "vol": "236",
+  "pagine": "806-812"
+ },
  "10.1126/science.32.812.120": {
   "ok": true,
   "data": "2026-12-17",
@@ -2012,6 +3124,36 @@
   "rivista": "Science",
   "vol": "32",
   "pagine": "120-122"
+ },
+ "10.1126/science.3945817": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "a turning point in cancer research sequencing the human genome 1986 dulbecco r",
+  "registro": "Crossref",
+  "titolo": "A Turning Point in Cancer Research: Sequencing the Human Genome",
+  "anni": [
+   1986,
+   1986,
+   1986
+  ],
+  "rivista": "Science",
+  "vol": "231",
+  "pagine": "1055-1056"
+ },
+ "10.1126/science.6304883": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "simian sarcoma virus onc gene v sis is derived from the gene or genes encoding a platelet derived growth factor 1983 doolittle r f hunkapiller m w hood l e devare s g robbins k c aaronson s a antoniad",
+  "registro": "Crossref",
+  "titolo": "Simian Sarcoma Virus\n                    <i>onc</i>\n                    Gene, v-\n                    <i>sis</i>\n                    , Is Derived from the Gene (or Genes) Encoding a Platelet-Derived Growth Factor",
+  "anni": [
+   1983,
+   1983,
+   1983
+  ],
+  "rivista": "Science",
+  "vol": "221",
+  "pagine": "275-277"
  },
  "10.1126/science.66.1699.84": {
   "ok": true,
@@ -2042,6 +3184,21 @@
   "rivista": "Science",
   "vol": "71",
   "pagine": "44-46"
+ },
+ "10.1126/science.7542800": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "whole genome random sequencing and assembly of haemophilus influenzae rd 1995 fleischmann r d adams m d white o et al",
+  "registro": "Crossref",
+  "titolo": "Whole-Genome Random Sequencing and Assembly of\n                    <i>Haemophilus influenzae</i>\n                    Rd",
+  "anni": [
+   1995,
+   1995,
+   1995
+  ],
+  "rivista": "Science",
+  "vol": "269",
+  "pagine": "496-512"
  },
  "10.1126/science.97.2510.137": {
   "ok": true,
@@ -2180,6 +3337,20 @@
   "vol": "328",
   "pagine": "1519"
  },
+ "10.1145/1461518.1461546": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "comprotein a computer program to aid primary protein structure determination 1962 dayhoff m o ledley r s",
+  "registro": "Crossref",
+  "titolo": "Comprotein: a computer program to aid primary protein structure determination",
+  "anni": [
+   1962,
+   1962,
+   1962
+  ],
+  "rivista": "Proceedings of the December 4-6, 1962, fall joint computer conference on - AFIPS '62 (Fall)",
+  "pagine": "262-274"
+ },
  "10.1146/annurev-genom-090314-024930": {
   "ok": true,
   "data": "2026-12-17",
@@ -2316,6 +3487,21 @@
   "vol": "2",
   "pagine": "45-52"
  },
+ "10.1371/journal.pbio.0050254": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "the diploid genome sequence of an individual human 2007 levy s sutton g ng p c et al",
+  "registro": "Crossref",
+  "titolo": "The Diploid Genome Sequence of an Individual Human",
+  "anni": [
+   2007,
+   2007,
+   2007
+  ],
+  "rivista": "PLoS Biology",
+  "vol": "5",
+  "pagine": "e254"
+ },
  "10.1371/journal.pbio.2003243": {
   "ok": true,
   "data": "2026-12-17",
@@ -2330,6 +3516,21 @@
   "rivista": "PLOS Biology",
   "vol": "15",
   "pagine": "e2003243"
+ },
+ "10.1371/journal.pcbi.1002021": {
+  "ok": true,
+  "data": "2026-12-17",
+  "firma": "the roots of bioinformatics in theoretical biology 2011 hogeweg p",
+  "registro": "Crossref",
+  "titolo": "The Roots of Bioinformatics in Theoretical Biology",
+  "anni": [
+   2011,
+   2011,
+   2011
+  ],
+  "rivista": "PLoS Computational Biology",
+  "vol": "7",
+  "pagine": "e1002021"
  },
  "10.1515/bchm2.1924.135.5-6.203": {
   "ok": true,
